@@ -1,0 +1,342 @@
+{
+  "id": 495822,
+  "name": "Weiß / Grün",
+  "notes": "Pauli / ohne Seitenwand",
+  "difficulty": "6C+",
+  "grade": "vl-21",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 15,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-02-06 12:06:27 +0000",
+  "set_at": "2024-01-20 12:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      648,
+      524
+    ],
+    [
+      651,
+      154
+    ],
+    [
+      834,
+      136
+    ],
+    [
+      941,
+      114
+    ],
+    [
+      930,
+      580
+    ],
+    [
+      902,
+      538
+    ],
+    [
+      748,
+      520
+    ],
+    [
+      748,
+      520
+    ],
+    [
+      748,
+      520
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 4,
+  "topo_num": "22862.4.",
+  "color_1": "#ffffff",
+  "color_2": "#32cd32",
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereiche",
+  "sector_id": 72,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 228,
+  "gym_wall_name": "Bouldergalerie",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 19,
+    "name": "Kletterzentrum AM TURM",
+    "town": "Linz",
+    "country": "Austria",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 2,
+      "vl-4": 8,
+      "vl-5": 0,
+      "vl-6": 12,
+      "vl-7": 8,
+      "vl-8": 13,
+      "vl-9": 17,
+      "vl-10": 1,
+      "vl-11": 0,
+      "vl-12": 20,
+      "vl-13": 0,
+      "vl-14": 17,
+      "vl-15": 0,
+      "vl-16": 15,
+      "vl-17": 13,
+      "vl-18": 16,
+      "vl-19": 18,
+      "vl-20": 0,
+      "vl-21": 15,
+      "vl-22": 15,
+      "vl-23": 12,
+      "vl-24": 7,
+      "vl-25": 16,
+      "vl-26": 10,
+      "vl-27": 7,
+      "vl-28": 1,
+      "vl-29": 1,
+      "vl-30": 5,
+      "vl-31": 2,
+      "vl-32": 1,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 2,
+      "vl-3": 1,
+      "vl-4": 0,
+      "vl-5": 2,
+      "vl-6": 3,
+      "vl-7": 2,
+      "vl-8": 0,
+      "vl-9": 8,
+      "vl-10": 3,
+      "vl-11": 4,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 10,
+      "vl-17": 7,
+      "vl-18": 11,
+      "vl-19": 7,
+      "vl-20": 9,
+      "vl-21": 6,
+      "vl-22": 7,
+      "vl-23": 2,
+      "vl-24": 0,
+      "vl-25": 3,
+      "vl-26": 1,
+      "vl-27": 2,
+      "vl-28": 1,
+      "vl-29": 0,
+      "vl-30": 1,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "07894ac6942c44efac2b0d5bc92ea67e",
+    "share_url": "https://zlag.vertical-life.info/gyms/kletterzentrum-am-turm",
+    "latitude": 48.3295,
+    "longitude": 14.3238,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-07-31 16:56:45 +0000",
+    "created_at": "2017-05-04 08:36:19 +0000",
+    "boulder_count": 92,
+    "route_count": 252,
+    "categories": 24,
+    "logo": "0588b50c5cac76c1d878defed661c335",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "kletterzentrum-am-turm"
+  },
+  "gym_id": 19,
+  "share_url": "https://zlag.vertical-life.info/gyms/kletterzentrum-am-turm/zlaggables/bouldering/495822/ascents",
+  "route_card_label": "4.",
+  "parent_name": "Boulderbereiche, Bouldergalerie",
+  "virtual": false,
+  "topo": "3ed6669dee85c1cdb35e322473b4bcb1",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2C"
+    ],
+    [
+      "vl-2",
+      "3A"
+    ],
+    [
+      "vl-3",
+      "3B"
+    ],
+    [
+      "vl-4",
+      "3C"
+    ],
+    [
+      "vl-5",
+      "4A"
+    ],
+    [
+      "vl-6",
+      "4B"
+    ],
+    [
+      "vl-7",
+      "4C"
+    ],
+    [
+      "vl-8",
+      "Trainings Boulder Kids"
+    ],
+    [
+      "vl-9",
+      "5A"
+    ],
+    [
+      "vl-10",
+      "5B"
+    ],
+    [
+      "vl-11",
+      "5C"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-20",
+      "6C"
+    ],
+    [
+      "vl-21",
+      "6C+"
+    ],
+    [
+      "vl-22",
+      "7A"
+    ],
+    [
+      "vl-23",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "Projekt"
+    ],
+    [
+      "vl-30",
+      "8A"
+    ],
+    [
+      "vl-31",
+      "8A+"
+    ],
+    [
+      "vl-32",
+      "8B"
+    ],
+    [
+      "vl-33",
+      "8B+"
+    ],
+    [
+      "vl-34",
+      "8C"
+    ]
+  ]
+}

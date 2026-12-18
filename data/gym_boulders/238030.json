@@ -1,0 +1,176 @@
+{
+  "id": 238030,
+  "name": "Roxo/Purple",
+  "notes": null,
+  "difficulty": "6A+ <=> 6B+",
+  "grade": "vl-10",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-04-12 09:39:53 +0000",
+  "set_at": "2021-04-12 09:35:24 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      369,
+      159
+    ],
+    [
+      771,
+      135
+    ],
+    [
+      812,
+      177
+    ],
+    [
+      817,
+      616
+    ],
+    [
+      807,
+      616
+    ],
+    [
+      334,
+      615
+    ],
+    [
+      333,
+      483
+    ],
+    [
+      374,
+      249
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "67210.1.",
+  "color_1": "#ff8329",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Main Area",
+  "sector_id": 540,
+  "archived": true,
+  "hold_manufacturer": "Kilter Holds",
+  "gym_wall_id": 2135,
+  "gym_wall_name": "Zona 1 ",
+  "stats": {
+    "video_count": 1,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 183,
+    "name": "Climb Up Climbing Center",
+    "town": "Carnaxide",
+    "country": "Portugal",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "32d138368c8eb08fbdabd32c22d1bbfb",
+    "share_url": "https://zlag.vertical-life.info/gyms/climb-up-portugal",
+    "latitude": 38.7221,
+    "longitude": -9.23289,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-01-23 08:46:00 +0000",
+    "created_at": "2019-11-25 15:40:11 +0000",
+    "boulder_count": 56,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "d9b5a060a36a8c7de14013a1037b2f85",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "climb-up-portugal"
+  },
+  "gym_id": 183,
+  "share_url": "https://zlag.vertical-life.info/gyms/climb-up-portugal/zlaggables/bouldering/238030/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Main Area, Zona 1 ",
+  "virtual": false,
+  "topo": "6a6a65f09b509988cddb277e43268c8a",
+  "route_setter": "Marco Neves",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "III <=> IV+"
+    ],
+    [
+      "vl-8",
+      "IV+ <=> V+"
+    ],
+    [
+      "vl-9",
+      "V+ <=> 6A+"
+    ],
+    [
+      "vl-10",
+      "6A+ <=> 6B+"
+    ],
+    [
+      "vl-16",
+      "6B+ <=> 6C+"
+    ],
+    [
+      "vl-20",
+      "6C+ <=> 7A+"
+    ],
+    [
+      "vl-25",
+      "7B <=> 7C+"
+    ]
+  ]
+}

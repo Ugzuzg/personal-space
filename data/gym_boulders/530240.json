@@ -1,0 +1,188 @@
+{
+  "id": 530240,
+  "name": "Yellow",
+  "notes": null,
+  "difficulty": "V8 and Up",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": "aceft",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-07-01 16:33:28 +0000",
+  "set_at": "2024-07-01 16:33:12 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      76,
+      525
+    ],
+    [
+      58,
+      452
+    ],
+    [
+      93,
+      343
+    ],
+    [
+      223,
+      194
+    ],
+    [
+      345,
+      183
+    ],
+    [
+      535,
+      194
+    ],
+    [
+      529,
+      478
+    ],
+    [
+      374,
+      485
+    ],
+    [
+      238,
+      501
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "93816.1.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": true,
+  "traverse": false,
+  "sector_name": "Big Boulder",
+  "sector_id": 3992,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6708,
+  "gym_wall_name": "Cave",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2132,
+    "name": "Evolution Boulders",
+    "town": "Manassas, Virginia",
+    "country": "USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "4b9df20bc95cfc39a778960f1205d3c6",
+    "share_url": "https://zlag.vertical-life.info/gyms/evolution-boulders",
+    "latitude": 38.7421,
+    "longitude": -77.4986,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:17 +0000",
+    "published_at": null,
+    "created_at": "2023-07-04 07:43:07 +0000",
+    "boulder_count": 89,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "16233f9e25f3a48ecb04389b18babc7d",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "evolution-boulders"
+  },
+  "gym_id": 2132,
+  "share_url": "https://zlag.vertical-life.info/gyms/evolution-boulders/zlaggables/bouldering/530240/ascents",
+  "route_card_label": "L.",
+  "parent_name": "Big Boulder, Cave",
+  "virtual": false,
+  "topo": "18732748a4026c6036cb1994f69ae6cf",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "V0-V2"
+    ],
+    [
+      "vl-7",
+      "V1-V3"
+    ],
+    [
+      "vl-8",
+      "V2-V4"
+    ],
+    [
+      "vl-9",
+      "V3-V5"
+    ],
+    [
+      "vl-10",
+      "V4-V6"
+    ],
+    [
+      "vl-11",
+      "V5-V7"
+    ],
+    [
+      "vl-16",
+      "V6-V8"
+    ],
+    [
+      "vl-17",
+      "V7-V9"
+    ],
+    [
+      "vl-20",
+      "V8 and Up"
+    ]
+  ]
+}

@@ -24,7 +24,7 @@ export function CompletionHistory({ data }) {
               fontSize: 'var(--size-step--1)',
             },
             marks: [
-              Plot.ruleY([0, 160]),
+              Plot.ruleY([0, 170]),
               Plot.lineY(data, {
                 x: 'date',
                 y: 'sentToTheDay',

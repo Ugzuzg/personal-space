@@ -1,0 +1,270 @@
+{
+  "id": 432958,
+  "name": "leuchtgelb",
+  "notes": null,
+  "difficulty": "B3-",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-05-15 17:32:00 +0000",
+  "set_at": "2023-05-15 17:31:42 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      687,
+      134
+    ],
+    [
+      800,
+      131
+    ],
+    [
+      872,
+      101
+    ],
+    [
+      914,
+      71
+    ],
+    [
+      914,
+      222
+    ],
+    [
+      834,
+      241
+    ],
+    [
+      834,
+      376
+    ],
+    [
+      815,
+      439
+    ],
+    [
+      704,
+      435
+    ],
+    [
+      689,
+      243
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 5,
+  "topo_num": "100710.5.",
+  "color_1": "#ffff00",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulder Halle 5 rechte Seite",
+  "sector_id": 4049,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6923,
+  "gym_wall_name": "Fight Club",
+  "stats": {
+    "video_count": 2,
+    "zlag_count": 24,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 4,
+    "onsight": 0,
+    "flash": 20,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 179,
+    "name": "Kletterzentrum Gaswerk Schlieren",
+    "town": "Schlieren-Zürich",
+    "country": "Switzerland",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 5,
+      "vl-4": 20,
+      "vl-5": 0,
+      "vl-6": 9,
+      "vl-7": 7,
+      "vl-8": 11,
+      "vl-9": 24,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 30,
+      "vl-13": 0,
+      "vl-14": 40,
+      "vl-15": 0,
+      "vl-16": 34,
+      "vl-17": 25,
+      "vl-18": 27,
+      "vl-19": 30,
+      "vl-20": 0,
+      "vl-21": 28,
+      "vl-22": 20,
+      "vl-23": 17,
+      "vl-24": 15,
+      "vl-25": 10,
+      "vl-26": 5,
+      "vl-27": 9,
+      "vl-28": 2,
+      "vl-29": 5,
+      "vl-30": 4,
+      "vl-31": 2,
+      "vl-32": 0,
+      "vl-33": 1,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 5,
+      "vl-7": 35,
+      "vl-8": 32,
+      "vl-9": 42,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 44,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 45,
+      "vl-21": 34,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 13,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "71f649da18f5844ad00e11d15ffd4cab",
+    "share_url": "https://zlag.vertical-life.info/gyms/gaswerk-schlieren",
+    "latitude": 47.4027,
+    "longitude": 8.46135,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-11-23 10:08:00 +0000",
+    "created_at": "2019-11-07 08:45:26 +0000",
+    "boulder_count": 250,
+    "route_count": 380,
+    "categories": 24,
+    "logo": "6840766b28f93571855ba55794225ce1",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "gaswerk-schlieren"
+  },
+  "gym_id": 179,
+  "share_url": "https://zlag.vertical-life.info/gyms/gaswerk-schlieren/zlaggables/bouldering/432958/ascents",
+  "route_card_label": "11.",
+  "parent_name": "Boulder Halle 5 rechte Seite, Fight Club",
+  "virtual": false,
+  "topo": "d9031c00226c0f0ea51efaf37bbe777f",
+  "route_setter": "Enrico Fedolfi",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-4",
+      "gemäss Vorlage"
+    ],
+    [
+      "vl-5",
+      "nicht definiert"
+    ],
+    [
+      "vl-6",
+      "1"
+    ],
+    [
+      "vl-7",
+      "2"
+    ],
+    [
+      "vl-8",
+      "3"
+    ],
+    [
+      "vl-9",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-20",
+      "6"
+    ],
+    [
+      "vl-21",
+      "7"
+    ],
+    [
+      "vl-25",
+      "8"
+    ]
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": 46895,
+  "name": "schwarzer Humor",
+  "notes": "Erich Radl",
+  "difficulty": "mittel",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-12-16 11:45:42 +0000",
+  "set_at": "2018-12-16 00:00:00 +0000",
+  "expiration_date": "2019-04-15 00:00:00 +0000",
+  "path": [
+    [
+      39,
+      699
+    ],
+    [
+      40,
+      698
+    ],
+    [
+      43,
+      608
+    ],
+    [
+      66,
+      314
+    ],
+    [
+      130,
+      283
+    ],
+    [
+      189,
+      12
+    ],
+    [
+      222,
+      25
+    ],
+    [
+      475,
+      43
+    ],
+    [
+      480,
+      41
+    ],
+    [
+      690,
+      11
+    ],
+    [
+      714,
+      122
+    ],
+    [
+      899,
+      247
+    ],
+    [
+      913,
+      698
+    ],
+    [
+      826,
+      698
+    ],
+    [
+      770,
+      695
+    ],
+    [
+      481,
+      695
+    ],
+    [
+      695,
+      475
+    ],
+    [
+      667,
+      409
+    ],
+    [
+      493,
+      279
+    ],
+    [
+      504,
+      258
+    ],
+    [
+      328,
+      319
+    ],
+    [
+      225,
+      274
+    ],
+    [
+      44,
+      608
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 8,
+  "topo_num": "22244.8.",
+  "color_1": "#000000",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Boulderbereich - Indoor",
+  "sector_id": 24,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 92,
+  "gym_wall_name": "Hauptbereich",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 5,
+    "comment_count": 0,
+    "rating": 2.8,
+    "ratings_count": 5,
+    "redpoint": 4,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 6,
+    "name": "City Adventure Center - CAC",
+    "town": "Graz",
+    "country": "Austria",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "d7b2c9afaefc969a9bce5e7fb67ac2cc",
+    "share_url": "https://zlag.vertical-life.info/gyms/cac",
+    "latitude": 47.065,
+    "longitude": 15.4224,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-01-17 11:13:59 +0000",
+    "created_at": "2016-12-05 09:14:50 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "18c79c7f92492600262331a2799d648f",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "cac"
+  },
+  "gym_id": 6,
+  "share_url": "https://zlag.vertical-life.info/gyms/cac/zlaggables/bouldering/46895/ascents",
+  "route_card_label": "8.",
+  "parent_name": "Boulderbereich - Indoor, Hauptbereich",
+  "virtual": false,
+  "topo": "8c99c4a2e6c006ed76f780101b3c8678",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Sehr Leicht"
+    ],
+    [
+      "vl-8",
+      "Leicht"
+    ],
+    [
+      "vl-9",
+      "Mittel"
+    ],
+    [
+      "vl-16",
+      "Schwer"
+    ],
+    [
+      "vl-20",
+      "Sehr Schwer"
+    ],
+    [
+      "vl-25",
+      "Extrem "
+    ]
+  ]
+}

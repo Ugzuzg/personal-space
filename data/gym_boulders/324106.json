@@ -1,0 +1,184 @@
+{
+  "id": 324106,
+  "name": "Total Recall - grüne Griffe ",
+  "notes": null,
+  "difficulty": "5",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-03-01 11:32:06 +0000",
+  "set_at": "2022-03-01 11:31:56 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      192,
+      497
+    ],
+    [
+      313,
+      488
+    ],
+    [
+      327,
+      356
+    ],
+    [
+      404,
+      280
+    ],
+    [
+      526,
+      206
+    ],
+    [
+      537,
+      171
+    ],
+    [
+      340,
+      152
+    ],
+    [
+      324,
+      200
+    ],
+    [
+      268,
+      239
+    ],
+    [
+      194,
+      434
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 4,
+  "topo_num": "76195.4.",
+  "color_1": "#ff0000",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Vordere Halle",
+  "sector_id": 735,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2917,
+  "gym_wall_name": "Wheel of Life",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 4.5,
+    "ratings_count": 2,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 1,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2078,
+    "name": "Bloc No Limit",
+    "town": "Leipzig",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "c7fc30b5bc5559658485beb8abbdf888",
+    "share_url": "https://zlag.vertical-life.info/gyms/bloc-no-limit",
+    "latitude": 51.3525,
+    "longitude": 12.3955,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:16 +0000",
+    "published_at": null,
+    "created_at": "2020-09-08 10:26:01 +0000",
+    "boulder_count": 236,
+    "route_count": 0,
+    "categories": 1024,
+    "logo": "a00ecce3d0432639b15f3071b6ff9906",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "bloc-no-limit"
+  },
+  "gym_id": 2078,
+  "share_url": "https://zlag.vertical-life.info/gyms/bloc-no-limit/zlaggables/bouldering/324106/ascents",
+  "route_card_label": "4.",
+  "parent_name": "Vordere Halle, Wheel of Life",
+  "virtual": false,
+  "topo": "d25b56d376f370d1a9c0c97fa0e34b75",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "1"
+    ],
+    [
+      "vl-8",
+      "2"
+    ],
+    [
+      "vl-9",
+      "3"
+    ],
+    [
+      "vl-10",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-20",
+      "6"
+    ],
+    [
+      "vl-30",
+      "Joker"
+    ]
+  ]
+}

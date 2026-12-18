@@ -1,0 +1,283 @@
+{
+  "id": 353239,
+  "name": "黄色/Bright yellow",
+  "notes": null,
+  "difficulty": "5級",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 9,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-06-17 10:18:15 +0000",
+  "set_at": "2022-06-17 10:18:08 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      143,
+      510
+    ],
+    [
+      96,
+      430
+    ],
+    [
+      46,
+      392
+    ],
+    [
+      43,
+      354
+    ],
+    [
+      89,
+      334
+    ],
+    [
+      99,
+      286
+    ],
+    [
+      220,
+      268
+    ],
+    [
+      207,
+      174
+    ],
+    [
+      96,
+      203
+    ],
+    [
+      5,
+      309
+    ],
+    [
+      26,
+      388
+    ],
+    [
+      54,
+      510
+    ]
+  ],
+  "reference_width": 933,
+  "line_number": 1,
+  "topo_num": "87882.1.",
+  "color_1": "#ffff00",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "2nd Floor",
+  "sector_id": 703,
+  "archived": true,
+  "hold_manufacturer": "Flatholds",
+  "gym_wall_id": 2784,
+  "gym_wall_name": "コンペティション",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 25,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 6,
+    "onsight": 0,
+    "flash": 16,
+    "toprope": 0,
+    "go": 3,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 1578,
+    "name": "B-Pump Tokyo",
+    "town": "Tokyo",
+    "country": "Japan",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 21,
+      "vl-7": 23,
+      "vl-8": 25,
+      "vl-9": 32,
+      "vl-10": 31,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 35,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 29,
+      "vl-21": 26,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 13,
+      "vl-26": 7,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 16,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "592331adb3c06ae5d40aede4cc458b62",
+    "share_url": "https://zlag.vertical-life.info/gyms/b-pump-akihabara",
+    "latitude": 35.6999,
+    "longitude": 139.768,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:13 +0000",
+    "published_at": "2020-04-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 258,
+    "route_count": 0,
+    "categories": 16,
+    "logo": "300578b7a0f48bf1427bf73bb2308847",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/b-pump-akihabara/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "b-pump-akihabara"
+  },
+  "gym_id": 1578,
+  "share_url": "https://zlag.vertical-life.info/gyms/b-pump-akihabara/zlaggables/bouldering/353239/ascents",
+  "route_card_label": "1.",
+  "parent_name": "2nd Floor, コンペティション",
+  "virtual": false,
+  "topo": "bede1ddd32e3b9f68a0fe1a26e6740db",
+  "route_setter": "りえ Asada",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "8級"
+    ],
+    [
+      "vl-7",
+      "7級"
+    ],
+    [
+      "vl-8",
+      "6級"
+    ],
+    [
+      "vl-9",
+      "5級"
+    ],
+    [
+      "vl-10",
+      "4級"
+    ],
+    [
+      "vl-16",
+      "3級"
+    ],
+    [
+      "vl-20",
+      "2級"
+    ],
+    [
+      "vl-21",
+      "1級"
+    ],
+    [
+      "vl-25",
+      "初段"
+    ],
+    [
+      "vl-26",
+      "二段"
+    ],
+    [
+      "vl-30",
+      "Secret Grade"
+    ]
+  ]
+}

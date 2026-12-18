@@ -1,0 +1,212 @@
+{
+  "id": 305520,
+  "name": "Orange",
+  "notes": null,
+  "difficulty": "V3",
+  "grade": "vl-17",
+  "grading_system": "hueco",
+  "steepness": 3,
+  "style": "f",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-12-20 22:09:29 +0000",
+  "set_at": "2021-12-20 22:09:09 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      626,
+      153
+    ],
+    [
+      611,
+      182
+    ],
+    [
+      609,
+      271
+    ],
+    [
+      557,
+      432
+    ],
+    [
+      547,
+      478
+    ],
+    [
+      538,
+      524
+    ],
+    [
+      734,
+      573
+    ],
+    [
+      910,
+      601
+    ],
+    [
+      962,
+      597
+    ],
+    [
+      960,
+      352
+    ],
+    [
+      899,
+      349
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "70920.3.2",
+  "color_1": "#ffa500",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": true,
+  "traverse": false,
+  "sector_name": "Ground Floor",
+  "sector_id": 624,
+  "archived": false,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2466,
+  "gym_wall_name": "Cave",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 3,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 305520,
+    "name": "Orange"
+  },
+  "gym_id": 1564,
+  "share_url": "https://zlag.vertical-life.info/gyms/first-ascent-peoria/zlaggables/bouldering/305520/ascents",
+  "route_card_label": "3.2",
+  "parent_name": "Ground Floor, Cave",
+  "virtual": false,
+  "topo": "c22f42395b6dfa042dfa3c16f1111545",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": 41093,
+  "name": "Grijs",
+  "notes": "",
+  "difficulty": "5c",
+  "grade": "vl-11",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-11-09 09:23:44 +0000",
+  "set_at": "2018-11-09 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      576,
+      212
+    ],
+    [
+      731,
+      206
+    ],
+    [
+      801,
+      233
+    ],
+    [
+      771,
+      479
+    ],
+    [
+      668,
+      473
+    ],
+    [
+      565,
+      463
+    ],
+    [
+      566,
+      463
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 12,
+  "topo_num": "43097.12.",
+  "color_1": "#808080",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Boulder",
+  "sector_id": 237,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 808,
+  "gym_wall_name": "CONDENSOR",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 14,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 14,
+    "redpoint": 7,
+    "onsight": 0,
+    "flash": 7,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 73,
+    "name": "Alpamayo Klimcentrum",
+    "town": "Beringen Mijnen",
+    "country": "Belgium",
+    "difficulties": {
+      "vl-1": 2,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 9,
+      "vl-5": 0,
+      "vl-6": 4,
+      "vl-7": 5,
+      "vl-8": 5,
+      "vl-9": 10,
+      "vl-10": 9,
+      "vl-11": 0,
+      "vl-12": 13,
+      "vl-13": 4,
+      "vl-14": 13,
+      "vl-15": 8,
+      "vl-16": 13,
+      "vl-17": 13,
+      "vl-18": 7,
+      "vl-19": 11,
+      "vl-20": 0,
+      "vl-21": 13,
+      "vl-22": 3,
+      "vl-23": 6,
+      "vl-24": 2,
+      "vl-25": 3,
+      "vl-26": 1,
+      "vl-27": 1,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 16,
+      "vl-8": 6,
+      "vl-9": 11,
+      "vl-10": 12,
+      "vl-11": 10,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 19,
+      "vl-17": 11,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 6,
+      "vl-21": 4,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 4,
+      "vl-26": 1,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "1e5ca765b4d491d28cf29fb55bcaf850",
+    "share_url": "https://zlag.vertical-life.info/gyms/alpamayo-klimcentrum",
+    "latitude": 51.0684,
+    "longitude": 5.22279,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-08-14 09:00:00 +0000",
+    "created_at": "2018-07-18 14:29:35 +0000",
+    "boulder_count": 100,
+    "route_count": 155,
+    "categories": 24,
+    "logo": "60444862a67d399a741b98877a6baa78",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "alpamayo-klimcentrum"
+  },
+  "gym_id": 73,
+  "share_url": "https://zlag.vertical-life.info/gyms/alpamayo-klimcentrum/zlaggables/bouldering/41093/ascents",
+  "route_card_label": "12.",
+  "parent_name": "Boulder, CONDENSOR",
+  "virtual": false,
+  "topo": "ab12a6e75bf8b19732dbf2a3f171b9d0",
+  "route_setter": "Willy .",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "3"
+    ],
+    [
+      "vl-8",
+      "4"
+    ],
+    [
+      "vl-9",
+      "5a"
+    ],
+    [
+      "vl-10",
+      "5b"
+    ],
+    [
+      "vl-11",
+      "5c"
+    ],
+    [
+      "vl-16",
+      "6a"
+    ],
+    [
+      "vl-17",
+      "6b"
+    ],
+    [
+      "vl-20",
+      "6c"
+    ],
+    [
+      "vl-21",
+      "7a"
+    ],
+    [
+      "vl-25",
+      "7b"
+    ],
+    [
+      "vl-26",
+      "7c"
+    ],
+    [
+      "vl-30",
+      "8a"
+    ]
+  ]
+}

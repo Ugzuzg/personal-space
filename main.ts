@@ -8,6 +8,8 @@ const solna = 69;
 const me = 230474;
 const wilhelm = 56689;
 const rasmus = 340682;
+// const lasse = 13240;
+// const scott = 43410;
 
 const fileExists = async (path: string) => {
   try {

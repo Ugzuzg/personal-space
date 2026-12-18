@@ -1,0 +1,251 @@
+{
+  "id": 362378,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "Negro",
+  "grade": "vl-30",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": "f",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-07-27 19:00:04 +0000",
+  "set_at": "2022-07-27 18:59:06 +0000",
+  "expiration_date": "2022-11-24 19:59:06 +0000",
+  "path": [
+    [
+      24,
+      197
+    ],
+    [
+      237,
+      187
+    ],
+    [
+      258,
+      421
+    ],
+    [
+      73,
+      425
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "76020.1.",
+  "color_1": "#ff69b4",
+  "color_2": "#9400d3",
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground floor",
+  "sector_id": 730,
+  "archived": true,
+  "hold_manufacturer": "Cheeta",
+  "gym_wall_id": 2888,
+  "gym_wall_name": "Comp Wall",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2082,
+    "name": "Sharma Climbing Madrid",
+    "town": "Madrid",
+    "country": "Spain",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 1,
+      "vl-7": 8,
+      "vl-8": 6,
+      "vl-9": 5,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 8,
+      "vl-13": 0,
+      "vl-14": 4,
+      "vl-15": 0,
+      "vl-16": 8,
+      "vl-17": 11,
+      "vl-18": 11,
+      "vl-19": 9,
+      "vl-20": 0,
+      "vl-21": 9,
+      "vl-22": 6,
+      "vl-23": 10,
+      "vl-24": 6,
+      "vl-25": 6,
+      "vl-26": 2,
+      "vl-27": 2,
+      "vl-28": 1,
+      "vl-29": 0,
+      "vl-30": 1,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 21,
+      "vl-9": 7,
+      "vl-10": 18,
+      "vl-11": 2,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 25,
+      "vl-18": 0,
+      "vl-19": 16,
+      "vl-20": 30,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 16,
+      "vl-26": 1,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 7,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "ecb73e67d0eda4080145164c6541a4c9",
+    "share_url": "https://zlag.vertical-life.info/gyms/sharma-climbing-madrid",
+    "latitude": 40.4386,
+    "longitude": -3.62011,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:16 +0000",
+    "published_at": null,
+    "created_at": "2020-10-08 14:46:25 +0000",
+    "boulder_count": 143,
+    "route_count": 114,
+    "categories": 24,
+    "logo": "fe042f10940ee5a3255f64d21865b281",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/sharma-climbing-madrid/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "sharma-climbing-madrid"
+  },
+  "gym_id": 2082,
+  "share_url": "https://zlag.vertical-life.info/gyms/sharma-climbing-madrid/zlaggables/bouldering/362378/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Ground floor, Comp Wall",
+  "virtual": false,
+  "topo": "48789c6eb3036445a9054d88def4fc24",
+  "route_setter": "Marco Bufalo",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Blanco"
+    ],
+    [
+      "vl-8",
+      "Kids"
+    ],
+    [
+      "vl-9",
+      "Azul"
+    ],
+    [
+      "vl-10",
+      "Verde"
+    ],
+    [
+      "vl-11",
+      "Joker 1"
+    ],
+    [
+      "vl-17",
+      "Amarillo"
+    ],
+    [
+      "vl-19",
+      "Joker 2"
+    ],
+    [
+      "vl-20",
+      "Rojo"
+    ],
+    [
+      "vl-25",
+      "Morado"
+    ],
+    [
+      "vl-26",
+      "Joker 3"
+    ],
+    [
+      "vl-30",
+      "Negro"
+    ]
+  ]
+}

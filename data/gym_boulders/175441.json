@@ -1,0 +1,192 @@
+{
+  "id": 175441,
+  "name": "ROZA ",
+  "notes": null,
+  "difficulty": "Lahko",
+  "grade": "vl-8",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-08-10 15:21:33 +0000",
+  "set_at": "2020-08-10 15:21:16 +0000",
+  "expiration_date": "2020-09-24 15:21:16 +0000",
+  "path": [
+    [
+      159,
+      465
+    ],
+    [
+      105,
+      240
+    ],
+    [
+      114,
+      163
+    ],
+    [
+      188,
+      152
+    ],
+    [
+      219,
+      155
+    ],
+    [
+      225,
+      157
+    ],
+    [
+      333,
+      159
+    ],
+    [
+      372,
+      238
+    ],
+    [
+      420,
+      251
+    ],
+    [
+      397,
+      457
+    ],
+    [
+      318,
+      473
+    ],
+    [
+      158,
+      464
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "48563.1.",
+  "color_1": "#ff69b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "The Island",
+  "sector_id": 329,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1341,
+  "gym_wall_name": "The Boat",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 117,
+    "name": "Bolder Scena",
+    "town": "Ljubljana",
+    "country": "Slovenia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "9ccf41e19bf620ffbc254888058fdd3c",
+    "share_url": "https://zlag.vertical-life.info/gyms/bolder-scena",
+    "latitude": 46.073,
+    "longitude": 14.4975,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-03-28 08:00:00 +0000",
+    "created_at": "2019-01-30 14:34:35 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "6e9bfb8e95ac9c901d925785e8aecd41",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "bolder-scena"
+  },
+  "gym_id": 117,
+  "share_url": "https://zlag.vertical-life.info/gyms/bolder-scena/zlaggables/bouldering/175441/ascents",
+  "route_card_label": "1.",
+  "parent_name": "The Island, The Boat",
+  "virtual": false,
+  "topo": "892695be0c9310355c1a7551354f90bd",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Zelo lahko"
+    ],
+    [
+      "vl-8",
+      "Lahko"
+    ],
+    [
+      "vl-9",
+      "Zmerno"
+    ],
+    [
+      "vl-16",
+      "Srednje težko"
+    ],
+    [
+      "vl-20",
+      "Težko"
+    ],
+    [
+      "vl-25",
+      "Zelo težko"
+    ],
+    [
+      "vl-30",
+      "Ekstremno"
+    ]
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "id": 257721,
+  "name": "Black",
+  "notes": null,
+  "difficulty": "BLACK",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 15,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-07-02 17:12:06 +0000",
+  "set_at": "2021-07-02 17:11:56 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      600.200008943677,
+      108.0375016098842
+    ],
+    [
+      888.2001108914628,
+      114.4375261193145
+    ],
+    [
+      884.2001108318582,
+      356.0375053053722
+    ],
+    [
+      649.0000096708536,
+      297.6375044351444
+    ],
+    [
+      624.2000093013048,
+      480.0375071531162
+    ],
+    [
+      625.0000093132257,
+      505.6375075345859
+    ],
+    [
+      601.8000089675188,
+      517.6375077133998
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "80951.3.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering Area (New)",
+  "sector_id": 3858,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6193,
+  "gym_wall_name": "Area 3",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 160,
+    "name": "Awesome Walls Stockport",
+    "town": "Stockport",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "1a6b64e4444e19a9d799205adefcd269",
+    "share_url": "https://zlag.vertical-life.info/gyms/awesome-walls-stockport",
+    "latitude": 53.4148,
+    "longitude": -2.13281,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-10-01 08:00:00 +0000",
+    "created_at": "2019-08-13 14:21:50 +0000",
+    "boulder_count": 132,
+    "route_count": 207,
+    "categories": 1048,
+    "logo": "4a63085a9b6c3dc0728bc1cadf025d6e",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "awesome-walls-stockport"
+  },
+  "gym_id": 160,
+  "share_url": "https://zlag.vertical-life.info/gyms/awesome-walls-stockport/zlaggables/bouldering/257721/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Bouldering Area (New), Area 3",
+  "virtual": false,
+  "topo": "e952ab143e938078ad66f9ef9b31cdbc",
+  "route_setter": "Sam Cooper",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "RED"
+    ],
+    [
+      "vl-8",
+      "BLUE"
+    ],
+    [
+      "vl-9",
+      "GREEN"
+    ],
+    [
+      "vl-10",
+      "ORANGE"
+    ],
+    [
+      "vl-11",
+      "Mint Conditions"
+    ],
+    [
+      "vl-16",
+      "BLACK"
+    ],
+    [
+      "vl-20",
+      "PINK"
+    ],
+    [
+      "vl-25",
+      "YELLOW"
+    ]
+  ]
+}

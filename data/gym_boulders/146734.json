@@ -1,0 +1,272 @@
+{
+  "id": 146734,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "6B",
+  "grade": "vl-18",
+  "grading_system": "font",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-02-26 13:02:51 +0000",
+  "set_at": "2020-02-26 13:02:34 +0000",
+  "expiration_date": "2020-03-27 00:00:00 +0000",
+  "path": [
+    [
+      120,
+      43
+    ],
+    [
+      107,
+      371
+    ],
+    [
+      191,
+      378
+    ],
+    [
+      259,
+      389
+    ],
+    [
+      174,
+      393
+    ],
+    [
+      160,
+      669
+    ],
+    [
+      562,
+      664
+    ],
+    [
+      547,
+      56
+    ],
+    [
+      378,
+      58
+    ],
+    [
+      243,
+      46
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "68047.1.",
+  "color_1": "#ff69b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 588,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2294,
+  "gym_wall_name": "Front Wall",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 1,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 205,
+    "name": "Project Rock Tanjung Bungah",
+    "town": "Tanjung Bungah, Penang",
+    "country": "Malaysia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "ad759f8dd6af3dd8f22e26f5ecf32f36",
+    "share_url": "https://zlag.vertical-life.info/gyms/project-rock-tanjung-bungah",
+    "latitude": 5.45439,
+    "longitude": 100.291,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-03-05 08:08:00 +0000",
+    "created_at": "2020-02-19 13:46:22 +0000",
+    "boulder_count": 32,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "e8753c01f0d89ea36dfb0291a7cdd2bf",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "project-rock-tanjung-bungah"
+  },
+  "gym_id": 205,
+  "share_url": "https://zlag.vertical-life.info/gyms/project-rock-tanjung-bungah/zlaggables/bouldering/146734/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Bouldering, Front Wall",
+  "virtual": false,
+  "topo": "37fa7d855a5bfaf0ed9e2e03b361f414",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

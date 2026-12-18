@@ -1,0 +1,172 @@
+{
+  "id": 113394,
+  "name": "Black",
+  "notes": null,
+  "difficulty": "5c - 6b",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-11-04 13:13:58 +0000",
+  "set_at": "2019-10-30 23:00:00 +0000",
+  "expiration_date": "2020-04-30 00:00:00 +0000",
+  "path": [
+    [
+      26,
+      457
+    ],
+    [
+      14,
+      200
+    ],
+    [
+      353,
+      201
+    ],
+    [
+      359,
+      228
+    ],
+    [
+      388,
+      288
+    ],
+    [
+      303,
+      461
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "52782.1.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Erdgeschoss",
+  "sector_id": 404,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1623,
+  "gym_wall_name": "Sektor 2 & 3",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 16,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 1,
+    "redpoint": 6,
+    "onsight": 0,
+    "flash": 10,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 135,
+    "name": "Rockerei Stuttgart",
+    "town": "Stuttgart-Zuﬀenhausen",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "c9141e13834396a8ba64d9921db1951f",
+    "share_url": "https://zlag.vertical-life.info/gyms/rockerei-stuttgart",
+    "latitude": 48.8347,
+    "longitude": 9.16366,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-06-24 08:00:00 +0000",
+    "created_at": "2019-05-13 09:29:09 +0000",
+    "boulder_count": 110,
+    "route_count": 151,
+    "categories": 1048,
+    "logo": "88677746a903492645a0dbbd986e1320",
+    "sponsor_logo": "4bff6c526c32f5a716c309fe44c437f1",
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "rockerei-stuttgart"
+  },
+  "gym_id": 135,
+  "share_url": "https://zlag.vertical-life.info/gyms/rockerei-stuttgart/zlaggables/bouldering/113394/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Erdgeschoss, Sektor 2 & 3",
+  "virtual": false,
+  "topo": "0e2785c257cd26f2c4f8b4f402b77729",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "2a - 3c"
+    ],
+    [
+      "vl-8",
+      "3b - 4c"
+    ],
+    [
+      "vl-9",
+      "4b - 5c"
+    ],
+    [
+      "vl-10",
+      "4b - 6b"
+    ],
+    [
+      "vl-16",
+      "5c - 6b"
+    ],
+    [
+      "vl-20",
+      "6a - 6c"
+    ],
+    [
+      "vl-21",
+      "6c - 7b"
+    ],
+    [
+      "vl-25",
+      "7a - 8a"
+    ]
+  ]
+}

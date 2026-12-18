@@ -1,0 +1,254 @@
+{
+  "id": 577511,
+  "name": "Lila rechts",
+  "notes": null,
+  "difficulty": "Level 4",
+  "grade": "vl-10",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2025-02-07 15:03:17 +0000",
+  "set_at": "2025-02-07 15:03:04 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      120,
+      200
+    ],
+    [
+      232,
+      251
+    ],
+    [
+      239,
+      399
+    ],
+    [
+      213,
+      450
+    ],
+    [
+      213,
+      463
+    ],
+    [
+      141,
+      459
+    ],
+    [
+      141,
+      444
+    ],
+    [
+      93,
+      215
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "89177.2.",
+  "color_1": "#9400d3",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldern Indoor",
+  "sector_id": 3774,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6510,
+  "gym_wall_name": "EKG-Kurve",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2040,
+    "name": "Die Kletterei",
+    "town": "Kaufering",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 4,
+      "vl-6": 5,
+      "vl-7": 7,
+      "vl-8": 5,
+      "vl-9": 5,
+      "vl-10": 11,
+      "vl-11": 0,
+      "vl-12": 15,
+      "vl-13": 0,
+      "vl-14": 18,
+      "vl-15": 0,
+      "vl-16": 13,
+      "vl-17": 13,
+      "vl-18": 17,
+      "vl-19": 9,
+      "vl-20": 0,
+      "vl-21": 6,
+      "vl-22": 13,
+      "vl-23": 12,
+      "vl-24": 5,
+      "vl-25": 2,
+      "vl-26": 4,
+      "vl-27": 8,
+      "vl-28": 2,
+      "vl-29": 2,
+      "vl-30": 3,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 17,
+      "vl-8": 17,
+      "vl-9": 21,
+      "vl-10": 13,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 17,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 16,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 11,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 2,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "0ffac1ef267a247094e87869bc15e01b",
+    "share_url": "https://zlag.vertical-life.info/gyms/die-kletterei-kaufering",
+    "latitude": 48.08,
+    "longitude": 10.8562,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-29 23:00:00 +0000",
+    "published_at": "2020-05-06 14:19:58 +0000",
+    "created_at": "2020-05-06 14:19:58 +0000",
+    "boulder_count": 114,
+    "route_count": 179,
+    "categories": 24,
+    "logo": "403794d82efee6f53f91c387628709d2",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "die-kletterei-kaufering"
+  },
+  "gym_id": 2040,
+  "share_url": "https://zlag.vertical-life.info/gyms/die-kletterei-kaufering/zlaggables/bouldering/577511/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Bouldern Indoor, EKG-Kurve",
+  "virtual": false,
+  "topo": "56527541fb3d20e7db29e5fe885d383e",
+  "route_setter": "Maximilian Schwenk",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Level 1"
+    ],
+    [
+      "vl-8",
+      "Level 2"
+    ],
+    [
+      "vl-9",
+      "Level 3"
+    ],
+    [
+      "vl-10",
+      "Level 4"
+    ],
+    [
+      "vl-16",
+      "Level 5"
+    ],
+    [
+      "vl-20",
+      "Level 6"
+    ],
+    [
+      "vl-25",
+      "Level 7"
+    ],
+    [
+      "vl-30",
+      "Level 8"
+    ]
+  ]
+}

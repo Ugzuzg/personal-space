@@ -1,0 +1,334 @@
+{
+  "id": 370578,
+  "name": "Blue",
+  "notes": null,
+  "difficulty": "Blue",
+  "grade": "vl-17",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 5,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-09-05 12:47:38 +0000",
+  "set_at": "2022-09-05 12:47:28 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      851,
+      250
+    ],
+    [
+      947,
+      247
+    ],
+    [
+      953,
+      271
+    ],
+    [
+      888,
+      445
+    ],
+    [
+      891,
+      458
+    ],
+    [
+      820,
+      458
+    ],
+    [
+      816,
+      383
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 7,
+  "topo_num": "49638.7.",
+  "color_1": "#0000FF",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "2nd Floor Bouldering",
+  "sector_id": 349,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1434,
+  "gym_wall_name": "Oikea",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 9,
+    "comment_count": 0,
+    "rating": 4.3,
+    "ratings_count": 3,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 9,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 120,
+    "name": "KiipeilyAreena Salmisaari",
+    "town": "Helsinki",
+    "country": "Finland",
+    "difficulties": {
+      "vl-1": 2,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 10,
+      "vl-7": 14,
+      "vl-8": 13,
+      "vl-9": 13,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 19,
+      "vl-13": 0,
+      "vl-14": 25,
+      "vl-15": 0,
+      "vl-16": 22,
+      "vl-17": 17,
+      "vl-18": 32,
+      "vl-19": 15,
+      "vl-20": 0,
+      "vl-21": 25,
+      "vl-22": 15,
+      "vl-23": 13,
+      "vl-24": 8,
+      "vl-25": 11,
+      "vl-26": 2,
+      "vl-27": 4,
+      "vl-28": 1,
+      "vl-29": 1,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 9,
+      "vl-8": 10,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 11,
+      "vl-13": 0,
+      "vl-14": 8,
+      "vl-15": 0,
+      "vl-16": 12,
+      "vl-17": 14,
+      "vl-18": 17,
+      "vl-19": 10,
+      "vl-20": 0,
+      "vl-21": 17,
+      "vl-22": 10,
+      "vl-23": 13,
+      "vl-24": 13,
+      "vl-25": 10,
+      "vl-26": 5,
+      "vl-27": 9,
+      "vl-28": 3,
+      "vl-29": 2,
+      "vl-30": 2,
+      "vl-31": 1,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "e26bc8727942d1157a65e5775af88a6b",
+    "share_url": "https://zlag.vertical-life.info/gyms/kiipeilyareena",
+    "latitude": 60.1661,
+    "longitude": 24.9034,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-06-17 13:00:00 +0000",
+    "created_at": "2019-02-19 14:35:15 +0000",
+    "boulder_count": 176,
+    "route_count": 262,
+    "categories": 24,
+    "logo": "cea766239bc151e92352078055b66bb1",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "kiipeilyareena"
+  },
+  "gym_id": 120,
+  "share_url": "https://zlag.vertical-life.info/gyms/kiipeilyareena/zlaggables/bouldering/370578/ascents",
+  "route_card_label": "7.",
+  "parent_name": "2nd Floor Bouldering, Oikea",
+  "virtual": false,
+  "topo": "a140d31a1756805435857edfc39edbe0",
+  "route_setter": "Ossi Wessman",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

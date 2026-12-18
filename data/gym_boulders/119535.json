@@ -1,0 +1,219 @@
+{
+  "id": 119535,
+  "name": "Orange",
+  "notes": null,
+  "difficulty": "leicht",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": "c",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-11-25 14:59:03 +0000",
+  "set_at": "2019-11-25 14:58:41 +0000",
+  "expiration_date": "2019-12-25 00:00:00 +0000",
+  "path": [
+    [
+      342,
+      574
+    ],
+    [
+      581,
+      596
+    ],
+    [
+      624,
+      448
+    ],
+    [
+      561,
+      225
+    ],
+    [
+      625,
+      200
+    ],
+    [
+      522,
+      139
+    ],
+    [
+      306,
+      143
+    ],
+    [
+      257,
+      321
+    ],
+    [
+      270,
+      413
+    ],
+    [
+      342,
+      573
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "46301.1.4",
+  "color_1": "#ffa500",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Erdgeschoss",
+  "sector_id": 275,
+  "archived": false,
+  "hold_manufacturer": "Lapis",
+  "gym_wall_id": 1097,
+  "gym_wall_name": "Gorilla Block",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 2,
+    "s": 0
+  },
+  "gym": {
+    "id": 119535,
+    "name": "Orange"
+  },
+  "gym_id": 98,
+  "share_url": "https://zlag.vertical-life.info/gyms/block-monkey-feldkirch/zlaggables/bouldering/119535/ascents",
+  "route_card_label": "1.4",
+  "parent_name": "Erdgeschoss, Gorilla Block",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Total Easy"
+    ],
+    [
+      "vl-8",
+      "sehr leicht"
+    ],
+    [
+      "vl-9",
+      "leicht"
+    ],
+    [
+      "vl-10",
+      "mittelschwer"
+    ],
+    [
+      "vl-16",
+      "schwer"
+    ],
+    [
+      "vl-20",
+      "sehr schwer"
+    ],
+    [
+      "vl-25",
+      "total schwer"
+    ],
+    [
+      "vl-30",
+      "Gorilla"
+    ]
+  ]
+}

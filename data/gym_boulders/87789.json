@@ -1,0 +1,272 @@
+{
+  "id": 87789,
+  "name": "Dolch in den Rippen",
+  "notes": null,
+  "difficulty": "6C+",
+  "grade": "vl-22",
+  "grading_system": "font",
+  "steepness": null,
+  "style": "ft",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-07-18 12:47:58 +0000",
+  "set_at": "2019-07-18 12:47:09 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      638,
+      402
+    ],
+    [
+      685,
+      296
+    ],
+    [
+      690,
+      269
+    ],
+    [
+      679,
+      168
+    ],
+    [
+      721,
+      162
+    ],
+    [
+      879,
+      100
+    ],
+    [
+      922,
+      193
+    ],
+    [
+      890,
+      384
+    ],
+    [
+      889,
+      454
+    ],
+    [
+      725,
+      415
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 5,
+  "topo_num": "54127.5.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Main Floor",
+  "sector_id": 425,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1739,
+  "gym_wall_name": "Pfeiler Rechts",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 2,
+    "ratings_count": 2,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 3,
+    "f": 3,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 145,
+    "name": "NORDBLOC - Kletterzentrum Kiel (nordbloc-kiel)",
+    "town": "Kiel",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "55bc66ae0fbe0a629b40ebf269b807e5",
+    "share_url": "https://zlag.vertical-life.info/gyms/",
+    "latitude": 54.3393,
+    "longitude": 10.1185,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-07-09 08:00:00 +0000",
+    "created_at": "2019-07-05 14:09:50 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "e0042b1c38b6489fb1c3469a693f26ae",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": false,
+    "slug": null
+  },
+  "gym_id": 145,
+  "share_url": "https://zlag.vertical-life.info/gyms//zlaggables/bouldering/87789/ascents",
+  "route_card_label": "5.",
+  "parent_name": "Main Floor, Pfeiler Rechts",
+  "virtual": false,
+  "topo": "70b0c2179b7638b7d9b3ee2e30887ee5",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

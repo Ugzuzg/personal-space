@@ -1,0 +1,188 @@
+{
+  "id": 198789,
+  "name": "Candy For A King (blaue Griffe)",
+  "notes": null,
+  "difficulty": "EXTREEEEM",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 6,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-10-26 14:14:28 +0000",
+  "set_at": "2020-10-26 14:14:06 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      284,
+      116
+    ],
+    [
+      312,
+      305
+    ],
+    [
+      355,
+      553
+    ],
+    [
+      356,
+      578
+    ],
+    [
+      477,
+      567
+    ],
+    [
+      538,
+      565
+    ],
+    [
+      684,
+      550
+    ],
+    [
+      683,
+      524
+    ],
+    [
+      677,
+      102
+    ],
+    [
+      590,
+      120
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "75757.2.",
+  "color_1": "#ff69b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Große Halle",
+  "sector_id": 715,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2835,
+  "gym_wall_name": "LINKS HINTEN",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 1,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 648,
+    "name": "Boulderkombinat",
+    "town": "Halle (Saale)",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "4478bbf5881901f006c9128ec447d3fb",
+    "share_url": "https://zlag.vertical-life.info/gyms/boulderkombinat",
+    "latitude": 51.4791,
+    "longitude": 12.0074,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:08 +0000",
+    "published_at": "2020-04-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 119,
+    "route_count": 0,
+    "categories": 1024,
+    "logo": "9cd26623d387b25885f522fb7ca20ad0",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "boulderkombinat"
+  },
+  "gym_id": 648,
+  "share_url": "https://zlag.vertical-life.info/gyms/boulderkombinat/zlaggables/bouldering/198789/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Große Halle, LINKS HINTEN",
+  "virtual": false,
+  "topo": "032b6aa9a6afde74a712e705318a91db",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "GELB"
+    ],
+    [
+      "vl-8",
+      "BLAU"
+    ],
+    [
+      "vl-9",
+      "SCHWARZ"
+    ],
+    [
+      "vl-16",
+      "GRÜN"
+    ],
+    [
+      "vl-17",
+      "ROT"
+    ],
+    [
+      "vl-20",
+      "GRAU"
+    ],
+    [
+      "vl-25",
+      "PINK"
+    ],
+    [
+      "vl-30",
+      "ÜBERRASCHUNG"
+    ]
+  ]
+}

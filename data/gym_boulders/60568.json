@@ -1,0 +1,196 @@
+{
+  "id": 60568,
+  "name": "Darth-Petter",
+  "notes": "",
+  "difficulty": "rot",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-03-05 14:42:06 +0000",
+  "set_at": "2019-03-05 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      39,
+      625
+    ],
+    [
+      176,
+      588
+    ],
+    [
+      462,
+      581
+    ],
+    [
+      577,
+      588
+    ],
+    [
+      578,
+      562
+    ],
+    [
+      516,
+      435
+    ],
+    [
+      485,
+      321
+    ],
+    [
+      429,
+      228
+    ],
+    [
+      276,
+      223
+    ],
+    [
+      232,
+      227
+    ],
+    [
+      206,
+      224
+    ],
+    [
+      155,
+      273
+    ],
+    [
+      39,
+      589
+    ],
+    [
+      39,
+      589
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "34502.1.",
+  "color_1": "#ff0000",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Sport 1",
+  "sector_id": 119,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 356,
+  "gym_wall_name": "Stumpfer Bug & Psychoecke",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 31,
+    "name": "escaladrome Blocwerk Hannover (escaladrome-bloc-werk-hannover)",
+    "town": "Hannover",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "f78b38d3f9aecfb91f16b1108d36eb64",
+    "share_url": "https://zlag.vertical-life.info/gyms/",
+    "latitude": 52.329,
+    "longitude": 9.78378,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-02-07 08:00:00 +0000",
+    "created_at": "2017-12-05 15:15:22 +0000",
+    "boulder_count": 114,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "3fdd99d3c453caff5230b49bfe2fb7c2",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": false,
+    "slug": null
+  },
+  "gym_id": 31,
+  "share_url": "https://zlag.vertical-life.info/gyms//zlaggables/bouldering/60568/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Sport 1, Stumpfer Bug & Psychoecke",
+  "virtual": false,
+  "topo": "5c2cbf49b200274e22ab98286ef3c6fd",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "weiß"
+    ],
+    [
+      "vl-9",
+      "gelb"
+    ],
+    [
+      "vl-16",
+      "grün"
+    ],
+    [
+      "vl-20",
+      "blau"
+    ],
+    [
+      "vl-25",
+      "rot"
+    ],
+    [
+      "vl-30",
+      "schwarz"
+    ]
+  ]
+}

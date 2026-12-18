@@ -1,0 +1,163 @@
+{
+  "id": 265613,
+  "name": "Sausage Bath",
+  "notes": null,
+  "difficulty": " Grün Blau",
+  "grade": "vl-17",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-08-03 09:08:17 +0000",
+  "set_at": "2021-08-03 09:07:30 +0000",
+  "expiration_date": "2021-10-12 09:07:30 +0000",
+  "path": [
+    [
+      588,
+      235
+    ],
+    [
+      519,
+      328
+    ],
+    [
+      715,
+      514
+    ],
+    [
+      778,
+      512
+    ],
+    [
+      778,
+      410
+    ],
+    [
+      709,
+      234
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "51659.3.",
+  "color_1": "#05a04b",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldern",
+  "sector_id": 384,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1561,
+  "gym_wall_name": "Athena / Hera / Jupiter",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 4,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 1,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 4,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 132,
+    "name": "UP Kletterzentrum Oldenburg",
+    "town": "Wardenburg",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "eaaf862a87c8a3a9140a20e5a05c60ef",
+    "share_url": "https://zlag.vertical-life.info/gyms/up-kletterzentrum-ol",
+    "latitude": 53.1072,
+    "longitude": 8.16684,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-05-09 08:00:00 +0000",
+    "created_at": "2019-04-26 13:01:03 +0000",
+    "boulder_count": 65,
+    "route_count": 118,
+    "categories": 1048,
+    "logo": "b00d593e320d131bc2b27d82060bbd50",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false,
+      "current_occupancy": 0,
+      "updated_at": "2020-10-15 18:01:10 +0000",
+      "max_occupancy": 150
+    },
+    "published": true,
+    "slug": "up-kletterzentrum-ol"
+  },
+  "gym_id": 132,
+  "share_url": "https://zlag.vertical-life.info/gyms/up-kletterzentrum-ol/zlaggables/bouldering/265613/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Bouldern, Athena / Hera / Jupiter",
+  "virtual": false,
+  "topo": "22a34ded7c1eaf90c87142d5f29352c9",
+  "route_setter": "Fynn Wilsdorff",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "weiß"
+    ],
+    [
+      "vl-9",
+      "Gelb"
+    ],
+    [
+      "vl-10",
+      "Grün"
+    ],
+    [
+      "vl-17",
+      "Blau"
+    ],
+    [
+      "vl-21",
+      "Rot"
+    ]
+  ]
+}

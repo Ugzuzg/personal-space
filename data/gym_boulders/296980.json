@@ -1,0 +1,243 @@
+{
+  "id": 296980,
+  "name": "Schlitzfäusteln",
+  "notes": null,
+  "difficulty": "Blue",
+  "grade": "vl-10",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": "at",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-11-21 12:06:05 +0000",
+  "set_at": "2021-11-21 12:05:36 +0000",
+  "expiration_date": "2022-02-09 12:05:36 +0000",
+  "path": [
+    [
+      113,
+      432
+    ],
+    [
+      249,
+      423
+    ],
+    [
+      258,
+      309
+    ],
+    [
+      276,
+      260
+    ],
+    [
+      255,
+      225
+    ],
+    [
+      170,
+      228
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "66009.1.",
+  "color_1": "#0000ff",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Linke Halle (E4) ",
+  "sector_id": 517,
+  "archived": true,
+  "hold_manufacturer": "Bleaustone",
+  "gym_wall_id": 2058,
+  "gym_wall_name": "Topout 1",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 2,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 177,
+    "name": "Boulderhalle E4",
+    "town": "Nürnberg",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 2,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 1,
+      "vl-9": 1,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 1,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 1,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 1,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 24,
+      "vl-8": 33,
+      "vl-9": 0,
+      "vl-10": 41,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 45,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 44,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 43,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 32,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "76f0986bbb50abf39ab61862bf1f94fa",
+    "share_url": "https://zlag.vertical-life.info/gyms/boulderhalle-e4",
+    "latitude": 49.4345,
+    "longitude": 11.0972,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-29 23:00:00 +0000",
+    "published_at": "2020-01-21 00:14:00 +0000",
+    "created_at": "2019-10-11 09:52:10 +0000",
+    "boulder_count": 262,
+    "route_count": 7,
+    "categories": 24,
+    "logo": "ea9448eff85558f03eb6230bbfa525b9",
+    "sponsor_logo": "d4f8e32501565d2c085e7dd7fbc53b54",
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/boulderhalle-e4/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "boulderhalle-e4"
+  },
+  "gym_id": 177,
+  "share_url": "https://zlag.vertical-life.info/gyms/boulderhalle-e4/zlaggables/bouldering/296980/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Linke Halle (E4) , Topout 1",
+  "virtual": false,
+  "topo": "1d5a11f5c70e8867a110da0b391f36cb",
+  "route_setter": "Leon Baumann",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Red+Black"
+    ],
+    [
+      "vl-8",
+      "Yellow"
+    ],
+    [
+      "vl-10",
+      "Blue"
+    ],
+    [
+      "vl-16",
+      "Fluo Orange"
+    ],
+    [
+      "vl-20",
+      "Green"
+    ],
+    [
+      "vl-25",
+      "Black"
+    ],
+    [
+      "vl-30",
+      "White"
+    ]
+  ]
+}

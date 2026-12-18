@@ -1,0 +1,250 @@
+{
+  "id": 312558,
+  "name": "Red",
+  "notes": null,
+  "difficulty": "VERDE",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-01-20 15:28:34 +0000",
+  "set_at": "2022-01-20 15:28:21 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      619,
+      175
+    ],
+    [
+      860,
+      175
+    ],
+    [
+      891,
+      200
+    ],
+    [
+      871,
+      344
+    ],
+    [
+      872,
+      369
+    ],
+    [
+      639,
+      370
+    ],
+    [
+      620,
+      175
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 5,
+  "topo_num": "49288.5.",
+  "color_1": "#ff0000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Easy & Comp. Bouldering Area",
+  "sector_id": 341,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1404,
+  "gym_wall_name": "Boulder Easy",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 28,
+    "name": "Rockspot",
+    "town": "Milan",
+    "country": "Italy",
+    "difficulties": {
+      "vl-1": 4,
+      "vl-2": 0,
+      "vl-3": 8,
+      "vl-4": 13,
+      "vl-5": 0,
+      "vl-6": 21,
+      "vl-7": 14,
+      "vl-8": 19,
+      "vl-9": 22,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 22,
+      "vl-13": 0,
+      "vl-14": 41,
+      "vl-15": 0,
+      "vl-16": 34,
+      "vl-17": 23,
+      "vl-18": 24,
+      "vl-19": 28,
+      "vl-20": 0,
+      "vl-21": 18,
+      "vl-22": 7,
+      "vl-23": 18,
+      "vl-24": 10,
+      "vl-25": 9,
+      "vl-26": 4,
+      "vl-27": 8,
+      "vl-28": 2,
+      "vl-29": 3,
+      "vl-30": 2,
+      "vl-31": 4,
+      "vl-32": 2,
+      "vl-33": 1,
+      "vl-34": 0,
+      "vl-35": 1,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 10,
+      "vl-7": 0,
+      "vl-8": 16,
+      "vl-9": 23,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 29,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 24,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 11,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 2,
+      "vl-31": 2,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "4a312696ec5eb864c7cebeb938121a11",
+    "share_url": "https://zlag.vertical-life.info/gyms/rockspot",
+    "latitude": 45.453,
+    "longitude": 9.25269,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2019-02-23 14:44:00 +0000",
+    "created_at": "2017-09-28 07:53:56 +0000",
+    "boulder_count": 117,
+    "route_count": 362,
+    "categories": 24,
+    "logo": "eaa18440a5a3ba9bbf8be3d9f38c65f8",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "rockspot"
+  },
+  "gym_id": 28,
+  "share_url": "https://zlag.vertical-life.info/gyms/rockspot/zlaggables/bouldering/312558/ascents",
+  "route_card_label": "5.",
+  "parent_name": "Easy & Comp. Bouldering Area, Boulder Easy",
+  "virtual": false,
+  "topo": "7265d3afe7e46bd212ee8bfebd7605bd",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "ROSA"
+    ],
+    [
+      "vl-8",
+      "BIANCO"
+    ],
+    [
+      "vl-9",
+      "BLU"
+    ],
+    [
+      "vl-16",
+      "VERDE"
+    ],
+    [
+      "vl-20",
+      "GIALLO"
+    ],
+    [
+      "vl-25",
+      "ROSSO"
+    ],
+    [
+      "vl-30",
+      "NERO"
+    ],
+    [
+      "vl-31",
+      "ARANCIO "
+    ]
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": 54517,
+  "name": "prese rosa",
+  "notes": "didatrico",
+  "difficulty": "Grigio",
+  "grade": "vl-7",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": "at",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-01-31 14:49:25 +0000",
+  "set_at": "2019-01-31 14:48:07 +0000",
+  "expiration_date": "2019-02-25 14:48:07 +0000",
+  "path": [
+    [
+      265,
+      189
+    ],
+    [
+      147,
+      187
+    ],
+    [
+      137,
+      369
+    ],
+    [
+      286,
+      457
+    ],
+    [
+      288,
+      328
+    ],
+    [
+      264,
+      189
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 5,
+  "topo_num": "47677.5.",
+  "color_1": "#808080",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 296,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1167,
+  "gym_wall_name": "Sintroc",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 7,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 7,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 6,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 7,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 101,
+    "name": "Bside Climbing Park",
+    "town": "Torino",
+    "country": "Italy",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "ec8e3599ca2723271bdba5587bf63c85",
+    "share_url": "https://zlag.vertical-life.info/gyms/bsideclimbing",
+    "latitude": 45.0775,
+    "longitude": 7.7138,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-01-28 08:00:00 +0000",
+    "created_at": "2018-11-27 14:35:39 +0000",
+    "boulder_count": 149,
+    "route_count": 0,
+    "categories": 1024,
+    "logo": "a1ca36b5fd171a1c35e4e0c307dd314f",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "bsideclimbing"
+  },
+  "gym_id": 101,
+  "share_url": "https://zlag.vertical-life.info/gyms/bsideclimbing/zlaggables/bouldering/54517/ascents",
+  "route_card_label": "5.",
+  "parent_name": "Bouldering, Sintroc",
+  "virtual": false,
+  "topo": "a05478938de431daacf5c3956ae77f9d",
+  "route_setter": "jean pierre bovo",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Grigio"
+    ],
+    [
+      "vl-8",
+      "Circuito 4"
+    ],
+    [
+      "vl-9",
+      "Bianco"
+    ],
+    [
+      "vl-10",
+      "Circuito 5"
+    ],
+    [
+      "vl-11",
+      "Circuito 5+"
+    ],
+    [
+      "vl-12",
+      "Circuito 6A"
+    ],
+    [
+      "vl-16",
+      "Verde"
+    ],
+    [
+      "vl-17",
+      "Circuito 6A+"
+    ],
+    [
+      "vl-18",
+      "Circuito 6B"
+    ],
+    [
+      "vl-19",
+      "Circuito 6B+"
+    ],
+    [
+      "vl-20",
+      "Blu"
+    ],
+    [
+      "vl-21",
+      "Circuito 6C"
+    ],
+    [
+      "vl-22",
+      "Circuito 6C+"
+    ],
+    [
+      "vl-23",
+      "Circuito 7A"
+    ],
+    [
+      "vl-24",
+      "Circuito 7A+"
+    ],
+    [
+      "vl-25",
+      "Giallo"
+    ],
+    [
+      "vl-26",
+      "Circuito 7B"
+    ],
+    [
+      "vl-27",
+      "Circuito 7B+"
+    ],
+    [
+      "vl-28",
+      "Circuito 7C"
+    ],
+    [
+      "vl-29",
+      "Circuito 7C+"
+    ],
+    [
+      "vl-30",
+      "Rosso"
+    ],
+    [
+      "vl-31",
+      "Circuito 8A"
+    ],
+    [
+      "vl-32",
+      "Circuito 8A+"
+    ]
+  ]
+}

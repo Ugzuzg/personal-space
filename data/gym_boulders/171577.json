@@ -1,0 +1,228 @@
+{
+  "id": 171577,
+  "name": "Green",
+  "notes": null,
+  "difficulty": "V1",
+  "grade": "vl-9",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-07-29 10:01:50 +0000",
+  "set_at": "2020-07-29 09:52:51 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      520,
+      131
+    ],
+    [
+      820,
+      138
+    ],
+    [
+      850,
+      519
+    ],
+    [
+      552,
+      511
+    ],
+    [
+      472,
+      509
+    ],
+    [
+      384,
+      507
+    ],
+    [
+      397,
+      340
+    ],
+    [
+      453,
+      257
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "67895.2.",
+  "color_1": "#008000",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground Floor",
+  "sector_id": 585,
+  "archived": true,
+  "hold_manufacturer": "Core",
+  "gym_wall_id": 2290,
+  "gym_wall_name": "Zone 1",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 153,
+    "name": "Climbing Hangar London",
+    "town": "London",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "d19a0b8086fea081c97d4ac180acb71c",
+    "share_url": "https://zlag.vertical-life.info/gyms/climbing-hangar-london",
+    "latitude": 51.4773,
+    "longitude": -0.199652,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-05-21 07:59:32 +0000",
+    "created_at": "2019-08-07 14:31:52 +0000",
+    "boulder_count": 92,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "ec78d1468f4446b8b9e8ff0e47a0d8ed",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "climbing-hangar-london"
+  },
+  "gym_id": 153,
+  "share_url": "https://zlag.vertical-life.info/gyms/climbing-hangar-london/zlaggables/bouldering/171577/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Ground Floor, Zone 1",
+  "virtual": false,
+  "topo": "aa269395c6d96cfa6dd39c3cdda38c21",
+  "route_setter": "George Lonsdale",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

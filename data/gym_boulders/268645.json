@@ -1,0 +1,192 @@
+{
+  "id": 268645,
+  "name": "Purple",
+  "notes": null,
+  "difficulty": "Purple",
+  "grade": "vl-17",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": "ft",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-08-16 08:24:17 +0000",
+  "set_at": "2021-08-16 08:23:40 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      588,
+      432
+    ],
+    [
+      606,
+      251
+    ],
+    [
+      649,
+      257
+    ],
+    [
+      835,
+      258
+    ],
+    [
+      831,
+      306
+    ],
+    [
+      894,
+      408
+    ],
+    [
+      893,
+      422
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "73396.3.",
+  "color_1": "#9400d3",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground Floor",
+  "sector_id": 688,
+  "archived": true,
+  "hold_manufacturer": "Lapis",
+  "gym_wall_id": 2732,
+  "gym_wall_name": "Right Wing Outside Wall",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 5,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 4,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 5,
+    "f": 5,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2072,
+    "name": "The Climbing Hangar Matchworks",
+    "town": "Liverpool",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "b8ad412317132dcf9e2807a8cdd89928",
+    "share_url": "https://zlag.vertical-life.info/gyms/climbing-hangar-matchworks",
+    "latitude": 53.3512,
+    "longitude": -2.88649,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:16 +0000",
+    "published_at": null,
+    "created_at": "2020-07-15 06:16:17 +0000",
+    "boulder_count": 204,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "12208d4869230b39bb7b55ef33d6a752",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "climbing-hangar-matchworks"
+  },
+  "gym_id": 2072,
+  "share_url": "https://zlag.vertical-life.info/gyms/climbing-hangar-matchworks/zlaggables/bouldering/268645/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Ground Floor, Right Wing Outside Wall",
+  "virtual": false,
+  "topo": "8c8e8f249437b985bcfecc8f9a36ce5b",
+  "route_setter": "Michael Mears-Kenwright",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Grey"
+    ],
+    [
+      "vl-8",
+      "Green"
+    ],
+    [
+      "vl-9",
+      "Orange "
+    ],
+    [
+      "vl-10",
+      "Mint"
+    ],
+    [
+      "vl-16",
+      "Blue"
+    ],
+    [
+      "vl-17",
+      "Purple"
+    ],
+    [
+      "vl-18",
+      "Red"
+    ],
+    [
+      "vl-19",
+      "Pink"
+    ],
+    [
+      "vl-20",
+      "White"
+    ],
+    [
+      "vl-21",
+      "Yellow"
+    ],
+    [
+      "vl-22",
+      "Black"
+    ],
+    [
+      "vl-25",
+      "Wood"
+    ]
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "id": 323164,
+  "name": "Fläsch is back",
+  "notes": null,
+  "difficulty": "6A",
+  "grade": "vl-16",
+  "grading_system": "font",
+  "steepness": 15,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-02-24 16:51:45 +0000",
+  "set_at": "2022-02-24 16:51:22 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      29,
+      407
+    ],
+    [
+      26,
+      262
+    ],
+    [
+      139,
+      266
+    ],
+    [
+      305,
+      263
+    ],
+    [
+      368,
+      259
+    ],
+    [
+      342,
+      331
+    ],
+    [
+      343,
+      404
+    ],
+    [
+      115,
+      401
+    ],
+    [
+      70,
+      404
+    ],
+    [
+      43,
+      408
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "86183.1.",
+  "color_1": "#0000ff",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Wettkampfwand",
+  "sector_id": 3897,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6364,
+  "gym_wall_name": "Südstadt",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 12,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 1,
+    "redpoint": 3,
+    "onsight": 0,
+    "flash": 9,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 157,
+    "name": "Upjoy Boulderhalle Villingen",
+    "town": "Villingen",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 7,
+      "vl-8": 13,
+      "vl-9": 27,
+      "vl-10": 47,
+      "vl-11": 39,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 3,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 23,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 16,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 9,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 2,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "d6b3c6b0ab12f192da8d3733a4986225",
+    "share_url": "https://zlag.vertical-life.info/gyms/upjoy-de",
+    "latitude": 48.0651,
+    "longitude": 8.45627,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-05-21 07:59:32 +0000",
+    "created_at": "2019-08-13 13:35:20 +0000",
+    "boulder_count": 186,
+    "route_count": 0,
+    "categories": 16,
+    "logo": "3b89e89c2628d5298f1b3bfea73f1c29",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/upjoy-de/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "upjoy-de"
+  },
+  "gym_id": 157,
+  "share_url": "https://zlag.vertical-life.info/gyms/upjoy-de/zlaggables/bouldering/323164/ascents",
+  "route_card_label": "SÜ1.",
+  "parent_name": "Wettkampfwand, Südstadt",
+  "virtual": false,
+  "topo": "c9cd4d5e35e6722b7508e9ccffc1c811",
+  "route_setter": "Adam Urbach",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-3",
+      "Ninja Challenge - Leicht"
+    ],
+    [
+      "vl-4",
+      "Ninja Challenge - Mittel"
+    ],
+    [
+      "vl-5",
+      "Ninja Challenge - Schwer"
+    ],
+    [
+      "vl-6",
+      "Ninja Stage"
+    ],
+    [
+      "vl-7",
+      "Level 1"
+    ],
+    [
+      "vl-8",
+      "Level 2"
+    ],
+    [
+      "vl-9",
+      "Level 3"
+    ],
+    [
+      "vl-10",
+      "Level 4"
+    ],
+    [
+      "vl-11",
+      "Level 5"
+    ],
+    [
+      "vl-12",
+      "Level 5 (Fb 6A+)"
+    ],
+    [
+      "vl-18",
+      "Level 5 (Fb 6B)"
+    ],
+    [
+      "vl-19",
+      "Level 5 (Fb 6B+)"
+    ],
+    [
+      "vl-20",
+      "Level 6"
+    ],
+    [
+      "vl-21",
+      "Level 6 (Fb 6C)"
+    ],
+    [
+      "vl-22",
+      "Level 6 (Fb 6C+)"
+    ],
+    [
+      "vl-23",
+      "Level 7"
+    ],
+    [
+      "vl-24",
+      "Level 7 (Fb 7A)"
+    ],
+    [
+      "vl-25",
+      "Level 7 (Fb 7A+)"
+    ],
+    [
+      "vl-26",
+      "Level 8"
+    ],
+    [
+      "vl-27",
+      "Level 8 (Fb 7B)"
+    ],
+    [
+      "vl-28",
+      "Level 8 (Fb 7B+)"
+    ],
+    [
+      "vl-29",
+      "Level 8 (Fb 7C)"
+    ],
+    [
+      "vl-30",
+      "Level 8 (Fb 7C+)"
+    ],
+    [
+      "vl-31",
+      "Level 8 (Fb 8A)"
+    ],
+    [
+      "vl-32",
+      "JOKER"
+    ]
+  ]
+}

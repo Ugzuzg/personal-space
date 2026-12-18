@@ -1,0 +1,306 @@
+{
+  "id": 57219,
+  "name": "Neonorange",
+  "notes": "",
+  "difficulty": "C",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 15,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-02-12 15:41:00 +0000",
+  "set_at": "2019-02-12 00:00:00 +0000",
+  "expiration_date": "2019-05-13 00:00:00 +0000",
+  "path": [
+    [
+      657,
+      589
+    ],
+    [
+      657,
+      559
+    ],
+    [
+      682,
+      223
+    ],
+    [
+      669,
+      89
+    ],
+    [
+      624,
+      69
+    ],
+    [
+      507,
+      71
+    ],
+    [
+      414,
+      73
+    ],
+    [
+      357,
+      66
+    ],
+    [
+      344,
+      69
+    ],
+    [
+      347,
+      91
+    ],
+    [
+      285,
+      140
+    ],
+    [
+      250,
+      265
+    ],
+    [
+      258,
+      348
+    ],
+    [
+      320,
+      420
+    ],
+    [
+      341,
+      555
+    ],
+    [
+      340,
+      583
+    ],
+    [
+      482,
+      589
+    ],
+    [
+      502,
+      592
+    ],
+    [
+      502,
+      592
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 5,
+  "topo_num": "20817.5.",
+  "color_1": "#f96400",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 9,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 48,
+  "gym_wall_name": "1.Turm",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 14,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 14,
+    "redpoint": 6,
+    "onsight": 0,
+    "flash": 7,
+    "toprope": 0,
+    "go": 1,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2,
+    "name": "HELIKS - Kletterzentrum Bruneck",
+    "town": "Bruneck",
+    "country": "Italy",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 10,
+      "vl-5": 0,
+      "vl-6": 6,
+      "vl-7": 9,
+      "vl-8": 1,
+      "vl-9": 7,
+      "vl-10": 4,
+      "vl-11": 0,
+      "vl-12": 11,
+      "vl-13": 8,
+      "vl-14": 17,
+      "vl-15": 5,
+      "vl-16": 16,
+      "vl-17": 10,
+      "vl-18": 15,
+      "vl-19": 9,
+      "vl-20": 0,
+      "vl-21": 11,
+      "vl-22": 9,
+      "vl-23": 14,
+      "vl-24": 8,
+      "vl-25": 8,
+      "vl-26": 6,
+      "vl-27": 6,
+      "vl-28": 3,
+      "vl-29": 3,
+      "vl-30": 0,
+      "vl-31": 1,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 7,
+      "vl-8": 10,
+      "vl-9": 14,
+      "vl-10": 14,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 18,
+      "vl-17": 21,
+      "vl-18": 12,
+      "vl-19": 0,
+      "vl-20": 8,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 2,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "10274970a025af195f88549a4771916f",
+    "share_url": "https://zlag.vertical-life.info/gyms/kletterzentrum-bruneck",
+    "latitude": 46.7907,
+    "longitude": 11.9293,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2016-10-01 12:00:00 +0000",
+    "created_at": "2016-07-29 14:26:07 +0000",
+    "boulder_count": 106,
+    "route_count": 197,
+    "categories": 24,
+    "logo": "3ff93c59e7ee993813ded4272394e83e",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/kletterzentrum-bruneck/checkins",
+      "temporarily_closed": false,
+      "current_occupancy": 42,
+      "updated_at": "2022-03-11 18:48:48 +0000",
+      "max_occupancy": 170
+    },
+    "published": true,
+    "slug": "kletterzentrum-bruneck"
+  },
+  "gym_id": 2,
+  "share_url": "https://zlag.vertical-life.info/gyms/kletterzentrum-bruneck/zlaggables/bouldering/57219/ascents",
+  "route_card_label": "5.",
+  "parent_name": "Bouldering, 1.Turm",
+  "virtual": false,
+  "topo": "3b6ae5411dcc9170fb5ae3eeffb343d0",
+  "route_setter": "Hannes Mantinger",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "1"
+    ],
+    [
+      "vl-8",
+      "2"
+    ],
+    [
+      "vl-9",
+      "3"
+    ],
+    [
+      "vl-10",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-17",
+      "6"
+    ],
+    [
+      "vl-18",
+      "7"
+    ],
+    [
+      "vl-20",
+      "8"
+    ],
+    [
+      "vl-25",
+      "9"
+    ]
+  ]
+}

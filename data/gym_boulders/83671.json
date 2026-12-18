@@ -1,0 +1,172 @@
+{
+  "id": 83671,
+  "name": "Blorange",
+  "notes": null,
+  "difficulty": "V6 - V8",
+  "grade": "vl-31",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-06-27 15:26:07 +0000",
+  "set_at": "2019-06-27 15:25:41 +0000",
+  "expiration_date": "2019-08-26 15:25:41 +0000",
+  "path": [
+    [
+      198,
+      203
+    ],
+    [
+      373,
+      153
+    ],
+    [
+      287,
+      585
+    ],
+    [
+      203,
+      577
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 1,
+  "topo_num": "51848.1.",
+  "color_1": "#0000FF",
+  "color_2": "#FFA500",
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 383,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1570,
+  "gym_wall_name": "Bouldering",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 3.3,
+    "ratings_count": 6,
+    "redpoint": 4,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 1,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 118,
+    "name": "Parthian Climbing Reading",
+    "town": "Reading",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "12323a35d333c3e5d5567c81194010a6",
+    "share_url": "https://zlag.vertical-life.info/gyms/reading-climbing-centre",
+    "latitude": 51.4425,
+    "longitude": -0.970293,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-05-15 08:00:00 +0000",
+    "created_at": "2019-02-14 09:40:01 +0000",
+    "boulder_count": 75,
+    "route_count": 158,
+    "categories": 1024,
+    "logo": "15fa923a7e97feaa50d41a728bf95e2a",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "reading-climbing-centre"
+  },
+  "gym_id": 118,
+  "share_url": "https://zlag.vertical-life.info/gyms/reading-climbing-centre/zlaggables/bouldering/83671/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldering",
+  "virtual": false,
+  "topo": "64785148b388d2f7327cb59bfe366bc2",
+  "route_setter": "Daniel Clayton",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "VB"
+    ],
+    [
+      "vl-8",
+      "V0-V1"
+    ],
+    [
+      "vl-9",
+      "V1-V2"
+    ],
+    [
+      "vl-10",
+      "V2-V3"
+    ],
+    [
+      "vl-16",
+      "V3-V4"
+    ],
+    [
+      "vl-17",
+      "V4-V5"
+    ],
+    [
+      "vl-20",
+      "V5-V6"
+    ],
+    [
+      "vl-25",
+      "V6-V7"
+    ],
+    [
+      "vl-26",
+      "V8+"
+    ],
+    [
+      "vl-27",
+      "Comp"
+    ]
+  ]
+}

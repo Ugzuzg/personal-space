@@ -1,0 +1,272 @@
+{
+  "id": 217574,
+  "name": "Yellow",
+  "notes": null,
+  "difficulty": "7C+",
+  "grade": "vl-28",
+  "grading_system": "font",
+  "steepness": 15,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-12-07 16:42:11 +0000",
+  "set_at": "2020-12-07 16:41:42 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      270,
+      554
+    ],
+    [
+      267,
+      513
+    ],
+    [
+      258,
+      501
+    ],
+    [
+      220,
+      452
+    ],
+    [
+      148,
+      337
+    ],
+    [
+      132,
+      196
+    ],
+    [
+      249,
+      203
+    ],
+    [
+      378,
+      198
+    ],
+    [
+      433,
+      319
+    ],
+    [
+      505,
+      403
+    ],
+    [
+      517,
+      440
+    ],
+    [
+      527,
+      473
+    ],
+    [
+      509,
+      525
+    ],
+    [
+      508,
+      554
+    ],
+    [
+      388,
+      554
+    ],
+    [
+      329,
+      553
+    ],
+    [
+      270,
+      554
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 12,
+  "topo_num": "42065.12.",
+  "color_1": "#fbff00",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 222,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 748,
+  "gym_wall_name": "Gallerian, C Sektionen (old)",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 1,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 217574,
+    "name": "Yellow"
+  },
+  "gym_id": 68,
+  "share_url": "https://zlag.vertical-life.info/gyms/klattercentret-telefonplan/zlaggables/bouldering/217574/ascents",
+  "route_card_label": "C12.",
+  "parent_name": "Bouldering, Gallerian, C Sektionen (old)",
+  "virtual": false,
+  "topo": "764b7226011524a53b08806e6af17a5e",
+  "route_setter": "Rickard Sjöquist",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

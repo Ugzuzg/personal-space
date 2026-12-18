@@ -1,0 +1,243 @@
+{
+  "id": 174268,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "V2",
+  "grade": "vl-16",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-08-06 07:47:22 +0000",
+  "set_at": "2020-08-06 07:47:09 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      724,
+      191
+    ],
+    [
+      888,
+      193
+    ],
+    [
+      927,
+      198
+    ],
+    [
+      949,
+      199
+    ],
+    [
+      964,
+      367
+    ],
+    [
+      911,
+      367
+    ],
+    [
+      827,
+      366
+    ],
+    [
+      671,
+      366
+    ],
+    [
+      667,
+      300
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "67298.3.",
+  "color_1": "#ff69b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering Area",
+  "sector_id": 566,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2231,
+  "gym_wall_name": "The Stern",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 5,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 194,
+    "name": "Portside Boulders Osborne Park",
+    "town": "Perth, Western Australia",
+    "country": "Australia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "751a8bf7580c59dba800b0a207682a1d",
+    "share_url": "https://zlag.vertical-life.info/gyms/portside-osbornepark",
+    "latitude": -31.9137,
+    "longitude": 115.817,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-01-20 15:37:00 +0000",
+    "created_at": "2020-01-14 13:56:43 +0000",
+    "boulder_count": 41,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "e2a02596aebd55c30a4269764c9f345e",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "portside-osbornepark"
+  },
+  "gym_id": 194,
+  "share_url": "https://zlag.vertical-life.info/gyms/portside-osbornepark/zlaggables/bouldering/174268/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Bouldering Area, The Stern",
+  "virtual": false,
+  "topo": "ca1447304f0bce393159572c8086d1bd",
+  "route_setter": "Charity Goh",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [
+    {
+      "id": 4184,
+      "user_id": 178215,
+      "user_name": "JJ Leong",
+      "date": "2020-08-06 22:53:13 +0000",
+      "item_type": "ascent",
+      "item_id": 2672756,
+      "item_name": "Portside Boulders Osborne Park, Bouldering Area • Pink (V2)",
+      "path": "5fce58e80952e5387547aa08ebaec93d"
+    }
+  ],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

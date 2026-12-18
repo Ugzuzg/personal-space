@@ -1,0 +1,343 @@
+{
+  "id": 82744,
+  "name": "Yellow",
+  "notes": "Ludwig",
+  "difficulty": "3-",
+  "grade": "vl-3",
+  "grading_system": "font",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-06-24 11:18:36 +0000",
+  "set_at": "2019-06-24 11:18:25 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      815,
+      177
+    ],
+    [
+      883,
+      137
+    ],
+    [
+      941,
+      193
+    ],
+    [
+      949,
+      360
+    ],
+    [
+      945,
+      474
+    ],
+    [
+      809,
+      442
+    ],
+    [
+      719,
+      414
+    ],
+    [
+      821,
+      267
+    ],
+    [
+      819,
+      222
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 5,
+  "topo_num": "52445.5.",
+  "color_1": "#FFD700",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bereich Unten",
+  "sector_id": 386,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1562,
+  "gym_wall_name": "Höhle",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 2,
+    "ratings_count": 2,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 131,
+    "name": "Roccadion",
+    "town": "Böblingen",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 7,
+      "vl-6": 10,
+      "vl-7": 3,
+      "vl-8": 10,
+      "vl-9": 12,
+      "vl-10": 15,
+      "vl-11": 0,
+      "vl-12": 24,
+      "vl-13": 0,
+      "vl-14": 18,
+      "vl-15": 0,
+      "vl-16": 29,
+      "vl-17": 27,
+      "vl-18": 15,
+      "vl-19": 14,
+      "vl-20": 0,
+      "vl-21": 2,
+      "vl-22": 14,
+      "vl-23": 12,
+      "vl-24": 5,
+      "vl-25": 1,
+      "vl-26": 4,
+      "vl-27": 4,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 1,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 3,
+      "vl-5": 3,
+      "vl-6": 7,
+      "vl-7": 10,
+      "vl-8": 14,
+      "vl-9": 13,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 17,
+      "vl-13": 0,
+      "vl-14": 19,
+      "vl-15": 0,
+      "vl-16": 8,
+      "vl-17": 11,
+      "vl-18": 16,
+      "vl-19": 14,
+      "vl-20": 0,
+      "vl-21": 8,
+      "vl-22": 9,
+      "vl-23": 8,
+      "vl-24": 4,
+      "vl-25": 3,
+      "vl-26": 1,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "8e32fee7d48de7157a7f2b391ebbf5bc",
+    "share_url": "https://zlag.vertical-life.info/gyms/roccadion",
+    "latitude": 48.6964,
+    "longitude": 9.02277,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-06-14 08:00:00 +0000",
+    "created_at": "2019-04-24 08:38:35 +0000",
+    "boulder_count": 168,
+    "route_count": 227,
+    "categories": 24,
+    "logo": "da23f17a99bcd3969317562f8341448e",
+    "sponsor_logo": "b309810717a6d677b1447413d4bb89ae",
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/roccadion/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "roccadion"
+  },
+  "gym_id": 131,
+  "share_url": "https://zlag.vertical-life.info/gyms/roccadion/zlaggables/bouldering/82744/ascents",
+  "route_card_label": "5.",
+  "parent_name": "Bereich Unten, Höhle",
+  "virtual": false,
+  "topo": "95d6601e40ed7baa8181585a3a6148e6",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

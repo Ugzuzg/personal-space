@@ -1,0 +1,261 @@
+{
+  "id": 412150,
+  "name": "Moonwalk",
+  "notes": null,
+  "difficulty": "V0",
+  "grade": "vl-7",
+  "grading_system": "hueco",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-02-16 21:39:24 +0000",
+  "set_at": "2023-02-16 21:38:52 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      681,
+      166
+    ],
+    [
+      672,
+      226
+    ],
+    [
+      654,
+      256
+    ],
+    [
+      633,
+      320
+    ],
+    [
+      666,
+      361
+    ],
+    [
+      663,
+      431
+    ],
+    [
+      758,
+      433
+    ],
+    [
+      916,
+      432
+    ],
+    [
+      917,
+      417
+    ],
+    [
+      929,
+      322
+    ],
+    [
+      934,
+      173
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "53820.3.",
+  "color_1": "#FFFFFF",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "2nd Floor",
+  "sector_id": 424,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1732,
+  "gym_wall_name": "Barrel",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 26,
+    "comment_count": 0,
+    "rating": 4.7,
+    "ratings_count": 11,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 23,
+    "toprope": 0,
+    "go": 1,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 142,
+    "name": "Movement Callowhill",
+    "town": "Philadelphia",
+    "country": "Pennsylvania, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "cad9d6bb289bbe681593dffeb74c2084",
+    "share_url": "https://zlag.vertical-life.info/gyms/movement-callowhil",
+    "latitude": 39.9587,
+    "longitude": -75.1557,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-11-25 09:23:00 +0000",
+    "created_at": "2019-06-28 12:26:19 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "3dae95431ab3f58bd95fe0bbbd3af90b",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "movement-callowhil"
+  },
+  "gym_id": 142,
+  "share_url": "https://zlag.vertical-life.info/gyms/movement-callowhil/zlaggables/bouldering/412150/ascents",
+  "route_card_label": "B3.",
+  "parent_name": "2nd Floor, Barrel",
+  "virtual": false,
+  "topo": "0f25b86f512a080db4073aea1b24e98a",
+  "route_setter": "Zoe Currie",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [
+    {
+      "id": 9172,
+      "user_id": 322695,
+      "user_name": "josie williams",
+      "date": "2023-03-04 23:42:00 +0000",
+      "item_type": "ascent",
+      "item_id": 5330908,
+      "item_name": "Movement Callowhill, 2nd Floor • Moonwalk (V0)",
+      "path": "5f3ef2439700ca4fd479e45672ed6e83"
+    },
+    {
+      "id": 9173,
+      "user_id": 323089,
+      "user_name": "Nathalia Ruggeri",
+      "date": "2023-03-04 23:42:09 +0000",
+      "item_type": "ascent",
+      "item_id": 5330909,
+      "item_name": "Movement Callowhill, 2nd Floor • Moonwalk (V0)",
+      "path": "339719676222314f3a5c17cf3e67d5b7"
+    }
+  ],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

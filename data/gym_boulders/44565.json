@@ -1,0 +1,283 @@
+{
+  "id": 44565,
+  "name": "Blå schmooves",
+  "notes": "",
+  "difficulty": "6C",
+  "grade": "vl-21",
+  "grading_system": "font",
+  "steepness": 6,
+  "style": "acst",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-12-02 17:23:57 +0000",
+  "set_at": "2018-11-29 00:00:00 +0000",
+  "expiration_date": "2018-12-29 00:00:00 +0000",
+  "path": [
+    [
+      509,
+      90
+    ],
+    [
+      466,
+      607
+    ],
+    [
+      69,
+      624
+    ],
+    [
+      85,
+      286
+    ],
+    [
+      247,
+      69
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "45279.2.2",
+  "color_1": "#0000ff",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 255,
+  "archived": false,
+  "hold_manufacturer": "Morpho",
+  "gym_wall_id": 941,
+  "gym_wall_name": "Sektion 4",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 7,
+    "comment_count": 0,
+    "rating": 3.6,
+    "ratings_count": 7,
+    "redpoint": 6,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 7,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 7,
+    "s": 7
+  },
+  "gym": {
+    "id": 44565,
+    "name": "Blå schmooves"
+  },
+  "gym_id": 82,
+  "share_url": "https://zlag.vertical-life.info/gyms/visby-klaetterklubb/zlaggables/bouldering/44565/ascents",
+  "route_card_label": "2.2",
+  "parent_name": "Bouldering, Sektion 4",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

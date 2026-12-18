@@ -1,0 +1,282 @@
+{
+  "id": 392338,
+  "name": "Ståstart",
+  "notes": null,
+  "difficulty": "6C+",
+  "grade": "vl-22",
+  "grading_system": "font",
+  "steepness": 11,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-11-30 16:11:42 +0000",
+  "set_at": "2022-11-30 16:11:29 +0000",
+  "expiration_date": "2023-01-11 16:11:29 +0000",
+  "path": [
+    [
+      116,
+      185
+    ],
+    [
+      66,
+      197
+    ],
+    [
+      208,
+      326
+    ],
+    [
+      268,
+      339
+    ],
+    [
+      638,
+      450
+    ],
+    [
+      636,
+      192
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "22596.3.",
+  "color_1": "#ffff00",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering 2nd Floor",
+  "sector_id": 63,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 205,
+  "gym_wall_name": "Hengesoppen",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 11,
+    "comment_count": 0,
+    "rating": 3.3,
+    "ratings_count": 4,
+    "redpoint": 7,
+    "onsight": 0,
+    "flash": 4,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 16,
+    "name": "Oslo Klatresenter",
+    "town": "Oslo",
+    "country": "Norway",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 3,
+      "vl-5": 0,
+      "vl-6": 6,
+      "vl-7": 8,
+      "vl-8": 13,
+      "vl-9": 20,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 18,
+      "vl-13": 0,
+      "vl-14": 26,
+      "vl-15": 0,
+      "vl-16": 28,
+      "vl-17": 23,
+      "vl-18": 22,
+      "vl-19": 27,
+      "vl-20": 0,
+      "vl-21": 18,
+      "vl-22": 12,
+      "vl-23": 10,
+      "vl-24": 12,
+      "vl-25": 6,
+      "vl-26": 5,
+      "vl-27": 8,
+      "vl-28": 3,
+      "vl-29": 4,
+      "vl-30": 0,
+      "vl-31": 2,
+      "vl-32": 1,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 9,
+      "vl-8": 16,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 19,
+      "vl-15": 0,
+      "vl-16": 24,
+      "vl-17": 0,
+      "vl-18": 26,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 20,
+      "vl-22": 0,
+      "vl-23": 14,
+      "vl-24": 0,
+      "vl-25": 11,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 5,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "4e060e0c7d382ff9674e868c348f540c",
+    "share_url": "https://zlag.vertical-life.info/gyms/oslo-klatresenter",
+    "latitude": 59.8677,
+    "longitude": 10.8413,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-06-01 10:24:02 +0000",
+    "created_at": "2017-04-11 10:41:35 +0000",
+    "boulder_count": 144,
+    "route_count": 275,
+    "categories": 24,
+    "logo": "fd5fe9ffb86fe070f0bbc114a273482e",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "oslo-klatresenter"
+  },
+  "gym_id": 16,
+  "share_url": "https://zlag.vertical-life.info/gyms/oslo-klatresenter/zlaggables/bouldering/392338/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Bouldering 2nd Floor, Hengesoppen",
+  "virtual": false,
+  "topo": "d2f0087700d099cd9308b00ecd827bf4",
+  "route_setter": "Alex Asensi",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "White Arrows"
+    ],
+    [
+      "vl-8",
+      "Mint Arrows"
+    ],
+    [
+      "vl-9",
+      "."
+    ],
+    [
+      "vl-10",
+      ".."
+    ],
+    [
+      "vl-11",
+      "..."
+    ],
+    [
+      "vl-12",
+      "...."
+    ],
+    [
+      "vl-13",
+      "....."
+    ],
+    [
+      "vl-14",
+      "Green Arrows"
+    ],
+    [
+      "vl-16",
+      "Blue Arrows"
+    ],
+    [
+      "vl-17",
+      "......"
+    ],
+    [
+      "vl-18",
+      "Yellow Arrows"
+    ],
+    [
+      "vl-20",
+      "......."
+    ],
+    [
+      "vl-21",
+      "Red Arrows"
+    ],
+    [
+      "vl-22",
+      "........"
+    ],
+    [
+      "vl-23",
+      "Black  Arrows"
+    ],
+    [
+      "vl-25",
+      "Purple Arrows"
+    ],
+    [
+      "vl-30",
+      "Pink Arrows"
+    ]
+  ]
+}

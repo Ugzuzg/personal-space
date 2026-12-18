@@ -1,0 +1,244 @@
+{
+  "id": 484364,
+  "name": "Red",
+  "notes": null,
+  "difficulty": "V4",
+  "grade": "vl-19",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-12-18 22:29:51 +0000",
+  "set_at": "2023-12-18 22:29:40 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      606,
+      127
+    ],
+    [
+      510,
+      119
+    ],
+    [
+      251,
+      122
+    ],
+    [
+      113,
+      235
+    ],
+    [
+      115,
+      392
+    ],
+    [
+      253,
+      504
+    ],
+    [
+      318,
+      599
+    ],
+    [
+      554,
+      614
+    ],
+    [
+      623,
+      609
+    ],
+    [
+      720,
+      583
+    ],
+    [
+      749,
+      469
+    ],
+    [
+      732,
+      131
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "88151.1.",
+  "color_1": "#eb2c2c",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Second Floor",
+  "sector_id": 3864,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6488,
+  "gym_wall_name": "Mushroom",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 2,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 3,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2096,
+    "name": "Movement Gowanus",
+    "town": "Brooklyn, New York",
+    "country": "United States",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "fecd404c57dd6534bfbdb7347efd5bb8",
+    "share_url": "https://zlag.vertical-life.info/gyms/movement-gowanus",
+    "latitude": 40.6815,
+    "longitude": -73.9854,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:17 +0000",
+    "published_at": null,
+    "created_at": "2021-05-10 11:34:28 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "3dae95431ab3f58bd95fe0bbbd3af90b",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "movement-gowanus"
+  },
+  "gym_id": 2096,
+  "share_url": "https://zlag.vertical-life.info/gyms/movement-gowanus/zlaggables/bouldering/484364/ascents",
+  "route_card_label": "TO2.",
+  "parent_name": "Second Floor, Mushroom",
+  "virtual": false,
+  "topo": "9e1ff0f8e60542e4a24788539ebc75f8",
+  "route_setter": "Chris Feghali",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

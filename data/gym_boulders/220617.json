@@ -1,0 +1,188 @@
+{
+  "id": 220617,
+  "name": "Do Hock I Und Frog Mi",
+  "notes": null,
+  "difficulty": "Anspruchsvoll ",
+  "grade": "vl-17",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 6,
+  "style": "c",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-12-22 08:02:07 +0000",
+  "set_at": "2020-12-22 08:01:29 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      467,
+      132
+    ],
+    [
+      493,
+      104
+    ],
+    [
+      581,
+      75
+    ],
+    [
+      540,
+      247
+    ],
+    [
+      555,
+      450
+    ],
+    [
+      495,
+      514
+    ],
+    [
+      474,
+      310
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "76249.2.",
+  "color_1": "#ffd700",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderhalle",
+  "sector_id": 745,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2934,
+  "gym_wall_name": "Sektor West - DO NOT USE",
+  "stats": {
+    "video_count": 2,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 985,
+    "name": "Kraftreich Aufenfeld",
+    "town": "Aschau",
+    "country": "Austria",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "abf55a06c1f70ff1d2319276a0b4f9c8",
+    "share_url": "https://zlag.vertical-life.info/gyms/kraftreich-aufenfeld",
+    "latitude": 47.2631,
+    "longitude": 11.9011,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:10 +0000",
+    "published_at": "2020-04-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 73,
+    "route_count": 113,
+    "categories": 1024,
+    "logo": "6b974a748af075c3a34b624274758281",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "kraftreich-aufenfeld"
+  },
+  "gym_id": 985,
+  "share_url": "https://zlag.vertical-life.info/gyms/kraftreich-aufenfeld/zlaggables/bouldering/220617/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Boulderhalle, Sektor West - DO NOT USE",
+  "virtual": false,
+  "topo": "7a655bd1275d59d97084ef5927fd6926",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-5",
+      "KidsBoulder"
+    ],
+    [
+      "vl-6",
+      "1"
+    ],
+    [
+      "vl-7",
+      "2"
+    ],
+    [
+      "vl-8",
+      "3"
+    ],
+    [
+      "vl-9",
+      "4"
+    ],
+    [
+      "vl-10",
+      "5"
+    ],
+    [
+      "vl-16",
+      "6"
+    ],
+    [
+      "vl-17",
+      "7"
+    ],
+    [
+      "vl-20",
+      "8"
+    ],
+    [
+      "vl-25",
+      "9"
+    ],
+    [
+      "vl-30",
+      "TotenKopf"
+    ]
+  ]
+}

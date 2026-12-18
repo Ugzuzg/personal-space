@@ -1,0 +1,256 @@
+{
+  "id": 115709,
+  "name": "Konservativ",
+  "notes": "ohne Kante",
+  "difficulty": "V4",
+  "grade": "vl-19",
+  "grading_system": "hueco",
+  "steepness": 7,
+  "style": "t",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-11-12 13:09:00 +0000",
+  "set_at": "2019-11-12 13:08:34 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      90,
+      626
+    ],
+    [
+      90,
+      228
+    ],
+    [
+      123,
+      113
+    ],
+    [
+      175,
+      113
+    ],
+    [
+      326,
+      127
+    ],
+    [
+      428,
+      49
+    ],
+    [
+      678,
+      72
+    ],
+    [
+      839,
+      86
+    ],
+    [
+      899,
+      68
+    ],
+    [
+      909,
+      155
+    ],
+    [
+      852,
+      339
+    ],
+    [
+      800,
+      420
+    ],
+    [
+      682,
+      591
+    ],
+    [
+      682,
+      630
+    ],
+    [
+      682,
+      630
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 1,
+  "topo_num": "20882.1.",
+  "color_1": "#008000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich - Süd",
+  "sector_id": 18,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 75,
+  "gym_wall_name": "S5",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 11,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 1,
+    "redpoint": 4,
+    "onsight": 0,
+    "flash": 7,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 11,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 4,
+    "name": "Bergstation",
+    "town": "Telfs",
+    "country": "Austria",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "08c73457e3b718f0f28d2ca1d769e38e",
+    "share_url": "https://zlag.vertical-life.info/gyms/bergstation",
+    "latitude": 47.3038,
+    "longitude": 11.0667,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2016-11-01 12:00:00 +0000",
+    "created_at": "2016-09-12 10:30:10 +0000",
+    "boulder_count": 130,
+    "route_count": 94,
+    "categories": 1024,
+    "logo": "5b02097b322ec87df6512f220ddaac59",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "bergstation"
+  },
+  "gym_id": 4,
+  "share_url": "https://zlag.vertical-life.info/gyms/bergstation/zlaggables/bouldering/115709/ascents",
+  "route_card_label": "S5.",
+  "parent_name": "Boulderbereich - Süd, S5",
+  "virtual": false,
+  "topo": "46c3696d989fcbae3d7833ee5a322a58",
+  "route_setter": "losl losl",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

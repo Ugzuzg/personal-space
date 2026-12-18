@@ -1,0 +1,256 @@
+{
+  "id": 83765,
+  "name": "Yellow",
+  "notes": null,
+  "difficulty": "V7",
+  "grade": "vl-24",
+  "grading_system": "hueco",
+  "steepness": 6,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-06-28 08:54:23 +0000",
+  "set_at": "2019-06-25 23:00:00 +0000",
+  "expiration_date": "2019-08-26 23:00:00 +0000",
+  "path": [
+    [
+      43,
+      501
+    ],
+    [
+      71,
+      410
+    ],
+    [
+      57,
+      391
+    ],
+    [
+      41,
+      367
+    ],
+    [
+      28,
+      335
+    ],
+    [
+      16,
+      291
+    ],
+    [
+      61,
+      274
+    ],
+    [
+      65,
+      324
+    ],
+    [
+      75,
+      358
+    ],
+    [
+      91,
+      388
+    ],
+    [
+      105,
+      414
+    ],
+    [
+      119,
+      433
+    ],
+    [
+      124,
+      504
+    ],
+    [
+      111,
+      501
+    ],
+    [
+      43,
+      501
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 1,
+  "topo_num": "42053.1.",
+  "color_1": "#FFD700",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Sector 1",
+  "sector_id": 232,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 783,
+  "gym_wall_name": "Slab Barrel Corner Central",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 3,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 66,
+    "name": "The Depot Climbing Centre, Manchester",
+    "town": "Manchester",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "97b3c2221012b45b0e0540d5344e0c36",
+    "share_url": "https://zlag.vertical-life.info/gyms/the-depot-climbing-centre-manchester",
+    "latitude": 53.464,
+    "longitude": -2.32082,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-07-13 00:00:00 +0000",
+    "created_at": "2018-06-18 08:36:40 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "78945d86b27c9363b45f3c68240aa102",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "the-depot-climbing-centre-manchester"
+  },
+  "gym_id": 66,
+  "share_url": "https://zlag.vertical-life.info/gyms/the-depot-climbing-centre-manchester/zlaggables/bouldering/83765/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Sector 1, Slab Barrel Corner Central",
+  "virtual": false,
+  "topo": "d914b1b469f93fdd2171388ba1de2c76",
+  "route_setter": "Nathan Phillips",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

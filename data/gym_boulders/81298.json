@@ -1,0 +1,180 @@
+{
+  "id": 81298,
+  "name": "Turkizna",
+  "notes": null,
+  "difficulty": "Srednje težko",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-06-17 15:34:54 +0000",
+  "set_at": "2019-06-17 15:34:15 +0000",
+  "expiration_date": "2019-07-17 15:34:15 +0000",
+  "path": [
+    [
+      530,
+      450
+    ],
+    [
+      543,
+      403
+    ],
+    [
+      566,
+      362
+    ],
+    [
+      652,
+      238
+    ],
+    [
+      640,
+      189
+    ],
+    [
+      828,
+      204
+    ],
+    [
+      816,
+      263
+    ],
+    [
+      737,
+      451
+    ],
+    [
+      530,
+      449
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 7,
+  "topo_num": "48572.7.",
+  "color_1": "#0000FF",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Main Area",
+  "sector_id": 328,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1338,
+  "gym_wall_name": "Comp Wall",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 117,
+    "name": "Bolder Scena",
+    "town": "Ljubljana",
+    "country": "Slovenia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "9ccf41e19bf620ffbc254888058fdd3c",
+    "share_url": "https://zlag.vertical-life.info/gyms/bolder-scena",
+    "latitude": 46.073,
+    "longitude": 14.4975,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-03-28 08:00:00 +0000",
+    "created_at": "2019-01-30 14:34:35 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "6e9bfb8e95ac9c901d925785e8aecd41",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "bolder-scena"
+  },
+  "gym_id": 117,
+  "share_url": "https://zlag.vertical-life.info/gyms/bolder-scena/zlaggables/bouldering/81298/ascents",
+  "route_card_label": "7.",
+  "parent_name": "Main Area, Comp Wall",
+  "virtual": false,
+  "topo": "4fd49f7a2dd41985dbfd57ebf8d7a742",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Zelo lahko"
+    ],
+    [
+      "vl-8",
+      "Lahko"
+    ],
+    [
+      "vl-9",
+      "Zmerno"
+    ],
+    [
+      "vl-16",
+      "Srednje težko"
+    ],
+    [
+      "vl-20",
+      "Težko"
+    ],
+    [
+      "vl-25",
+      "Zelo težko"
+    ],
+    [
+      "vl-30",
+      "Ekstremno"
+    ]
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 52166,
+  "name": "Blue",
+  "notes": "",
+  "difficulty": "V4-6",
+  "grade": "vl-21",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-01-18 11:22:52 +0000",
+  "set_at": "2019-01-17 00:00:00 +0000",
+  "expiration_date": "2019-03-21 00:00:00 +0000",
+  "path": [
+    [
+      572,
+      473
+    ],
+    [
+      572,
+      455
+    ],
+    [
+      641,
+      189
+    ],
+    [
+      756,
+      190
+    ],
+    [
+      826,
+      306
+    ],
+    [
+      822,
+      461
+    ],
+    [
+      822,
+      479
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 4,
+  "topo_num": "48336.4.",
+  "color_1": "#0000ff",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "The Islands & Circuit Board",
+  "sector_id": 301,
+  "archived": true,
+  "hold_manufacturer": "Kingdom Climb",
+  "gym_wall_id": 1203,
+  "gym_wall_name": "Island 3",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 6,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 4,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 88,
+    "name": "HarroWall Climbing Centre",
+    "town": "Harrow On The Hill",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "7db418580b564a74727211befb065233",
+    "share_url": "https://zlag.vertical-life.info/gyms/harrowall-climbing-centre",
+    "latitude": 51.5807,
+    "longitude": -0.34436,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2019-01-18 08:00:00 +0000",
+    "created_at": "2018-09-14 08:41:57 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "49fc1f22dad780275f97addb1a55dd7d",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "harrowall-climbing-centre"
+  },
+  "gym_id": 88,
+  "share_url": "https://zlag.vertical-life.info/gyms/harrowall-climbing-centre/zlaggables/bouldering/52166/ascents",
+  "route_card_label": "4.",
+  "parent_name": "The Islands & Circuit Board, Island 3",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Vintro"
+    ],
+    [
+      "vl-9",
+      "V0-1"
+    ],
+    [
+      "vl-16",
+      "V0-2"
+    ],
+    [
+      "vl-17",
+      "V2-3"
+    ],
+    [
+      "vl-20",
+      "V3-4"
+    ],
+    [
+      "vl-21",
+      "V4-5"
+    ],
+    [
+      "vl-25",
+      "V4-6"
+    ],
+    [
+      "vl-30",
+      "V6-8+"
+    ],
+    [
+      "vl-31",
+      "V0-9"
+    ],
+    [
+      "vl-32",
+      "V0-5"
+    ]
+  ]
+}

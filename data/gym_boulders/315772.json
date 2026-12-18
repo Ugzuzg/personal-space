@@ -1,0 +1,201 @@
+{
+  "id": 315772,
+  "name": "Analogia",
+  "notes": null,
+  "difficulty": "Black",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-01-31 15:06:25 +0000",
+  "set_at": "2022-01-31 15:05:45 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      131,
+      137
+    ],
+    [
+      255,
+      456
+    ],
+    [
+      279,
+      494
+    ],
+    [
+      279,
+      524
+    ],
+    [
+      310,
+      528
+    ],
+    [
+      379,
+      526
+    ],
+    [
+      700,
+      510
+    ],
+    [
+      730,
+      503
+    ],
+    [
+      728,
+      479
+    ],
+    [
+      807,
+      357
+    ],
+    [
+      811,
+      250
+    ],
+    [
+      744,
+      228
+    ],
+    [
+      359,
+      150
+    ],
+    [
+      149,
+      130
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "50319.1.",
+  "color_1": "#FFFFFF",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldern",
+  "sector_id": 366,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1519,
+  "gym_wall_name": "Bishop",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 9,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 2,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 8,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 128,
+    "name": "einstein Boulderhalle Duisburg",
+    "town": "Duisburg",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "936e22e25910e7b2538d379f2ef26bac",
+    "share_url": "https://zlag.vertical-life.info/gyms/einstein-boulderhalle-duisburg",
+    "latitude": 51.432,
+    "longitude": 6.7432,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-09-10 11:00:00 +0000",
+    "created_at": "2019-03-27 14:49:47 +0000",
+    "boulder_count": 220,
+    "route_count": 0,
+    "categories": 1024,
+    "logo": "cd1989209f4a86b64f083e21569df9d8",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/einstein-boulderhalle-duisburg/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "einstein-boulderhalle-duisburg"
+  },
+  "gym_id": 128,
+  "share_url": "https://zlag.vertical-life.info/gyms/einstein-boulderhalle-duisburg/zlaggables/bouldering/315772/ascents",
+  "route_card_label": "B31.",
+  "parent_name": "Bouldern, Bishop",
+  "virtual": false,
+  "topo": "e774d6bf64c7fe7b29f05174f77c0e21",
+  "route_setter": "Juli Henz",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Yellow"
+    ],
+    [
+      "vl-8",
+      "Blue"
+    ],
+    [
+      "vl-9",
+      "Red"
+    ],
+    [
+      "vl-16",
+      "Green"
+    ],
+    [
+      "vl-20",
+      "Black"
+    ],
+    [
+      "vl-25",
+      "White"
+    ],
+    [
+      "vl-26",
+      "Brown"
+    ]
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": 194888,
+  "name": "338",
+  "notes": null,
+  "difficulty": "grün",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-10-14 11:38:17 +0000",
+  "set_at": "2020-10-12 12:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      39,
+      582
+    ],
+    [
+      442,
+      546
+    ],
+    [
+      492,
+      535
+    ],
+    [
+      515,
+      439
+    ],
+    [
+      632,
+      370
+    ],
+    [
+      446,
+      317
+    ],
+    [
+      449,
+      122
+    ],
+    [
+      438,
+      118
+    ],
+    [
+      43,
+      444
+    ],
+    [
+      39,
+      582
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "40728.1.",
+  "color_1": "#FFFFFF",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich EG",
+  "sector_id": 190,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 614,
+  "gym_wall_name": "Sektor 1",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 6,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 55,
+    "name": "Oldenbloc",
+    "town": "Oldenburg",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "f9fb047df8ba63312d0cc9cce1fa9bcb",
+    "share_url": "https://zlag.vertical-life.info/gyms/oldenbloc",
+    "latitude": 53.1571,
+    "longitude": 8.20115,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-11-25 23:00:00 +0000",
+    "published_at": "2018-05-16 08:00:00 +0000",
+    "created_at": "2018-05-07 12:27:10 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "dfb75b94dc7a6b8248b7f5b8fc44deb8",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/oldenbloc/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "oldenbloc"
+  },
+  "gym_id": 55,
+  "share_url": "https://zlag.vertical-life.info/gyms/oldenbloc/zlaggables/bouldering/194888/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Boulderbereich EG, Sektor 1",
+  "virtual": false,
+  "topo": "e6d6c19c8f3cf7f82cee7a26b1bcf25d",
+  "route_setter": "Florian K.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Einsteiger"
+    ],
+    [
+      "vl-9",
+      "leicht"
+    ],
+    [
+      "vl-16",
+      "mittel"
+    ],
+    [
+      "vl-17",
+      "Wundertüte"
+    ],
+    [
+      "vl-20",
+      "schwer"
+    ],
+    [
+      "vl-26",
+      "sehr schwer"
+    ],
+    [
+      "vl-30",
+      "sack schwer"
+    ]
+  ]
+}

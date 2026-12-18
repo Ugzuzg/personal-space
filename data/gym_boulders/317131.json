@@ -1,0 +1,164 @@
+{
+  "id": 317131,
+  "name": "Prises Rouges",
+  "notes": null,
+  "difficulty": " niveau BLEU",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-02-03 16:02:50 +0000",
+  "set_at": "2022-02-03 16:02:22 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      19,
+      249
+    ],
+    [
+      245,
+      257
+    ],
+    [
+      433,
+      257
+    ],
+    [
+      468,
+      413
+    ],
+    [
+      350,
+      394
+    ],
+    [
+      8,
+      428
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "74277.1.",
+  "color_1": "#15d3f9",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "L'Espace Bloc",
+  "sector_id": 693,
+  "archived": true,
+  "hold_manufacturer": "Kingdom Climb",
+  "gym_wall_id": 2751,
+  "gym_wall_name": "Le U",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 5,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 2,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 2,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2068,
+    "name": "El Cap Escalade",
+    "town": "Saint-Herblain",
+    "country": "France",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "fbd014f704ed67de30e6822bc453d79a",
+    "share_url": "https://zlag.vertical-life.info/gyms/elcap-escalade",
+    "latitude": 47.2241,
+    "longitude": -1.64145,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:16 +0000",
+    "published_at": null,
+    "created_at": "2020-06-23 12:49:02 +0000",
+    "boulder_count": 0,
+    "route_count": 139,
+    "categories": 1048,
+    "logo": "e671ffb04bff367c2bf46bf255cf1984",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "elcap-escalade"
+  },
+  "gym_id": 2068,
+  "share_url": "https://zlag.vertical-life.info/gyms/elcap-escalade/zlaggables/bouldering/317131/ascents",
+  "route_card_label": "C.",
+  "parent_name": "L'Espace Bloc, Le U",
+  "virtual": false,
+  "topo": "5238fc74acfe7f4e97d285f603d8cd4c",
+  "route_setter": "maxime Chatellier",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      " niveau JAUNE"
+    ],
+    [
+      "vl-9",
+      " niveau VERT"
+    ],
+    [
+      "vl-16",
+      " niveau BLEU"
+    ],
+    [
+      "vl-20",
+      " niveau ROUGE"
+    ],
+    [
+      "vl-25",
+      " niveau NOIR"
+    ],
+    [
+      "vl-30",
+      " niveau BLANC"
+    ]
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "id": 37922,
+  "name": "Igor er mejo",
+  "notes": "",
+  "difficulty": "VeryHard (Giallo)",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 9,
+  "style": "ae",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-10-18 14:23:34 +0000",
+  "set_at": "2018-10-18 00:00:00 +0000",
+  "expiration_date": "2018-11-17 00:00:00 +0000",
+  "path": [
+    [
+      812,
+      486
+    ],
+    [
+      810,
+      435
+    ],
+    [
+      678,
+      293
+    ],
+    [
+      678,
+      268
+    ],
+    [
+      709,
+      154
+    ],
+    [
+      917,
+      159
+    ],
+    [
+      880,
+      343
+    ],
+    [
+      911,
+      362
+    ],
+    [
+      936,
+      440
+    ],
+    [
+      936,
+      491
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 3,
+  "topo_num": "45281.3.",
+  "color_1": "#9400d3",
+  "color_2": "",
+  "two_start_holds": true,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Indoor Boulder Area",
+  "sector_id": 250,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 943,
+  "gym_wall_name": "La Grotta",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 3.5,
+    "ratings_count": 2,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 2,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 81,
+    "name": "Monkey Island Roma",
+    "town": "Rome",
+    "country": "Italy",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 18,
+      "vl-9": 30,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 37,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 30,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 14,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 4,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "0afdfb10f891e820a843cfaf13fdf3f7",
+    "share_url": "https://zlag.vertical-life.info/gyms/monkey-island-roma",
+    "latitude": 41.892,
+    "longitude": 12.3845,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-09-03 08:00:00 +0000",
+    "created_at": "2018-08-24 13:42:31 +0000",
+    "boulder_count": 133,
+    "route_count": 0,
+    "categories": 16,
+    "logo": "f4f7fad1971c036f0fcf9584b41a2452",
+    "sponsor_logo": "c03e095185ca51181494ae350dd16ece",
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/monkey-island-roma/checkins",
+      "temporarily_closed": false,
+      "current_occupancy": 2,
+      "updated_at": "2023-01-29 09:17:24 +0000",
+      "max_occupancy": 84
+    },
+    "published": true,
+    "slug": "monkey-island-roma"
+  },
+  "gym_id": 81,
+  "share_url": "https://zlag.vertical-life.info/gyms/monkey-island-roma/zlaggables/bouldering/37922/ascents",
+  "route_card_label": "GR3.",
+  "parent_name": "Indoor Boulder Area, La Grotta",
+  "virtual": false,
+  "topo": "3ff0ee5e0eeab4ba21e2327dc6248fd1",
+  "route_setter": "Marco Iacono",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Bianco (Facile)"
+    ],
+    [
+      "vl-9",
+      "Blu (Medio / Facile)"
+    ],
+    [
+      "vl-16",
+      "Verde (Medio / Difficile)"
+    ],
+    [
+      "vl-20",
+      "Giallo (Difficile)"
+    ],
+    [
+      "vl-25",
+      "Rosso (Molto difficile)"
+    ],
+    [
+      "vl-30",
+      "Nero (Estremo)"
+    ]
+  ]
+}

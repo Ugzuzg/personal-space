@@ -1,0 +1,148 @@
+{
+  "id": 221464,
+  "name": "Blue",
+  "notes": null,
+  "difficulty": "▼▼▼▼",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-12-28 21:16:46 +0000",
+  "set_at": "2020-12-28 21:16:40 +0000",
+  "expiration_date": "2021-03-28 20:16:40 +0000",
+  "path": [
+    [
+      501,
+      576
+    ],
+    [
+      644,
+      532
+    ],
+    [
+      702,
+      531
+    ],
+    [
+      700,
+      506
+    ],
+    [
+      845,
+      288
+    ],
+    [
+      831,
+      146
+    ],
+    [
+      735,
+      141
+    ],
+    [
+      547,
+      94
+    ],
+    [
+      499,
+      574
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 12,
+  "topo_num": "46746.12.5",
+  "color_1": "#0000ff",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 280,
+  "archived": false,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1104,
+  "gym_wall_name": "Soccerball",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 4,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 3,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 221464,
+    "name": "Blue"
+  },
+  "gym_id": 93,
+  "share_url": "https://zlag.vertical-life.info/gyms/vertical-ventures-st-pete/zlaggables/bouldering/221464/ascents",
+  "route_card_label": "12.5",
+  "parent_name": "Bouldering, Soccerball",
+  "virtual": false,
+  "topo": "ffa6a79de95e168402b00ed44e1dd6f8",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "▼"
+    ],
+    [
+      "vl-9",
+      "▼▼"
+    ],
+    [
+      "vl-16",
+      "▼▼▼"
+    ],
+    [
+      "vl-20",
+      "▼▼▼▼"
+    ],
+    [
+      "vl-25",
+      "▼▼▼▼▼"
+    ],
+    [
+      "vl-30",
+      "▼▼▼▼▼▼"
+    ]
+  ]
+}

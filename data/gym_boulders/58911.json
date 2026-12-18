@@ -1,0 +1,287 @@
+{
+  "id": 58911,
+  "name": "Breadline",
+  "notes": null,
+  "difficulty": "Orange",
+  "grade": "vl-10",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-02-21 13:50:03 +0000",
+  "set_at": "2019-02-21 13:49:28 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      370,
+      234
+    ],
+    [
+      361,
+      303
+    ],
+    [
+      370,
+      354
+    ],
+    [
+      403,
+      399
+    ],
+    [
+      393,
+      454
+    ],
+    [
+      395,
+      474
+    ],
+    [
+      602,
+      513
+    ],
+    [
+      604,
+      492
+    ],
+    [
+      602,
+      345
+    ],
+    [
+      631,
+      303
+    ],
+    [
+      656,
+      213
+    ],
+    [
+      656,
+      208
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "37599.2.",
+  "color_1": "#ffa500",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich",
+  "sector_id": 155,
+  "archived": true,
+  "hold_manufacturer": "Lapis",
+  "gym_wall_id": 450,
+  "gym_wall_name": "Boulder 3",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 43,
+    "name": "DAV Kletter- und Boulderzentrum Gießen",
+    "town": "Gießen",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 2,
+      "vl-4": 0,
+      "vl-5": 8,
+      "vl-6": 1,
+      "vl-7": 4,
+      "vl-8": 5,
+      "vl-9": 6,
+      "vl-10": 10,
+      "vl-11": 0,
+      "vl-12": 8,
+      "vl-13": 0,
+      "vl-14": 13,
+      "vl-15": 0,
+      "vl-16": 11,
+      "vl-17": 15,
+      "vl-18": 8,
+      "vl-19": 11,
+      "vl-20": 0,
+      "vl-21": 2,
+      "vl-22": 4,
+      "vl-23": 6,
+      "vl-24": 2,
+      "vl-25": 1,
+      "vl-26": 2,
+      "vl-27": 1,
+      "vl-28": 1,
+      "vl-29": 1,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 3,
+      "vl-2": 0,
+      "vl-3": 1,
+      "vl-4": 0,
+      "vl-5": 4,
+      "vl-6": 5,
+      "vl-7": 8,
+      "vl-8": 15,
+      "vl-9": 15,
+      "vl-10": 5,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 1,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 2,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "86e371605cc953cad4a0749dc0ff8594",
+    "share_url": "https://zlag.vertical-life.info/gyms/dav-kletterzentrum-giessen",
+    "latitude": 50.5894,
+    "longitude": 8.72521,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-03-21 08:00:00 +0000",
+    "created_at": "2018-02-27 08:01:38 +0000",
+    "boulder_count": 59,
+    "route_count": 122,
+    "categories": 24,
+    "logo": "de790655fb394248c9d74dabdec2ee5f",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/dav-kletterzentrum-giessen/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "dav-kletterzentrum-giessen"
+  },
+  "gym_id": 43,
+  "share_url": "https://zlag.vertical-life.info/gyms/dav-kletterzentrum-giessen/zlaggables/bouldering/58911/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Boulderbereich, Boulder 3",
+  "virtual": false,
+  "topo": "c362e8c17612e83ef66f3dc2448f1399",
+  "route_setter": "Torben  Harz",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "1 Kids"
+    ],
+    [
+      "vl-2",
+      "2 Kids"
+    ],
+    [
+      "vl-3",
+      "3 Kids"
+    ],
+    [
+      "vl-4",
+      "4 Kids"
+    ],
+    [
+      "vl-5",
+      "Joker"
+    ],
+    [
+      "vl-6",
+      "1"
+    ],
+    [
+      "vl-7",
+      "2"
+    ],
+    [
+      "vl-8",
+      "3"
+    ],
+    [
+      "vl-9",
+      "4"
+    ],
+    [
+      "vl-10",
+      "5"
+    ],
+    [
+      "vl-16",
+      "6"
+    ],
+    [
+      "vl-20",
+      "7"
+    ]
+  ]
+}

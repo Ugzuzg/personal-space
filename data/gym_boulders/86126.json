@@ -1,0 +1,248 @@
+{
+  "id": 86126,
+  "name": "White",
+  "notes": null,
+  "difficulty": "V9",
+  "grade": "vl-27",
+  "grading_system": "hueco",
+  "steepness": 11,
+  "style": "aes",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-07-09 22:45:24 +0000",
+  "set_at": "2019-07-09 22:45:01 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      576,
+      503
+    ],
+    [
+      655,
+      504
+    ],
+    [
+      812,
+      532
+    ],
+    [
+      855,
+      544
+    ],
+    [
+      812,
+      127
+    ],
+    [
+      792,
+      125
+    ],
+    [
+      694,
+      123
+    ],
+    [
+      553,
+      123
+    ],
+    [
+      555,
+      172
+    ],
+    [
+      557,
+      277
+    ],
+    [
+      562,
+      376
+    ],
+    [
+      572,
+      408
+    ],
+    [
+      577,
+      501
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "45584.3.",
+  "color_1": "#ffffff",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering 1st Floor",
+  "sector_id": 252,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 933,
+  "gym_wall_name": "L.O.B./Buddha",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 2,
+    "ratings_count": 2,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 2,
+    "c": 0,
+    "s": 2
+  },
+  "gym": {
+    "id": 80,
+    "name": "Movement LIC",
+    "town": "Long Island City",
+    "country": "New York, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "51b65cdd44ed40a91cf62e7bad581815",
+    "share_url": "https://zlag.vertical-life.info/gyms/movement-lic",
+    "latitude": 40.7487,
+    "longitude": -73.9488,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-09-27 12:00:00 +0000",
+    "created_at": "2018-08-21 13:18:59 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "3dae95431ab3f58bd95fe0bbbd3af90b",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "movement-lic"
+  },
+  "gym_id": 80,
+  "share_url": "https://zlag.vertical-life.info/gyms/movement-lic/zlaggables/bouldering/86126/ascents",
+  "route_card_label": "BR.",
+  "parent_name": "Bouldering 1st Floor, L.O.B./Buddha",
+  "virtual": false,
+  "topo": "4252cf6615cdd8ca2039607c07b197a0",
+  "route_setter": "Eddie  Pandolfino",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

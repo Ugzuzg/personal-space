@@ -1,0 +1,208 @@
+{
+  "id": 33641,
+  "name": "Heimspiel 79",
+  "notes": "",
+  "difficulty": "grün",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-09-18 14:15:55 +0000",
+  "set_at": "2018-09-18 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      499,
+      189
+    ],
+    [
+      493,
+      226
+    ],
+    [
+      493,
+      257
+    ],
+    [
+      506,
+      340
+    ],
+    [
+      518,
+      423
+    ],
+    [
+      490,
+      478
+    ],
+    [
+      684,
+      468
+    ],
+    [
+      748,
+      465
+    ],
+    [
+      828,
+      464
+    ],
+    [
+      824,
+      385
+    ],
+    [
+      826,
+      323
+    ],
+    [
+      846,
+      268
+    ],
+    [
+      890,
+      210
+    ],
+    [
+      848,
+      206
+    ],
+    [
+      756,
+      197
+    ],
+    [
+      756,
+      197
+    ],
+    [
+      756,
+      197
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "34866.2.",
+  "color_1": "#008000",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Sport 2",
+  "sector_id": 120,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 368,
+  "gym_wall_name": "Diamant",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 23,
+    "comment_count": 0,
+    "rating": 3.5,
+    "ratings_count": 23,
+    "redpoint": 15,
+    "onsight": 0,
+    "flash": 8,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 31,
+    "name": "escaladrome Blocwerk Hannover (escaladrome-bloc-werk-hannover)",
+    "town": "Hannover",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "f78b38d3f9aecfb91f16b1108d36eb64",
+    "share_url": "https://zlag.vertical-life.info/gyms/",
+    "latitude": 52.329,
+    "longitude": 9.78378,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-02-07 08:00:00 +0000",
+    "created_at": "2017-12-05 15:15:22 +0000",
+    "boulder_count": 114,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "3fdd99d3c453caff5230b49bfe2fb7c2",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": false,
+    "slug": null
+  },
+  "gym_id": 31,
+  "share_url": "https://zlag.vertical-life.info/gyms//zlaggables/bouldering/33641/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Sport 2, Diamant",
+  "virtual": false,
+  "topo": "0ec98f36d1d0e1a7dee5263717c85850",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "weiß"
+    ],
+    [
+      "vl-9",
+      "gelb"
+    ],
+    [
+      "vl-16",
+      "grün"
+    ],
+    [
+      "vl-20",
+      "blau"
+    ],
+    [
+      "vl-25",
+      "rot"
+    ],
+    [
+      "vl-30",
+      "schwarz"
+    ]
+  ]
+}

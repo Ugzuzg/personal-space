@@ -1,0 +1,189 @@
+{
+  "id": 320061,
+  "name": "Cochno Prow",
+  "notes": null,
+  "difficulty": "Braun",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": "acf",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-02-14 20:33:39 +0000",
+  "set_at": "2022-02-14 20:33:15 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      45,
+      222
+    ],
+    [
+      110,
+      456
+    ],
+    [
+      110,
+      472
+    ],
+    [
+      196,
+      471
+    ],
+    [
+      201,
+      481
+    ],
+    [
+      251,
+      392
+    ],
+    [
+      300,
+      373
+    ],
+    [
+      417,
+      361
+    ],
+    [
+      425,
+      215
+    ],
+    [
+      249,
+      212
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "81621.1.",
+  "color_1": "#8b4513",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Main Bouldering",
+  "sector_id": 3867,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6239,
+  "gym_wall_name": "Torbogen",
+  "stats": {
+    "video_count": 1,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 1,
+    "b": 0,
+    "e": 0,
+    "c": 1,
+    "s": 0
+  },
+  "gym": {
+    "id": 576,
+    "name": "ROCK INN",
+    "town": "Würzburg",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "71623886cfb789b5a0fbf14e875ac555",
+    "share_url": "https://zlag.vertical-life.info/gyms/rock-inn",
+    "latitude": 49.801,
+    "longitude": 9.97184,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-29 23:00:00 +0000",
+    "published_at": "2020-04-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "f7f88a562994a8ebe93d436eb7128df9",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/rock-inn/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "rock-inn"
+  },
+  "gym_id": 576,
+  "share_url": "https://zlag.vertical-life.info/gyms/rock-inn/zlaggables/bouldering/320061/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Main Bouldering, Torbogen",
+  "virtual": false,
+  "topo": "7d00b5e95717a158aabbd5b049482128",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Gelb"
+    ],
+    [
+      "vl-8",
+      "Orange"
+    ],
+    [
+      "vl-9",
+      "Grün"
+    ],
+    [
+      "vl-10",
+      "Blau"
+    ],
+    [
+      "vl-16",
+      "Rot"
+    ],
+    [
+      "vl-17",
+      "Lila"
+    ],
+    [
+      "vl-20",
+      "Braun"
+    ],
+    [
+      "vl-25",
+      "Weiß"
+    ]
+  ]
+}

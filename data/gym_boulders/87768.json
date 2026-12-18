@@ -1,0 +1,262 @@
+{
+  "id": 87768,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "Pink",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 6,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-07-18 10:45:07 +0000",
+  "set_at": "2019-07-16 23:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      51,
+      684
+    ],
+    [
+      741,
+      656
+    ],
+    [
+      743,
+      587
+    ],
+    [
+      833,
+      466
+    ],
+    [
+      764,
+      61
+    ],
+    [
+      500,
+      142
+    ],
+    [
+      501,
+      174
+    ],
+    [
+      51,
+      141
+    ],
+    [
+      49,
+      479
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "90553.1.",
+  "color_1": "#FF69B4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "2nd Floor Bouldering",
+  "sector_id": 230,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 771,
+  "gym_wall_name": "Vert, Tech & Slab",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 10,
+    "comment_count": 0,
+    "rating": 3.4,
+    "ratings_count": 10,
+    "redpoint": 8,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 63,
+    "name": "Awesome Walls Dublin",
+    "town": "Dublin",
+    "country": "Ireland",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 1,
+      "vl-7": 1,
+      "vl-8": 7,
+      "vl-9": 15,
+      "vl-10": 3,
+      "vl-11": 0,
+      "vl-12": 15,
+      "vl-13": 2,
+      "vl-14": 18,
+      "vl-15": 1,
+      "vl-16": 40,
+      "vl-17": 14,
+      "vl-18": 26,
+      "vl-19": 18,
+      "vl-20": 0,
+      "vl-21": 23,
+      "vl-22": 6,
+      "vl-23": 20,
+      "vl-24": 13,
+      "vl-25": 8,
+      "vl-26": 8,
+      "vl-27": 3,
+      "vl-28": 1,
+      "vl-29": 2,
+      "vl-30": 0,
+      "vl-31": 1,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 22,
+      "vl-8": 19,
+      "vl-9": 24,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 26,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 24,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 21,
+      "vl-26": 10,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 23,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "bc7f2cd71f1f763810e9fea2fdcdb296",
+    "share_url": "https://zlag.vertical-life.info/gyms/awesome-walls-dublin",
+    "latitude": 53.4017,
+    "longitude": -6.31624,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-09-03 08:00:00 +0000",
+    "created_at": "2018-06-05 07:35:33 +0000",
+    "boulder_count": 169,
+    "route_count": 246,
+    "categories": 24,
+    "logo": "bc945f9ac45cd9fc7fade2a9f3050ea3",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "awesome-walls-dublin"
+  },
+  "gym_id": 63,
+  "share_url": "https://zlag.vertical-life.info/gyms/awesome-walls-dublin/zlaggables/bouldering/87768/ascents",
+  "route_card_label": "1.",
+  "parent_name": "2nd Floor Bouldering, Vert, Tech & Slab",
+  "virtual": false,
+  "topo": "5a7998a7cd11c8c8c9f50c13c38db263",
+  "route_setter": "Ricky Bell",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Red"
+    ],
+    [
+      "vl-8",
+      "Blue"
+    ],
+    [
+      "vl-9",
+      "Green"
+    ],
+    [
+      "vl-16",
+      "Orange"
+    ],
+    [
+      "vl-17",
+      "mint"
+    ],
+    [
+      "vl-20",
+      "Black"
+    ],
+    [
+      "vl-25",
+      "Pink"
+    ],
+    [
+      "vl-26",
+      "Purple"
+    ],
+    [
+      "vl-30",
+      "Yellow"
+    ]
+  ]
+}

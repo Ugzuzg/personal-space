@@ -1,0 +1,164 @@
+{
+  "id": 268657,
+  "name": "Blue",
+  "notes": null,
+  "difficulty": "Blue",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 4,
+  "style": "ft",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-08-16 08:40:11 +0000",
+  "set_at": "2021-08-16 08:34:31 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      61,
+      500
+    ],
+    [
+      59,
+      482
+    ],
+    [
+      47,
+      233
+    ],
+    [
+      552,
+      239
+    ],
+    [
+      582,
+      502
+    ],
+    [
+      580,
+      518
+    ],
+    [
+      358,
+      512
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "74073.1.1",
+  "color_1": "#0000ff",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground Floor",
+  "sector_id": 688,
+  "archived": false,
+  "hold_manufacturer": "X-Cult",
+  "gym_wall_id": 2734,
+  "gym_wall_name": "Right Wing  Inside Slab Wall",
+  "stats": {
+    "video_count": 7,
+    "zlag_count": 7,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 6,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 7,
+    "f": 7,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 268657,
+    "name": "Blue"
+  },
+  "gym_id": 2072,
+  "share_url": "https://zlag.vertical-life.info/gyms/climbing-hangar-matchworks/zlaggables/bouldering/268657/ascents",
+  "route_card_label": "1.1",
+  "parent_name": "Ground Floor, Right Wing  Inside Slab Wall",
+  "virtual": false,
+  "topo": "fe261527408e0a1b632b8c6eb75e2192",
+  "route_setter": "Mike Hart",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Grey"
+    ],
+    [
+      "vl-8",
+      "Green"
+    ],
+    [
+      "vl-9",
+      "Orange "
+    ],
+    [
+      "vl-10",
+      "Mint"
+    ],
+    [
+      "vl-16",
+      "Blue"
+    ],
+    [
+      "vl-17",
+      "Purple"
+    ],
+    [
+      "vl-18",
+      "Red"
+    ],
+    [
+      "vl-19",
+      "Pink"
+    ],
+    [
+      "vl-20",
+      "White"
+    ],
+    [
+      "vl-21",
+      "Yellow"
+    ],
+    [
+      "vl-22",
+      "Black"
+    ],
+    [
+      "vl-25",
+      "Wood"
+    ]
+  ]
+}

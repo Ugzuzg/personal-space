@@ -1,0 +1,248 @@
+{
+  "id": 228709,
+  "name": "Yellow",
+  "notes": null,
+  "difficulty": "7B+",
+  "grade": "vl-26",
+  "grading_system": "font",
+  "steepness": 7,
+  "style": "a",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-02-16 15:26:35 +0000",
+  "set_at": "2021-02-16 15:26:12 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      342,
+      550
+    ],
+    [
+      279,
+      577
+    ],
+    [
+      53,
+      559
+    ],
+    [
+      34,
+      546
+    ],
+    [
+      36,
+      362
+    ],
+    [
+      126,
+      211
+    ],
+    [
+      194,
+      169
+    ],
+    [
+      269,
+      179
+    ],
+    [
+      396,
+      210
+    ],
+    [
+      479,
+      282
+    ],
+    [
+      342,
+      550
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 6,
+  "topo_num": "41875.6.",
+  "color_1": "#ffd700",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 205,
+  "archived": true,
+  "hold_manufacturer": "Core",
+  "gym_wall_id": 682,
+  "gym_wall_name": "B Sektionen",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 1,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 228709,
+    "name": "Yellow"
+  },
+  "gym_id": 60,
+  "share_url": "https://zlag.vertical-life.info/gyms/klattercentret-uppsala/zlaggables/bouldering/228709/ascents",
+  "route_card_label": "6.",
+  "parent_name": "Bouldering, B Sektionen",
+  "virtual": false,
+  "topo": "2cf73c24f42177049d64093316ec3bcb",
+  "route_setter": "Øyvind  Sæbjørnsen ",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

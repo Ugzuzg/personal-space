@@ -1,0 +1,220 @@
+{
+  "id": 86013,
+  "name": "Bright yellow",
+  "notes": null,
+  "difficulty": "V4",
+  "grade": "vl-19",
+  "grading_system": "hueco",
+  "steepness": 0,
+  "style": "a",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-07-09 15:56:34 +0000",
+  "set_at": "2019-07-09 15:56:09 +0000",
+  "expiration_date": "2019-08-08 00:00:00 +0000",
+  "path": [
+    [
+      310,
+      468
+    ],
+    [
+      641,
+      469
+    ],
+    [
+      640,
+      176
+    ],
+    [
+      366,
+      176
+    ],
+    [
+      365,
+      209
+    ],
+    [
+      310,
+      444
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "49609.2.",
+  "color_1": "#FFFF00",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 339,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1388,
+  "gym_wall_name": "30/45/60",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 115,
+    "name": "Movement Harlem",
+    "town": "New York City",
+    "country": "NY, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "5f6c2c737c85156a2586913cfce64df5",
+    "share_url": "https://zlag.vertical-life.info/gyms/movement-harlem",
+    "latitude": 40.8093,
+    "longitude": -73.9504,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-05-21 07:59:32 +0000",
+    "created_at": "2019-01-24 07:55:51 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "68ffe905eabb192f61aab3ba257a9200",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "movement-harlem"
+  },
+  "gym_id": 115,
+  "share_url": "https://zlag.vertical-life.info/gyms/movement-harlem/zlaggables/bouldering/86013/ascents",
+  "route_card_label": "45.",
+  "parent_name": "Bouldering, 30/45/60",
+  "virtual": false,
+  "topo": "f62aa2570be779c7b12ef4d3536b4e0b",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

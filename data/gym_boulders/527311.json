@@ -1,0 +1,338 @@
+{
+  "id": 527311,
+  "name": "Orange",
+  "notes": null,
+  "difficulty": "6C",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 15,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-06-20 09:06:50 +0000",
+  "set_at": "2024-06-07 12:00:00 +0000",
+  "expiration_date": "2024-08-06 00:00:00 +0000",
+  "path": [
+    [
+      425,
+      576
+    ],
+    [
+      874,
+      569
+    ],
+    [
+      921,
+      588
+    ],
+    [
+      969,
+      585
+    ],
+    [
+      968,
+      160
+    ],
+    [
+      931,
+      154
+    ],
+    [
+      448,
+      149
+    ],
+    [
+      465,
+      424
+    ],
+    [
+      423,
+      544
+    ],
+    [
+      425,
+      574
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "22292.2.",
+  "color_1": "#ffa500",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "EG",
+  "sector_id": 38,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 118,
+  "gym_wall_name": "Barbieland",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 8,
+    "comment_count": 0,
+    "rating": 3.8,
+    "ratings_count": 4,
+    "redpoint": 6,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 2,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 9,
+    "name": "boulderbar Salzburg",
+    "town": "Salzburg",
+    "country": "Austria",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 3,
+      "vl-4": 3,
+      "vl-5": 5,
+      "vl-6": 6,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 10,
+      "vl-10": 21,
+      "vl-11": 24,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 25,
+      "vl-17": 19,
+      "vl-18": 26,
+      "vl-19": 14,
+      "vl-20": 24,
+      "vl-21": 14,
+      "vl-22": 16,
+      "vl-23": 11,
+      "vl-24": 13,
+      "vl-25": 2,
+      "vl-26": 2,
+      "vl-27": 0,
+      "vl-28": 2,
+      "vl-29": 1,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "8a4b8b25c46136a45f95cd9b1760fd11",
+    "share_url": "https://zlag.vertical-life.info/gyms/boulderbar-salzburg",
+    "latitude": 47.811,
+    "longitude": 13.0611,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-01-01 12:00:00 +0000",
+    "created_at": "2016-12-19 12:40:58 +0000",
+    "boulder_count": 241,
+    "route_count": 0,
+    "categories": 16,
+    "logo": "c54ec641383985cacc1816fb25f54e1f",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "boulderbar-salzburg"
+  },
+  "gym_id": 9,
+  "share_url": "https://zlag.vertical-life.info/gyms/boulderbar-salzburg/zlaggables/bouldering/527311/ascents",
+  "route_card_label": "2.",
+  "parent_name": "EG, Barbieland",
+  "virtual": false,
+  "topo": "a7424b3534a8f677b21f61a543601363",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-2",
+      "3"
+    ],
+    [
+      "vl-3",
+      "4A"
+    ],
+    [
+      "vl-4",
+      "4B"
+    ],
+    [
+      "vl-5",
+      "4C"
+    ],
+    [
+      "vl-6",
+      "BOULDERBÄR"
+    ],
+    [
+      "vl-7",
+      "Wall of Fame"
+    ],
+    [
+      "vl-8",
+      "Kids-Climbing-Series"
+    ],
+    [
+      "vl-9",
+      "5A"
+    ],
+    [
+      "vl-10",
+      "5B"
+    ],
+    [
+      "vl-11",
+      "5C"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-20",
+      "6C"
+    ],
+    [
+      "vl-21",
+      "6C+"
+    ],
+    [
+      "vl-22",
+      "7A"
+    ],
+    [
+      "vl-23",
+      "7A+"
+    ],
+    [
+      "vl-24",
+      "7B"
+    ],
+    [
+      "vl-25",
+      "7B+"
+    ],
+    [
+      "vl-26",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ]
+  ]
+}

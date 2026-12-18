@@ -1,0 +1,258 @@
+{
+  "id": 558433,
+  "name": "schwarz",
+  "notes": null,
+  "difficulty": "B1",
+  "grade": "vl-7",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 1,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-11-12 16:12:19 +0000",
+  "set_at": "2024-11-12 16:10:29 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      522,
+      208
+    ],
+    [
+      495,
+      483
+    ],
+    [
+      496,
+      511
+    ],
+    [
+      334,
+      521
+    ],
+    [
+      334,
+      490
+    ],
+    [
+      224,
+      151
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "76450.1.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldern 1. Obergeschoß",
+  "sector_id": 723,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2960,
+  "gym_wall_name": "Romantik",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 15,
+    "comment_count": 0,
+    "rating": 4.3,
+    "ratings_count": 3,
+    "redpoint": 3,
+    "onsight": 0,
+    "flash": 12,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 1413,
+    "name": "Kletterzentrum Gaswerk Wädenswil",
+    "town": "Wädenswil",
+    "country": "Switzerland",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 1,
+      "vl-4": 12,
+      "vl-5": 0,
+      "vl-6": 7,
+      "vl-7": 12,
+      "vl-8": 15,
+      "vl-9": 7,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 30,
+      "vl-13": 0,
+      "vl-14": 37,
+      "vl-15": 0,
+      "vl-16": 47,
+      "vl-17": 39,
+      "vl-18": 42,
+      "vl-19": 30,
+      "vl-20": 0,
+      "vl-21": 35,
+      "vl-22": 28,
+      "vl-23": 19,
+      "vl-24": 14,
+      "vl-25": 10,
+      "vl-26": 12,
+      "vl-27": 7,
+      "vl-28": 4,
+      "vl-29": 3,
+      "vl-30": 1,
+      "vl-31": 1,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 8,
+      "vl-7": 16,
+      "vl-8": 32,
+      "vl-9": 42,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 43,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 36,
+      "vl-21": 29,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 14,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "44528199fac1ca3b4239a75b8cea6c5a",
+    "share_url": "https://zlag.vertical-life.info/gyms/kletterzentrum-gaswerk-wadenswil",
+    "latitude": 47.2369,
+    "longitude": 8.63539,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:12 +0000",
+    "published_at": "2020-04-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 220,
+    "route_count": 413,
+    "categories": 24,
+    "logo": "93e18458b8059f7d2f34c30679f85c23",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "kletterzentrum-gaswerk-wadenswil"
+  },
+  "gym_id": 1413,
+  "share_url": "https://zlag.vertical-life.info/gyms/kletterzentrum-gaswerk-wadenswil/zlaggables/bouldering/558433/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldern 1. Obergeschoß, Romantik",
+  "virtual": false,
+  "topo": "fd1b62a88d844dcea4f3e6f1bf4761b4",
+  "route_setter": "Dylan Vogt",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-4",
+      "gemäss Vorgabe"
+    ],
+    [
+      "vl-5",
+      "Spraywall"
+    ],
+    [
+      "vl-6",
+      "1"
+    ],
+    [
+      "vl-7",
+      "2"
+    ],
+    [
+      "vl-8",
+      "3"
+    ],
+    [
+      "vl-9",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-20",
+      "6"
+    ],
+    [
+      "vl-21",
+      "7"
+    ],
+    [
+      "vl-25",
+      "8"
+    ],
+    [
+      "vl-30",
+      "Wettkampf-Simulation"
+    ]
+  ]
+}

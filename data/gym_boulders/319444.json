@@ -1,0 +1,180 @@
+{
+  "id": 319444,
+  "name": "White - WBL 19",
+  "notes": null,
+  "difficulty": "V7",
+  "grade": "vl-24",
+  "grading_system": "hueco",
+  "steepness": 0,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-02-10 18:36:56 +0000",
+  "set_at": "2022-02-10 18:36:42 +0000",
+  "expiration_date": "2022-05-11 17:36:42 +0000",
+  "path": [
+    [
+      334,
+      116
+    ],
+    [
+      458,
+      108
+    ],
+    [
+      576,
+      120
+    ],
+    [
+      710,
+      128
+    ],
+    [
+      652,
+      517
+    ],
+    [
+      532,
+      518
+    ],
+    [
+      417,
+      513
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 10,
+  "topo_num": "50262.10.",
+  "color_1": "#FFFFFF",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground Floor Bouldering",
+  "sector_id": 360,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1498,
+  "gym_wall_name": "Farside",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 122,
+    "name": "Parthian Climbing Manchester",
+    "town": "Manchester",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "0317e092ae1d9db3cb0199d0d0618f41",
+    "share_url": "https://zlag.vertical-life.info/gyms/manchester-climbing-centre",
+    "latitude": 53.4694,
+    "longitude": -2.20384,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-06-20 08:00:00 +0000",
+    "created_at": "2019-03-07 15:10:14 +0000",
+    "boulder_count": 34,
+    "route_count": 167,
+    "categories": 1024,
+    "logo": "dd72d9b03411ea619720988dcd33494f",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "manchester-climbing-centre"
+  },
+  "gym_id": 122,
+  "share_url": "https://zlag.vertical-life.info/gyms/manchester-climbing-centre/zlaggables/bouldering/319444/ascents",
+  "route_card_label": "10.",
+  "parent_name": "Ground Floor Bouldering, Farside",
+  "virtual": false,
+  "topo": "1ebe8e4fe8c29eadbe5c6ba0996c8b97",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0-V1"
+    ],
+    [
+      "vl-9",
+      "V1-V2"
+    ],
+    [
+      "vl-10",
+      "V2-V3"
+    ],
+    [
+      "vl-11",
+      "V3-V4"
+    ],
+    [
+      "vl-16",
+      "V4-V5"
+    ],
+    [
+      "vl-17",
+      "V5-V6"
+    ],
+    [
+      "vl-20",
+      "V6-V7"
+    ],
+    [
+      "vl-25",
+      "V7+"
+    ]
+  ]
+}

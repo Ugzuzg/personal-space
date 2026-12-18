@@ -1,0 +1,267 @@
+{
+  "id": 240338,
+  "name": "Sadistic sandsnack",
+  "notes": null,
+  "difficulty": "Vit tejp",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": "f",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-04-22 07:12:27 +0000",
+  "set_at": "2021-04-22 07:11:35 +0000",
+  "expiration_date": "2021-05-22 07:11:35 +0000",
+  "path": [
+    [
+      447,
+      627
+    ],
+    [
+      448,
+      590
+    ],
+    [
+      496,
+      427
+    ],
+    [
+      490,
+      385
+    ],
+    [
+      468,
+      387
+    ],
+    [
+      467,
+      372
+    ],
+    [
+      446,
+      292
+    ],
+    [
+      663,
+      294
+    ],
+    [
+      685,
+      295
+    ],
+    [
+      713,
+      394
+    ],
+    [
+      753,
+      621
+    ],
+    [
+      668,
+      614
+    ],
+    [
+      448,
+      628
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 11,
+  "topo_num": "37213.11.",
+  "color_1": "#ff69b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 137,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 398,
+  "gym_wall_name": "DJ-väggen",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 36,
+    "name": "Klätterverket Sickla",
+    "town": "Nacka",
+    "country": "Sweden",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 3,
+      "vl-5": 0,
+      "vl-6": 2,
+      "vl-7": 2,
+      "vl-8": 2,
+      "vl-9": 5,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 5,
+      "vl-13": 0,
+      "vl-14": 9,
+      "vl-15": 0,
+      "vl-16": 9,
+      "vl-17": 7,
+      "vl-18": 8,
+      "vl-19": 8,
+      "vl-20": 0,
+      "vl-21": 10,
+      "vl-22": 4,
+      "vl-23": 6,
+      "vl-24": 6,
+      "vl-25": 5,
+      "vl-26": 5,
+      "vl-27": 5,
+      "vl-28": 2,
+      "vl-29": 1,
+      "vl-30": 0,
+      "vl-31": 2,
+      "vl-32": 3,
+      "vl-33": 1,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 11,
+      "vl-9": 16,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 23,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 28,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 17,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 14,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "dab2a77b82d80d2fa1d197348307be75",
+    "share_url": "https://zlag.vertical-life.info/gyms/klatterverket",
+    "latitude": 59.3055,
+    "longitude": 18.1218,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-03-16 08:00:00 +0000",
+    "created_at": "2018-01-26 12:19:02 +0000",
+    "boulder_count": 109,
+    "route_count": 110,
+    "categories": 24,
+    "logo": "43f0cb235b672fd440b3aa9c2a285e95",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/klatterverket/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "klatterverket"
+  },
+  "gym_id": 36,
+  "share_url": "https://zlag.vertical-life.info/gyms/klatterverket/zlaggables/bouldering/240338/ascents",
+  "route_card_label": "11.",
+  "parent_name": "Bouldering, DJ-väggen",
+  "virtual": false,
+  "topo": "d911982d610d2aa1a74680638efa6fdf",
+  "route_setter": "Michael Skagvik",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Grön tejp"
+    ],
+    [
+      "vl-9",
+      "Blå tejp"
+    ],
+    [
+      "vl-16",
+      "Röd tejp"
+    ],
+    [
+      "vl-20",
+      "Svart tejp"
+    ],
+    [
+      "vl-25",
+      "Vit tejp"
+    ],
+    [
+      "vl-30",
+      "Silver tejp"
+    ]
+  ]
+}

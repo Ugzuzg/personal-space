@@ -1,0 +1,302 @@
+{
+  "id": 267216,
+  "name": "Orange",
+  "notes": null,
+  "difficulty": "V2",
+  "grade": "vl-16",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-08-09 09:59:59 +0000",
+  "set_at": "2021-08-06 12:00:00 +0000",
+  "expiration_date": "2021-09-24 12:00:00 +0000",
+  "path": [
+    [
+      456,
+      197
+    ],
+    [
+      546,
+      235
+    ],
+    [
+      651,
+      239
+    ],
+    [
+      715,
+      236
+    ],
+    [
+      707,
+      299
+    ],
+    [
+      704,
+      377
+    ],
+    [
+      712,
+      474
+    ],
+    [
+      467,
+      478
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "54750.3.",
+  "color_1": "#fb921d",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Main Area",
+  "sector_id": 431,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1760,
+  "gym_wall_name": "Main",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 21,
+    "comment_count": 0,
+    "rating": 4.8,
+    "ratings_count": 4,
+    "redpoint": 5,
+    "onsight": 0,
+    "flash": 16,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 148,
+    "name": "Rockstar Climbing Centre",
+    "town": "Swindon",
+    "country": "United Kingdom",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 2,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 2,
+      "vl-8": 2,
+      "vl-9": 9,
+      "vl-10": 13,
+      "vl-11": 0,
+      "vl-12": 18,
+      "vl-13": 18,
+      "vl-14": 19,
+      "vl-15": 16,
+      "vl-16": 16,
+      "vl-17": 17,
+      "vl-18": 15,
+      "vl-19": 20,
+      "vl-20": 0,
+      "vl-21": 11,
+      "vl-22": 11,
+      "vl-23": 9,
+      "vl-24": 5,
+      "vl-25": 3,
+      "vl-26": 1,
+      "vl-27": 1,
+      "vl-28": 0,
+      "vl-29": 1,
+      "vl-30": 0,
+      "vl-31": 1,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "17e32f23b74a02a2bb2518a80c6aab88",
+    "share_url": "https://zlag.vertical-life.info/gyms/rockstar-uk",
+    "latitude": 51.583,
+    "longitude": -1.7539,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-11-04 08:41:00 +0000",
+    "created_at": "2019-07-09 13:36:39 +0000",
+    "boulder_count": 0,
+    "route_count": 210,
+    "categories": 24,
+    "logo": "5710ab9c522883259b7079d09617034d",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "rockstar-uk"
+  },
+  "gym_id": 148,
+  "share_url": "https://zlag.vertical-life.info/gyms/rockstar-uk/zlaggables/bouldering/267216/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Main Area, Main",
+  "virtual": false,
+  "topo": "6846fdf3d4df7457fca9b28fa71033b1",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

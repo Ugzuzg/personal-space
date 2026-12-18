@@ -1,0 +1,199 @@
+{
+  "id": 86282,
+  "name": "Magia/P.rosas",
+  "notes": "PLACA",
+  "difficulty": "DIFÍCIL",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 6,
+  "style": "t",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-07-10 14:10:53 +0000",
+  "set_at": "2019-07-10 14:10:29 +0000",
+  "expiration_date": "2019-08-09 00:00:00 +0000",
+  "path": [
+    [
+      173,
+      143
+    ],
+    [
+      417,
+      141
+    ],
+    [
+      301,
+      491
+    ],
+    [
+      23,
+      484
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "45503.3.4",
+  "color_1": "#FFFF00",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 261,
+  "archived": false,
+  "hold_manufacturer": null,
+  "gym_wall_id": 971,
+  "gym_wall_name": "La Placa",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 1,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 1,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 86282,
+    "name": "Magia/P.rosas"
+  },
+  "gym_id": 84,
+  "share_url": "https://zlag.vertical-life.info/gyms/bulderland/zlaggables/bouldering/86282/ascents",
+  "route_card_label": "3.4",
+  "parent_name": "Bouldering, La Placa",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "PRÓXIMAMENTE"
+    ],
+    [
+      "vl-7",
+      "INICIA- CIÓN"
+    ],
+    [
+      "vl-8",
+      "FÁCIL"
+    ],
+    [
+      "vl-9",
+      "MEDIO"
+    ],
+    [
+      "vl-16",
+      "DIFÍCIL"
+    ],
+    [
+      "vl-17",
+      "EURO-HOLDS"
+    ],
+    [
+      "vl-20",
+      "MUY DIFÍCIL"
+    ],
+    [
+      "vl-21",
+      "PRO"
+    ],
+    [
+      "vl-25",
+      "INHUMANO"
+    ]
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": 357129,
+  "name": "Bubblegum",
+  "notes": null,
+  "difficulty": "BLAU",
+  "grade": "vl-8",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-07-04 14:29:34 +0000",
+  "set_at": "2022-07-04 14:41:16 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      397,
+      162
+    ],
+    [
+      426,
+      167
+    ],
+    [
+      428,
+      180
+    ],
+    [
+      714,
+      176
+    ],
+    [
+      781,
+      113
+    ],
+    [
+      789,
+      589
+    ],
+    [
+      720,
+      582
+    ],
+    [
+      686,
+      346
+    ],
+    [
+      660,
+      375
+    ],
+    [
+      432,
+      402
+    ],
+    [
+      414,
+      409
+    ],
+    [
+      354,
+      595
+    ],
+    [
+      328,
+      598
+    ],
+    [
+      402,
+      321
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "75763.2.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Große Halle",
+  "sector_id": 715,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2834,
+  "gym_wall_name": "LINKS MITTE",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 5,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 5,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 648,
+    "name": "Boulderkombinat",
+    "town": "Halle (Saale)",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "4478bbf5881901f006c9128ec447d3fb",
+    "share_url": "https://zlag.vertical-life.info/gyms/boulderkombinat",
+    "latitude": 51.4791,
+    "longitude": 12.0074,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:08 +0000",
+    "published_at": "2020-04-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 119,
+    "route_count": 0,
+    "categories": 1024,
+    "logo": "9cd26623d387b25885f522fb7ca20ad0",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "boulderkombinat"
+  },
+  "gym_id": 648,
+  "share_url": "https://zlag.vertical-life.info/gyms/boulderkombinat/zlaggables/bouldering/357129/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Große Halle, LINKS MITTE",
+  "virtual": false,
+  "topo": "631c710fe2680eb875b7ebc9d15be5ca",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "GELB"
+    ],
+    [
+      "vl-8",
+      "BLAU"
+    ],
+    [
+      "vl-9",
+      "SCHWARZ"
+    ],
+    [
+      "vl-16",
+      "GRÜN"
+    ],
+    [
+      "vl-17",
+      "ROT"
+    ],
+    [
+      "vl-20",
+      "GRAU"
+    ],
+    [
+      "vl-25",
+      "PINK"
+    ],
+    [
+      "vl-30",
+      "ÜBERRASCHUNG"
+    ]
+  ]
+}

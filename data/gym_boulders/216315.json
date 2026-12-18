@@ -1,0 +1,244 @@
+{
+  "id": 216315,
+  "name": "Blue",
+  "notes": null,
+  "difficulty": "V2",
+  "grade": "vl-16",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": "a",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-12-01 15:20:06 +0000",
+  "set_at": "2020-12-01 15:17:04 +0000",
+  "expiration_date": "2021-01-30 15:17:04 +0000",
+  "path": [
+    [
+      437,
+      162
+    ],
+    [
+      456,
+      252
+    ],
+    [
+      433,
+      371
+    ],
+    [
+      434,
+      380
+    ],
+    [
+      402,
+      457
+    ],
+    [
+      397,
+      480
+    ],
+    [
+      549,
+      447
+    ],
+    [
+      656,
+      465
+    ],
+    [
+      717,
+      315
+    ],
+    [
+      715,
+      288
+    ],
+    [
+      751,
+      171
+    ],
+    [
+      561,
+      190
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "54773.3.",
+  "color_1": "#0000ff",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering Room",
+  "sector_id": 432,
+  "archived": true,
+  "hold_manufacturer": "Bleaustone",
+  "gym_wall_id": 1762,
+  "gym_wall_name": "Main Boulder",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 4,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 1,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 2,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 144,
+    "name": "The Climbing Hangar Swansea",
+    "town": "Swansea",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "a720fa8fd0e9a2acf688137a4458a766",
+    "share_url": "https://zlag.vertical-life.info/gyms/the-climbing-hangar-swansea",
+    "latitude": 51.6569,
+    "longitude": -3.90778,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-10-04 07:00:00 +0000",
+    "created_at": "2019-07-02 13:34:54 +0000",
+    "boulder_count": 148,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "ec78d1468f4446b8b9e8ff0e47a0d8ed",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "the-climbing-hangar-swansea"
+  },
+  "gym_id": 144,
+  "share_url": "https://zlag.vertical-life.info/gyms/the-climbing-hangar-swansea/zlaggables/bouldering/216315/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Bouldering Room, Main Boulder",
+  "virtual": false,
+  "topo": "fbde9e7c9db74a556062996b63bbfedc",
+  "route_setter": "Dan Knight",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

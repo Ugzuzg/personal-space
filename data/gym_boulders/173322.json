@@ -1,0 +1,192 @@
+{
+  "id": 173322,
+  "name": "Orange (right)",
+  "notes": null,
+  "difficulty": "ORANGE",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-08-04 12:34:09 +0000",
+  "set_at": "2020-07-25 12:00:00 +0000",
+  "expiration_date": "2020-09-23 12:00:00 +0000",
+  "path": [
+    [
+      172,
+      229
+    ],
+    [
+      107,
+      319
+    ],
+    [
+      80,
+      372
+    ],
+    [
+      96,
+      428
+    ],
+    [
+      175,
+      428
+    ],
+    [
+      282,
+      427
+    ],
+    [
+      289,
+      242
+    ],
+    [
+      189,
+      242
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 6,
+  "topo_num": "73361.6.",
+  "color_1": "#ffa500",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Downstairs",
+  "sector_id": 473,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2725,
+  "gym_wall_name": "Slabs",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 9,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 1,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 7,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 155,
+    "name": "Awesome Walls Stoke",
+    "town": "Stoke-on-Trent",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "37fe24cd43957c4d63894ded7953d74e",
+    "share_url": "https://zlag.vertical-life.info/gyms/awesome-walls-stoke",
+    "latitude": 52.9827,
+    "longitude": -2.115,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-10-01 08:00:00 +0000",
+    "created_at": "2019-08-07 14:37:45 +0000",
+    "boulder_count": 158,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "1dfcf7d20e5d85cb6bbed74893aeeb11",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "awesome-walls-stoke"
+  },
+  "gym_id": 155,
+  "share_url": "https://zlag.vertical-life.info/gyms/awesome-walls-stoke/zlaggables/bouldering/173322/ascents",
+  "route_card_label": "6.",
+  "parent_name": "Downstairs, Slabs",
+  "virtual": false,
+  "topo": "011552825d368858133f035e8c059e32",
+  "route_setter": "Sam Cooper",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "RED"
+    ],
+    [
+      "vl-8",
+      "BLUE"
+    ],
+    [
+      "vl-9",
+      "GREEN"
+    ],
+    [
+      "vl-10",
+      "White 1"
+    ],
+    [
+      "vl-11",
+      "Mint Conditions"
+    ],
+    [
+      "vl-16",
+      "ORANGE"
+    ],
+    [
+      "vl-17",
+      "BLACK"
+    ],
+    [
+      "vl-18",
+      "White 2"
+    ],
+    [
+      "vl-19",
+      "White 3"
+    ],
+    [
+      "vl-20",
+      "PINK"
+    ],
+    [
+      "vl-25",
+      "YELLOW"
+    ]
+  ]
+}

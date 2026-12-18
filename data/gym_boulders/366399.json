@@ -1,0 +1,176 @@
+{
+  "id": 366399,
+  "name": "One Fine Jaguar Tea ",
+  "notes": null,
+  "difficulty": "leicht",
+  "grade": "vl-2",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-08-18 10:00:04 +0000",
+  "set_at": "2022-08-18 09:59:47 +0000",
+  "expiration_date": "2022-12-16 10:59:47 +0000",
+  "path": [
+    [
+      628,
+      187
+    ],
+    [
+      665,
+      191
+    ],
+    [
+      942,
+      188
+    ],
+    [
+      945,
+      486
+    ],
+    [
+      937,
+      486
+    ],
+    [
+      846,
+      478
+    ],
+    [
+      465,
+      468
+    ],
+    [
+      435,
+      294
+    ],
+    [
+      384,
+      178
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 19,
+  "topo_num": "22237.19.",
+  "color_1": "#f5df15",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich - Outdoor",
+  "sector_id": 23,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 88,
+  "gym_wall_name": "Boulderbereich - Outdoor",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 4,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 3,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 6,
+    "name": "City Adventure Center - CAC",
+    "town": "Graz",
+    "country": "Austria",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "d7b2c9afaefc969a9bce5e7fb67ac2cc",
+    "share_url": "https://zlag.vertical-life.info/gyms/cac",
+    "latitude": 47.065,
+    "longitude": 15.4224,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-01-17 11:13:59 +0000",
+    "created_at": "2016-12-05 09:14:50 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "18c79c7f92492600262331a2799d648f",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "cac"
+  },
+  "gym_id": 6,
+  "share_url": "https://zlag.vertical-life.info/gyms/cac/zlaggables/bouldering/366399/ascents",
+  "route_card_label": "19.",
+  "parent_name": "Boulderbereich - Outdoor",
+  "virtual": false,
+  "topo": "c1983f376c5ce46ce900b62959c5875f",
+  "route_setter": "Flo Rotter",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Sehr Leicht"
+    ],
+    [
+      "vl-8",
+      "Leicht"
+    ],
+    [
+      "vl-9",
+      "Mittel"
+    ],
+    [
+      "vl-16",
+      "Schwer"
+    ],
+    [
+      "vl-20",
+      "Sehr Schwer"
+    ],
+    [
+      "vl-25",
+      "Extrem "
+    ]
+  ]
+}

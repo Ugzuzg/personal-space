@@ -1,0 +1,330 @@
+{
+  "id": 462734,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "4+",
+  "grade": "vl-8",
+  "grading_system": "font",
+  "steepness": 7,
+  "style": "t",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-09-21 14:52:53 +0000",
+  "set_at": "2023-09-21 14:52:32 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      403,
+      213
+    ],
+    [
+      403,
+      454
+    ],
+    [
+      407,
+      486
+    ],
+    [
+      594,
+      485
+    ],
+    [
+      592,
+      453
+    ],
+    [
+      612,
+      211
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "67441.2.",
+  "color_1": "#ff69b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 577,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2258,
+  "gym_wall_name": "Kursväggen",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 8,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 6,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 8,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 198,
+    "name": "Klättercentret Västerås",
+    "town": "Västerås",
+    "country": "Sweden",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 3,
+      "vl-5": 0,
+      "vl-6": 5,
+      "vl-7": 2,
+      "vl-8": 8,
+      "vl-9": 6,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 5,
+      "vl-13": 0,
+      "vl-14": 3,
+      "vl-15": 0,
+      "vl-16": 5,
+      "vl-17": 7,
+      "vl-18": 10,
+      "vl-19": 6,
+      "vl-20": 0,
+      "vl-21": 7,
+      "vl-22": 4,
+      "vl-23": 7,
+      "vl-24": 2,
+      "vl-25": 2,
+      "vl-26": 0,
+      "vl-27": 3,
+      "vl-28": 0,
+      "vl-29": 2,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 3,
+      "vl-5": 5,
+      "vl-6": 0,
+      "vl-7": 7,
+      "vl-8": 8,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 8,
+      "vl-13": 0,
+      "vl-14": 8,
+      "vl-15": 0,
+      "vl-16": 8,
+      "vl-17": 6,
+      "vl-18": 10,
+      "vl-19": 7,
+      "vl-20": 0,
+      "vl-21": 11,
+      "vl-22": 5,
+      "vl-23": 8,
+      "vl-24": 7,
+      "vl-25": 5,
+      "vl-26": 2,
+      "vl-27": 1,
+      "vl-28": 1,
+      "vl-29": 1,
+      "vl-30": 1,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "e9f7f6065cca80a10d0621660695f61b",
+    "share_url": "https://zlag.vertical-life.info/gyms/klattercentret-vasteras",
+    "latitude": 59.6369,
+    "longitude": 16.5676,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-05-21 07:59:32 +0000",
+    "created_at": "2020-01-20 15:51:02 +0000",
+    "boulder_count": 112,
+    "route_count": 87,
+    "categories": 24,
+    "logo": "ce68d672c98919d65f4311f9c9d9bb47",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "klattercentret-vasteras"
+  },
+  "gym_id": 198,
+  "share_url": "https://zlag.vertical-life.info/gyms/klattercentret-vasteras/zlaggables/bouldering/462734/ascents",
+  "route_card_label": "K2.",
+  "parent_name": "Bouldering, Kursväggen",
+  "virtual": false,
+  "topo": "1251b2b91a15a7f82927256df038920d",
+  "route_setter": "Livia  Ståhl",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

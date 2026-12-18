@@ -1,0 +1,255 @@
+{
+  "id": 407908,
+  "name": "Orange",
+  "notes": null,
+  "difficulty": "Gul - Veldig Vrient ",
+  "grade": "vl-17",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 15,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-02-02 15:21:12 +0000",
+  "set_at": "2023-02-02 15:20:34 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      343,
+      640
+    ],
+    [
+      345,
+      231
+    ],
+    [
+      381,
+      20
+    ],
+    [
+      704,
+      130
+    ],
+    [
+      742,
+      244
+    ],
+    [
+      736,
+      368
+    ],
+    [
+      681,
+      613
+    ],
+    [
+      379,
+      670
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "84814.1.",
+  "color_1": "#ffa500",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": true,
+  "traverse": false,
+  "sector_name": "Buldring 1",
+  "sector_id": 3886,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6321,
+  "gym_wall_name": "Hula",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 1982,
+    "name": "Klatreverket Torshov",
+    "town": "Oslo",
+    "country": "Norway",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 6,
+      "vl-5": 0,
+      "vl-6": 12,
+      "vl-7": 13,
+      "vl-8": 15,
+      "vl-9": 26,
+      "vl-10": 1,
+      "vl-11": 0,
+      "vl-12": 18,
+      "vl-13": 0,
+      "vl-14": 21,
+      "vl-15": 0,
+      "vl-16": 25,
+      "vl-17": 14,
+      "vl-18": 14,
+      "vl-19": 13,
+      "vl-20": 0,
+      "vl-21": 10,
+      "vl-22": 9,
+      "vl-23": 4,
+      "vl-24": 5,
+      "vl-25": 5,
+      "vl-26": 2,
+      "vl-27": 3,
+      "vl-28": 2,
+      "vl-29": 3,
+      "vl-30": 1,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 10,
+      "vl-9": 24,
+      "vl-10": 29,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 36,
+      "vl-17": 29,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 15,
+      "vl-21": 8,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "ccf1e66ef2a79e12f568d50de93d1178",
+    "share_url": "https://zlag.vertical-life.info/gyms/klatreverket-torshov",
+    "latitude": 59.9351,
+    "longitude": 10.7596,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:16 +0000",
+    "published_at": "2020-05-06 10:08:18 +0000",
+    "created_at": "2020-05-06 10:08:18 +0000",
+    "boulder_count": 151,
+    "route_count": 222,
+    "categories": 24,
+    "logo": "2b14b606aabf900af9cdb6f3e5d7031a",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/klatreverket-torshov/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "klatreverket-torshov"
+  },
+  "gym_id": 1982,
+  "share_url": "https://zlag.vertical-life.info/gyms/klatreverket-torshov/zlaggables/bouldering/407908/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Buldring 1, Hula",
+  "virtual": false,
+  "topo": "386c2c71e073eed865507e652c0eeaec",
+  "route_setter": "Markus Lindahl",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Orange - Opplev Buldring"
+    ],
+    [
+      "vl-9",
+      "Hvit - Nybegynner Buldring "
+    ],
+    [
+      "vl-10",
+      "Grønn - Greit "
+    ],
+    [
+      "vl-16",
+      "Blå - Vrient "
+    ],
+    [
+      "vl-17",
+      "Gul - Veldig Vrient "
+    ],
+    [
+      "vl-20",
+      "Rød - Hardt "
+    ],
+    [
+      "vl-21",
+      "Sort - Ekstremt Hardt  "
+    ],
+    [
+      "vl-25",
+      "Sølv - Next Level"
+    ]
+  ]
+}

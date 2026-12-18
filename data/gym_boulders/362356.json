@@ -1,0 +1,256 @@
+{
+  "id": 362356,
+  "name": "War",
+  "notes": null,
+  "difficulty": "V3",
+  "grade": "vl-17",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": "cs",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-07-27 18:41:39 +0000",
+  "set_at": "2022-07-27 18:41:08 +0000",
+  "expiration_date": "2022-08-24 18:41:08 +0000",
+  "path": [
+    [
+      362,
+      283
+    ],
+    [
+      397,
+      279
+    ],
+    [
+      411,
+      276
+    ],
+    [
+      516,
+      276
+    ],
+    [
+      557,
+      277
+    ],
+    [
+      574,
+      276
+    ],
+    [
+      585,
+      282
+    ],
+    [
+      580,
+      291
+    ],
+    [
+      561,
+      325
+    ],
+    [
+      507,
+      365
+    ],
+    [
+      522,
+      392
+    ],
+    [
+      460,
+      399
+    ],
+    [
+      392,
+      402
+    ],
+    [
+      390,
+      367
+    ],
+    [
+      383,
+      329
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "72466.3.",
+  "color_1": "#FFFFFF",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 669,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2628,
+  "gym_wall_name": "Left",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 1,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 3,
+    "s": 3
+  },
+  "gym": {
+    "id": 1146,
+    "name": "Gritstone Morgantown",
+    "town": "Morgantown",
+    "country": "United States",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "0d0b828dd36c04439571e15988f2307c",
+    "share_url": "https://zlag.vertical-life.info/gyms/gritstone-climbing-scg",
+    "latitude": 39.6117,
+    "longitude": -79.9696,
+    "sportclimbing_grading_system": "yds_plus_minus",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:11 +0000",
+    "published_at": "2020-04-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 94,
+    "route_count": 60,
+    "categories": 1024,
+    "logo": "522fafeece60a5a107cca86313d20616",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "gritstone-climbing-scg"
+  },
+  "gym_id": 1146,
+  "share_url": "https://zlag.vertical-life.info/gyms/gritstone-climbing-scg/zlaggables/bouldering/362356/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Bouldering, Left",
+  "virtual": false,
+  "topo": "2d43d519c82199f7405eb359fcd07806",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

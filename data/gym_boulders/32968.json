@@ -1,0 +1,188 @@
+{
+  "id": 32968,
+  "name": "Lila",
+  "notes": "",
+  "difficulty": "Gelb",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-09-13 12:19:15 +0000",
+  "set_at": "2018-09-13 00:00:00 +0000",
+  "expiration_date": "2018-11-13 00:00:00 +0000",
+  "path": [
+    [
+      275,
+      492
+    ],
+    [
+      267,
+      192
+    ],
+    [
+      147,
+      186
+    ],
+    [
+      32,
+      169
+    ],
+    [
+      9,
+      166
+    ],
+    [
+      26,
+      403
+    ],
+    [
+      12,
+      500
+    ],
+    [
+      11,
+      527
+    ],
+    [
+      43,
+      527
+    ],
+    [
+      114,
+      504
+    ],
+    [
+      275,
+      492
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 14,
+  "topo_num": "33987.14.",
+  "color_1": "#9400d3",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Kleiner Boulder",
+  "sector_id": 117,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 353,
+  "gym_wall_name": "Boulder Unten",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 8,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 8,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 7,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 32,
+    "name": "KletterBar Hannover",
+    "town": "Hanover",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "124b25db65a0f70316959c5d45ab027f",
+    "share_url": "https://zlag.vertical-life.info/gyms/kletterbar-hannover",
+    "latitude": 52.4222,
+    "longitude": 9.72747,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-12-15 15:00:00 +0000",
+    "created_at": "2017-12-05 15:16:58 +0000",
+    "boulder_count": 59,
+    "route_count": 241,
+    "categories": 1048,
+    "logo": "6fbcfb70b9d14d21e8c797bde8094000",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "kletterbar-hannover"
+  },
+  "gym_id": 32,
+  "share_url": "https://zlag.vertical-life.info/gyms/kletterbar-hannover/zlaggables/bouldering/32968/ascents",
+  "route_card_label": "LI.",
+  "parent_name": "Kleiner Boulder, Boulder Unten",
+  "virtual": false,
+  "topo": "68d33f0312583fcd49a47e24b4601af4",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Level 1 - Weiß"
+    ],
+    [
+      "vl-8",
+      "Level 2 - Gelb"
+    ],
+    [
+      "vl-9",
+      "Level 3 - Grün"
+    ],
+    [
+      "vl-16",
+      "Level 4 - Blau"
+    ],
+    [
+      "vl-20",
+      "Level 5 - Rot"
+    ],
+    [
+      "vl-21",
+      "Level 6 - Schwarz"
+    ],
+    [
+      "vl-30",
+      "Joker - Lila"
+    ]
+  ]
+}

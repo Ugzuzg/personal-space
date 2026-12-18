@@ -1,0 +1,242 @@
+{
+  "id": 547785,
+  "name": "Brown",
+  "notes": null,
+  "difficulty": "2",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": "a",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-09-24 18:49:18 +0000",
+  "set_at": "2024-09-24 18:48:58 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      715,
+      196
+    ],
+    [
+      935,
+      201
+    ],
+    [
+      861,
+      508
+    ],
+    [
+      827,
+      507
+    ],
+    [
+      737,
+      309
+    ],
+    [
+      691,
+      235
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 4,
+  "topo_num": "84583.4.",
+  "color_1": "#8b4513",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground Floor",
+  "sector_id": 3882,
+  "archived": true,
+  "hold_manufacturer": "Bleaustone",
+  "gym_wall_id": 6302,
+  "gym_wall_name": "Island",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 4,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 4,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2104,
+    "name": "BOUBA Boulder Baden",
+    "town": "Baden",
+    "country": "Switzerland",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 31,
+      "vl-9": 46,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 43,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 41,
+      "vl-21": 1,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 23,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 4,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "d0e0b20e6c47d87fdd6ce80d72414055",
+    "share_url": "https://zlag.vertical-life.info/gyms/boulder-baden",
+    "latitude": 47.4693,
+    "longitude": 8.30536,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-12-09 23:00:00 +0000",
+    "published_at": null,
+    "created_at": "2021-09-07 09:48:15 +0000",
+    "boulder_count": 189,
+    "route_count": 0,
+    "categories": 16,
+    "logo": "cc1005570b799595bcfb15277d603ba6",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "boulder-baden"
+  },
+  "gym_id": 2104,
+  "share_url": "https://zlag.vertical-life.info/gyms/boulder-baden/zlaggables/bouldering/547785/ascents",
+  "route_card_label": "BB4.",
+  "parent_name": "Ground Floor, Island",
+  "virtual": false,
+  "topo": "cd9df91ecb428e6f937946bf42453a5b",
+  "route_setter": "Kevin Huser",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "1"
+    ],
+    [
+      "vl-9",
+      "2"
+    ],
+    [
+      "vl-16",
+      "3"
+    ],
+    [
+      "vl-20",
+      "4"
+    ],
+    [
+      "vl-21",
+      "Competition/Surprise"
+    ],
+    [
+      "vl-25",
+      "5"
+    ],
+    [
+      "vl-30",
+      "6"
+    ]
+  ]
+}

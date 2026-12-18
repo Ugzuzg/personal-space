@@ -1,0 +1,293 @@
+{
+  "id": 270453,
+  "name": "Happy Bi Zeps",
+  "notes": null,
+  "difficulty": "6A",
+  "grade": "vl-16",
+  "grading_system": "font",
+  "steepness": 6,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-08-22 17:29:08 +0000",
+  "set_at": "2021-08-22 17:30:26 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      767,
+      103
+    ],
+    [
+      942,
+      102
+    ],
+    [
+      939,
+      440
+    ],
+    [
+      769,
+      445
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 4,
+  "topo_num": "76853.4.",
+  "color_1": "#ff00ad",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Buldring (Gamleveggen)",
+  "sector_id": 3835,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6110,
+  "gym_wall_name": "Sva og vertikal",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 15,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 2,
+    "redpoint": 3,
+    "onsight": 0,
+    "flash": 12,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 861,
+    "name": "Molde Klatresenter",
+    "town": "Molde",
+    "country": "Norge",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 3,
+      "vl-5": 2,
+      "vl-6": 3,
+      "vl-7": 3,
+      "vl-8": 4,
+      "vl-9": 5,
+      "vl-10": 0,
+      "vl-11": 7,
+      "vl-12": 0,
+      "vl-13": 7,
+      "vl-14": 0,
+      "vl-15": 9,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 8,
+      "vl-19": 10,
+      "vl-20": 0,
+      "vl-21": 8,
+      "vl-22": 6,
+      "vl-23": 5,
+      "vl-24": 0,
+      "vl-25": 6,
+      "vl-26": 3,
+      "vl-27": 0,
+      "vl-28": 2,
+      "vl-29": 1,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 16,
+      "vl-8": 20,
+      "vl-9": 21,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 22,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 19,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 16,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 5,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "13601fd813e4e4861a036854ee627283",
+    "share_url": "https://zlag.vertical-life.info/gyms/moldeveggen-norway",
+    "latitude": 62.7362,
+    "longitude": 7.18042,
+    "sportclimbing_grading_system": "norwegian",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:09 +0000",
+    "published_at": "2020-04-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 119,
+    "route_count": 92,
+    "categories": 24,
+    "logo": "4e4358a03f34a547f30b597cbd0ef4de",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "moldeveggen-norway"
+  },
+  "gym_id": 861,
+  "share_url": "https://zlag.vertical-life.info/gyms/moldeveggen-norway/zlaggables/bouldering/270453/ascents",
+  "route_card_label": "4.",
+  "parent_name": "Buldring (Gamleveggen), Sva og vertikal",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Rosa 3 -> 4+"
+    ],
+    [
+      "vl-8",
+      "Gul 4 -> 5"
+    ],
+    [
+      "vl-9",
+      "Grønn 5 -> 6A"
+    ],
+    [
+      "vl-16",
+      "Blå 6A -> 6B+"
+    ],
+    [
+      "vl-20",
+      "Rød 6B+ -> 7A"
+    ],
+    [
+      "vl-25",
+      "Svart 7A -> 7C"
+    ],
+    [
+      "vl-30",
+      "Lilla 7B ->"
+    ]
+  ]
+}

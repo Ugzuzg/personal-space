@@ -1,0 +1,204 @@
+{
+  "id": 152381,
+  "name": "Green",
+  "notes": null,
+  "difficulty": "Blue",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 1,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-03-20 01:49:28 +0000",
+  "set_at": "2020-03-20 01:49:15 +0000",
+  "expiration_date": "2020-05-01 02:49:15 +0000",
+  "path": [
+    [
+      297,
+      122
+    ],
+    [
+      272,
+      278
+    ],
+    [
+      223,
+      410
+    ],
+    [
+      222,
+      448
+    ],
+    [
+      237,
+      488
+    ],
+    [
+      383,
+      504
+    ],
+    [
+      387,
+      469
+    ],
+    [
+      411,
+      257
+    ],
+    [
+      409,
+      247
+    ],
+    [
+      414,
+      214
+    ],
+    [
+      435,
+      200
+    ],
+    [
+      434,
+      142
+    ],
+    [
+      415,
+      138
+    ],
+    [
+      415,
+      131
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "51330.1.",
+  "color_1": "#008000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 379,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1544,
+  "gym_wall_name": "The 45s",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 1,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 130,
+    "name": "Rock It Climbing Centre",
+    "town": "Hobart, Tasmania",
+    "country": "Australia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "bebe2b91da4fa1c912a18a48024f7244",
+    "share_url": "https://zlag.vertical-life.info/gyms/rockitclimbing",
+    "latitude": -42.8784,
+    "longitude": 147.329,
+    "sportclimbing_grading_system": "ewbank",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-08-20 08:00:00 +0000",
+    "created_at": "2019-04-16 08:13:08 +0000",
+    "boulder_count": 56,
+    "route_count": 89,
+    "categories": 1048,
+    "logo": "a329fea5af62ca965c7cd1bbe715af22",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "rockitclimbing"
+  },
+  "gym_id": 130,
+  "share_url": "https://zlag.vertical-life.info/gyms/rockitclimbing/zlaggables/bouldering/152381/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldering, The 45s",
+  "virtual": false,
+  "topo": "a8cdc1d0c53d3ba1d8129a2107f4ed0f",
+  "route_setter": "Dave Shegog",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Wild Card"
+    ],
+    [
+      "vl-8",
+      "Green"
+    ],
+    [
+      "vl-9",
+      "Blue"
+    ],
+    [
+      "vl-10",
+      "Yellow"
+    ],
+    [
+      "vl-16",
+      "Red"
+    ],
+    [
+      "vl-20",
+      "Purple"
+    ],
+    [
+      "vl-25",
+      "Black"
+    ],
+    [
+      "vl-30",
+      "Pink"
+    ]
+  ]
+}

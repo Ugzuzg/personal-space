@@ -1,0 +1,251 @@
+{
+  "id": 422804,
+  "name": "Black",
+  "notes": null,
+  "difficulty": "Black",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-03-30 14:51:42 +0000",
+  "set_at": "2023-03-30 14:51:37 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      286,
+      245
+    ],
+    [
+      487,
+      248
+    ],
+    [
+      486,
+      420
+    ],
+    [
+      458,
+      418
+    ],
+    [
+      423,
+      428
+    ],
+    [
+      333,
+      430
+    ],
+    [
+      288,
+      419
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "83610.2.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground Floor",
+  "sector_id": 3875,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6275,
+  "gym_wall_name": "Boulder 1",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2103,
+    "name": "Sharma Climbing Gavà",
+    "town": "Gavà",
+    "country": "Spain",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 1,
+      "vl-5": 0,
+      "vl-6": 1,
+      "vl-7": 3,
+      "vl-8": 3,
+      "vl-9": 2,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 3,
+      "vl-13": 0,
+      "vl-14": 10,
+      "vl-15": 0,
+      "vl-16": 10,
+      "vl-17": 16,
+      "vl-18": 14,
+      "vl-19": 14,
+      "vl-20": 0,
+      "vl-21": 19,
+      "vl-22": 11,
+      "vl-23": 13,
+      "vl-24": 16,
+      "vl-25": 7,
+      "vl-26": 4,
+      "vl-27": 5,
+      "vl-28": 4,
+      "vl-29": 2,
+      "vl-30": 1,
+      "vl-31": 2,
+      "vl-32": 1,
+      "vl-33": 1,
+      "vl-34": 1,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 4,
+      "vl-9": 13,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 14,
+      "vl-17": 35,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 35,
+      "vl-21": 23,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 10,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 7,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "f97943caa36ccbdffc8ccb87e1442153",
+    "share_url": "https://zlag.vertical-life.info/gyms/sharma-climbing-gava",
+    "latitude": 41.3017,
+    "longitude": 2.01267,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:17 +0000",
+    "published_at": null,
+    "created_at": "2021-08-04 11:48:36 +0000",
+    "boulder_count": 141,
+    "route_count": 164,
+    "categories": 24,
+    "logo": "baa8c1a8b521ec7ef44a5c4ad8c928ba",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/sharma-climbing-gava/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "sharma-climbing-gava"
+  },
+  "gym_id": 2103,
+  "share_url": "https://zlag.vertical-life.info/gyms/sharma-climbing-gava/zlaggables/bouldering/422804/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Ground Floor, Boulder 1",
+  "virtual": false,
+  "topo": "b60bf0732322381e79c1272547f80f1f",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "White"
+    ],
+    [
+      "vl-9",
+      "Blue"
+    ],
+    [
+      "vl-16",
+      "Green"
+    ],
+    [
+      "vl-17",
+      "Yellow"
+    ],
+    [
+      "vl-20",
+      "Red"
+    ],
+    [
+      "vl-21",
+      "Lila"
+    ],
+    [
+      "vl-25",
+      "Black"
+    ],
+    [
+      "vl-30",
+      "Joker"
+    ]
+  ]
+}

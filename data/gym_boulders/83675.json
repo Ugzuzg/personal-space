@@ -1,0 +1,164 @@
+{
+  "id": 83675,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "Yellow",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 4,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-06-27 22:21:12 +0000",
+  "set_at": "2019-06-27 22:20:51 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      131,
+      159
+    ],
+    [
+      319,
+      604
+    ],
+    [
+      421,
+      602
+    ],
+    [
+      339,
+      105
+    ],
+    [
+      131,
+      159
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "47311.1.",
+  "color_1": "#FF69B4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 295,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1157,
+  "gym_wall_name": "Front prow",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 8,
+    "comment_count": 0,
+    "rating": 2.6,
+    "ratings_count": 8,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 6,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 96,
+    "name": "Chambers",
+    "town": "Grandview",
+    "country": "Ohio, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "2c0a03ddfb89ca589486003b76dd68fa",
+    "share_url": "https://zlag.vertical-life.info/gyms/chambers",
+    "latitude": 39.9935,
+    "longitude": -83.0388,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2019-02-11 08:00:00 +0000",
+    "created_at": "2018-10-11 08:34:38 +0000",
+    "boulder_count": 68,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "7cd5249e6ecbb6c783d6b0d83dba96f3",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "chambers"
+  },
+  "gym_id": 96,
+  "share_url": "https://zlag.vertical-life.info/gyms/chambers/zlaggables/bouldering/83675/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldering, Front prow",
+  "virtual": false,
+  "topo": "62cf5e81fece9779f6a2a178655f9875",
+  "route_setter": "Josh Botti",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Green"
+    ],
+    [
+      "vl-8",
+      "Black"
+    ],
+    [
+      "vl-9",
+      "Yellow"
+    ],
+    [
+      "vl-16",
+      "Orange"
+    ],
+    [
+      "vl-20",
+      "Blue"
+    ],
+    [
+      "vl-25",
+      "Red"
+    ],
+    [
+      "vl-30",
+      "White"
+    ]
+  ]
+}

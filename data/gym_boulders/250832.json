@@ -1,0 +1,330 @@
+{
+  "id": 250832,
+  "name": "黒/Black",
+  "notes": null,
+  "difficulty": "初段",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 1,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-06-08 05:47:41 +0000",
+  "set_at": "2021-06-07 12:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      649,
+      555
+    ],
+    [
+      503,
+      480
+    ],
+    [
+      487,
+      422
+    ],
+    [
+      611,
+      394
+    ],
+    [
+      534,
+      310
+    ],
+    [
+      632,
+      282
+    ],
+    [
+      536,
+      256
+    ],
+    [
+      674,
+      193
+    ],
+    [
+      574,
+      126
+    ],
+    [
+      525,
+      48
+    ],
+    [
+      529,
+      46
+    ],
+    [
+      579,
+      123
+    ],
+    [
+      682,
+      194
+    ],
+    [
+      549,
+      256
+    ],
+    [
+      641,
+      280
+    ],
+    [
+      548,
+      314
+    ],
+    [
+      619,
+      397
+    ],
+    [
+      499,
+      425
+    ],
+    [
+      509,
+      476
+    ]
+  ],
+  "reference_width": 873,
+  "line_number": 19,
+  "topo_num": "81389.19.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "ボルダリング",
+  "sector_id": 352,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1485,
+  "gym_wall_name": "120° (120 degree Wall)",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 123,
+    "name": "Climbing gym PUMP2",
+    "town": "Kawasaki-shi",
+    "country": "Japan",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 2,
+      "vl-9": 0,
+      "vl-10": 2,
+      "vl-11": 0,
+      "vl-12": 6,
+      "vl-13": 0,
+      "vl-14": 6,
+      "vl-15": 0,
+      "vl-16": 9,
+      "vl-17": 7,
+      "vl-18": 9,
+      "vl-19": 12,
+      "vl-20": 13,
+      "vl-21": 10,
+      "vl-22": 12,
+      "vl-23": 6,
+      "vl-24": 9,
+      "vl-25": 8,
+      "vl-26": 6,
+      "vl-27": 3,
+      "vl-28": 4,
+      "vl-29": 2,
+      "vl-30": 3,
+      "vl-31": 0,
+      "vl-32": 1,
+      "vl-33": 1,
+      "vl-34": 0,
+      "vl-35": 2,
+      "vl-36": 1,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "f3c2bd657f59ec0faf4d6c72fad5df18",
+    "share_url": "https://zlag.vertical-life.info/gyms/pump2",
+    "latitude": 35.6253,
+    "longitude": 139.55,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-08-19 08:00:00 +0000",
+    "created_at": "2019-03-07 15:12:10 +0000",
+    "boulder_count": 0,
+    "route_count": 134,
+    "categories": 24,
+    "logo": "53f13bc1a74dd46618fcdef69761d2e8",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/pump2/checkins",
+      "temporarily_closed": false,
+      "current_occupancy": 0,
+      "updated_at": "2023-09-10 08:38:08 +0000",
+      "max_occupancy": null
+    },
+    "published": true,
+    "slug": "pump2"
+  },
+  "gym_id": 123,
+  "share_url": "https://zlag.vertical-life.info/gyms/pump2/zlaggables/bouldering/250832/ascents",
+  "route_card_label": "19.",
+  "parent_name": "ボルダリング, 120° (120 degree Wall)",
+  "virtual": false,
+  "topo": "f0d9507bd2f05bc2f12a1af4ea02cdea",
+  "route_setter": "内海龍馬 Ryoma Utsumi",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-5",
+      "9級"
+    ],
+    [
+      "vl-6",
+      "8級"
+    ],
+    [
+      "vl-7",
+      "7級"
+    ],
+    [
+      "vl-8",
+      "6級"
+    ],
+    [
+      "vl-9",
+      "5級"
+    ],
+    [
+      "vl-10",
+      "4級"
+    ],
+    [
+      "vl-16",
+      "3級"
+    ],
+    [
+      "vl-20",
+      "2級"
+    ],
+    [
+      "vl-21",
+      "1級"
+    ],
+    [
+      "vl-25",
+      "初段"
+    ],
+    [
+      "vl-26",
+      "二段"
+    ],
+    [
+      "vl-27",
+      "三段"
+    ],
+    [
+      "vl-30",
+      "六段"
+    ],
+    [
+      "vl-31",
+      "四段"
+    ],
+    [
+      "vl-32",
+      "五段"
+    ]
+  ]
+}

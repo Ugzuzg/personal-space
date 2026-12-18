@@ -1,0 +1,165 @@
+{
+  "id": 39105,
+  "name": "Tofanapfeiler",
+  "notes": "",
+  "difficulty": "Rot",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-10-29 11:53:21 +0000",
+  "set_at": "2018-10-29 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      638,
+      281
+    ],
+    [
+      542,
+      273
+    ],
+    [
+      539,
+      490
+    ],
+    [
+      663,
+      478
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "39324.3.",
+  "color_1": "#008000",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Haupthalle",
+  "sector_id": 176,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 525,
+  "gym_wall_name": "Schwachhausen & Horn",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 3,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 1,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 51,
+    "name": "Linie 7 GmbH - Bouldern in Bremen",
+    "town": "Bremen",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "f599a2f5ef982dded252abf1e0c5918d",
+    "share_url": "https://zlag.vertical-life.info/gyms/linie-7-bouldern-in-bremen",
+    "latitude": 53.086,
+    "longitude": 8.80575,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-12-05 21:32:35 +0000",
+    "published_at": "2018-04-20 08:00:00 +0000",
+    "created_at": "2018-04-17 07:09:13 +0000",
+    "boulder_count": 112,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "2f1ef84c5362f648382b442920057d4f",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/linie-7-bouldern-in-bremen/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "linie-7-bouldern-in-bremen"
+  },
+  "gym_id": 51,
+  "share_url": "https://zlag.vertical-life.info/gyms/linie-7-bouldern-in-bremen/zlaggables/bouldering/39105/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Haupthalle, Schwachhausen & Horn",
+  "virtual": false,
+  "topo": "78b7e619674bbaba4efc28f9c4bf5eec",
+  "route_setter": "Jannik Jantzen",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Weiß"
+    ],
+    [
+      "vl-9",
+      "Gelb"
+    ],
+    [
+      "vl-16",
+      "Wurst"
+    ],
+    [
+      "vl-17",
+      "Grün"
+    ],
+    [
+      "vl-18",
+      "Chalks Up"
+    ],
+    [
+      "vl-20",
+      "Blau"
+    ],
+    [
+      "vl-25",
+      "Rot"
+    ],
+    [
+      "vl-30",
+      "Schwarz"
+    ]
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 76289,
+  "name": "Grün",
+  "notes": null,
+  "difficulty": "Grün",
+  "grade": "vl-8",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-05-28 12:23:21 +0000",
+  "set_at": "2019-05-28 12:22:33 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      161,
+      484
+    ],
+    [
+      321,
+      484
+    ],
+    [
+      316,
+      217
+    ],
+    [
+      139,
+      210
+    ],
+    [
+      159,
+      482
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "37611.2.",
+  "color_1": "#008000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich 2.OG",
+  "sector_id": 148,
+  "archived": true,
+  "hold_manufacturer": "AXIS",
+  "gym_wall_id": 461,
+  "gym_wall_name": "Breite",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 42,
+    "name": "swoboda alpin",
+    "town": "Kempten",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 1,
+      "vl-2": 0,
+      "vl-3": 1,
+      "vl-4": 0,
+      "vl-5": 4,
+      "vl-6": 7,
+      "vl-7": 7,
+      "vl-8": 8,
+      "vl-9": 11,
+      "vl-10": 7,
+      "vl-11": 0,
+      "vl-12": 11,
+      "vl-13": 0,
+      "vl-14": 18,
+      "vl-15": 0,
+      "vl-16": 17,
+      "vl-17": 17,
+      "vl-18": 20,
+      "vl-19": 12,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 9,
+      "vl-23": 9,
+      "vl-24": 7,
+      "vl-25": 0,
+      "vl-26": 5,
+      "vl-27": 6,
+      "vl-28": 3,
+      "vl-29": 0,
+      "vl-30": 2,
+      "vl-31": 4,
+      "vl-32": 1,
+      "vl-33": 0,
+      "vl-34": 2,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 26,
+      "vl-9": 25,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 28,
+      "vl-17": 31,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 30,
+      "vl-21": 27,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 21,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 13,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "322f55ccfbffcab66b76588ce76b64e7",
+    "share_url": "https://zlag.vertical-life.info/gyms/swoboda-alpin",
+    "latitude": 47.72,
+    "longitude": 10.2898,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-03-22 08:00:00 +0000",
+    "created_at": "2018-02-23 12:54:31 +0000",
+    "boulder_count": 201,
+    "route_count": 189,
+    "categories": 24,
+    "logo": "4b0eb4a1bdc5076cbfabd7fa95eebed1",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/swoboda-alpin/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "swoboda-alpin"
+  },
+  "gym_id": 42,
+  "share_url": "https://zlag.vertical-life.info/gyms/swoboda-alpin/zlaggables/bouldering/76289/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Boulderbereich 2.OG, Breite",
+  "virtual": false,
+  "topo": "4421ca116fb36f3d948eb29c205adf16",
+  "route_setter": "Thomas Nusko",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "1"
+    ],
+    [
+      "vl-9",
+      "2"
+    ],
+    [
+      "vl-16",
+      "3"
+    ],
+    [
+      "vl-17",
+      "4"
+    ],
+    [
+      "vl-20",
+      "5"
+    ],
+    [
+      "vl-21",
+      "6"
+    ],
+    [
+      "vl-25",
+      "7"
+    ],
+    [
+      "vl-30",
+      "8"
+    ]
+  ]
+}

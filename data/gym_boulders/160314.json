@@ -1,0 +1,181 @@
+{
+  "id": 160314,
+  "name": "Blue",
+  "notes": null,
+  "difficulty": "Schwer (Rotes Tape)",
+  "grade": "vl-21",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-06-10 11:25:03 +0000",
+  "set_at": "2020-06-09 12:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      479,
+      200
+    ],
+    [
+      231,
+      211
+    ],
+    [
+      161,
+      240
+    ],
+    [
+      82,
+      223
+    ],
+    [
+      51,
+      325
+    ],
+    [
+      92,
+      479
+    ],
+    [
+      85,
+      500
+    ],
+    [
+      148,
+      499
+    ],
+    [
+      501,
+      516
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "53139.2.",
+  "color_1": "#FF0000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Main Bouldering",
+  "sector_id": 407,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1645,
+  "gym_wall_name": "A-E",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 136,
+    "name": "Wiesbadener Nordwand",
+    "town": "Wiesbaden",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "0eee3e288a77d05ff4dadd7689821f07",
+    "share_url": "https://zlag.vertical-life.info/gyms/wiesbadener-nordwand",
+    "latitude": 50.0496,
+    "longitude": 8.21472,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-07-18 14:00:00 +0000",
+    "created_at": "2019-05-27 08:47:59 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "7d419ecb8c774ac129b7603a340cf64f",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/wiesbadener-nordwand/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "wiesbadener-nordwand"
+  },
+  "gym_id": 136,
+  "share_url": "https://zlag.vertical-life.info/gyms/wiesbadener-nordwand/zlaggables/bouldering/160314/ascents",
+  "route_card_label": "B.",
+  "parent_name": "Main Bouldering, A-E",
+  "virtual": false,
+  "topo": "0e77fceb147a17a667b864ce0ec64d46",
+  "route_setter": "Nora Caterin Born",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "1"
+    ],
+    [
+      "vl-8",
+      "2"
+    ],
+    [
+      "vl-9",
+      "3"
+    ],
+    [
+      "vl-10",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-20",
+      "6"
+    ],
+    [
+      "vl-25",
+      "7"
+    ]
+  ]
+}

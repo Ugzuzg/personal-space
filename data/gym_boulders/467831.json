@@ -1,0 +1,184 @@
+{
+  "id": 467831,
+  "name": "Tezla",
+  "notes": "Thomas und Maria",
+  "difficulty": "Mittel",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 9,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-10-12 13:40:57 +0000",
+  "set_at": "2023-10-12 13:40:38 +0000",
+  "expiration_date": "2024-02-09 14:40:38 +0000",
+  "path": [
+    [
+      481,
+      218
+    ],
+    [
+      538,
+      302
+    ],
+    [
+      580,
+      411
+    ],
+    [
+      578,
+      472
+    ],
+    [
+      893,
+      472
+    ],
+    [
+      925,
+      474
+    ],
+    [
+      944,
+      475
+    ],
+    [
+      943,
+      219
+    ],
+    [
+      763,
+      219
+    ],
+    [
+      642,
+      217
+    ],
+    [
+      481,
+      218
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 14,
+  "topo_num": "22245.14.",
+  "color_1": "#f3fa29",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich - Indoor",
+  "sector_id": 24,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 93,
+  "gym_wall_name": "Trainingsbereich",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 6,
+    "name": "City Adventure Center - CAC",
+    "town": "Graz",
+    "country": "Austria",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "d7b2c9afaefc969a9bce5e7fb67ac2cc",
+    "share_url": "https://zlag.vertical-life.info/gyms/cac",
+    "latitude": 47.065,
+    "longitude": 15.4224,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-01-17 11:13:59 +0000",
+    "created_at": "2016-12-05 09:14:50 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "18c79c7f92492600262331a2799d648f",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "cac"
+  },
+  "gym_id": 6,
+  "share_url": "https://zlag.vertical-life.info/gyms/cac/zlaggables/bouldering/467831/ascents",
+  "route_card_label": "14.",
+  "parent_name": "Boulderbereich - Indoor, Trainingsbereich",
+  "virtual": false,
+  "topo": "6c722902e4f2ef5da300524375cea0de",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Sehr Leicht"
+    ],
+    [
+      "vl-8",
+      "Leicht"
+    ],
+    [
+      "vl-9",
+      "Mittel"
+    ],
+    [
+      "vl-16",
+      "Schwer"
+    ],
+    [
+      "vl-20",
+      "Sehr Schwer"
+    ],
+    [
+      "vl-25",
+      "Extrem "
+    ]
+  ]
+}

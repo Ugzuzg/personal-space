@@ -1,0 +1,224 @@
+{
+  "id": 167677,
+  "name": "Blue",
+  "notes": null,
+  "difficulty": "V3",
+  "grade": "vl-17",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-07-13 21:31:21 +0000",
+  "set_at": "2020-07-13 21:30:25 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      16,
+      213
+    ],
+    [
+      187,
+      184
+    ],
+    [
+      445,
+      163
+    ],
+    [
+      270,
+      519
+    ],
+    [
+      270,
+      551
+    ],
+    [
+      64,
+      552
+    ],
+    [
+      23,
+      543
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "72301.1.",
+  "color_1": "#0000ff",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "The World Cup Boulder",
+  "sector_id": 639,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2518,
+  "gym_wall_name": "Left and Right",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 2,
+    "redpoint": 4,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 1861,
+    "name": "First Ascent Block 37",
+    "town": "Chicago",
+    "country": "United States of America (USA)",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "5e767a3d6dabae5a8804b9d4abbfbf40",
+    "share_url": "https://zlag.vertical-life.info/gyms/first-ascent-block-37",
+    "latitude": 41.8842,
+    "longitude": -87.6279,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:15 +0000",
+    "published_at": "2020-07-06 10:08:18 +0000",
+    "created_at": "2020-05-06 10:08:18 +0000",
+    "boulder_count": 241,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "259c58541231fe410467d3a48e6a2607",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "first-ascent-block-37"
+  },
+  "gym_id": 1861,
+  "share_url": "https://zlag.vertical-life.info/gyms/first-ascent-block-37/zlaggables/bouldering/167677/ascents",
+  "route_card_label": "1.",
+  "parent_name": "The World Cup Boulder, Left and Right",
+  "virtual": false,
+  "topo": "c12f1e3a0da88a36fb5dc05c06611cd0",
+  "route_setter": "Jeffrey McCallister",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

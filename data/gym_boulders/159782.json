@@ -1,0 +1,315 @@
+{
+  "id": 159782,
+  "name": "Grün",
+  "notes": null,
+  "difficulty": "Orange",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": "ft",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-06-09 08:48:23 +0000",
+  "set_at": "2020-06-09 08:47:23 +0000",
+  "expiration_date": "2020-09-07 08:47:23 +0000",
+  "path": [
+    [
+      91,
+      534
+    ],
+    [
+      93,
+      536
+    ],
+    [
+      217,
+      326
+    ],
+    [
+      220,
+      148
+    ],
+    [
+      305,
+      180
+    ],
+    [
+      367,
+      189
+    ],
+    [
+      434,
+      147
+    ],
+    [
+      550,
+      168
+    ],
+    [
+      689,
+      172
+    ],
+    [
+      703,
+      184
+    ],
+    [
+      745,
+      181
+    ],
+    [
+      820,
+      185
+    ],
+    [
+      866,
+      267
+    ],
+    [
+      867,
+      531
+    ],
+    [
+      774,
+      531
+    ],
+    [
+      739,
+      537
+    ],
+    [
+      685,
+      534
+    ],
+    [
+      640,
+      542
+    ],
+    [
+      504,
+      538
+    ],
+    [
+      378,
+      544
+    ],
+    [
+      317,
+      528
+    ],
+    [
+      181,
+      532
+    ],
+    [
+      106,
+      534
+    ],
+    [
+      93,
+      536
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 9,
+  "topo_num": "48626.9.",
+  "color_1": "#15ab15",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": true,
+  "traverse": false,
+  "sector_name": "Bouldern Rechts",
+  "sector_id": 315,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1257,
+  "gym_wall_name": "Sektor 5",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 106,
+    "name": "Volksbank Kletterhalle Marburg",
+    "town": "Marburg",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 1,
+      "vl-7": 4,
+      "vl-8": 7,
+      "vl-9": 7,
+      "vl-10": 8,
+      "vl-11": 0,
+      "vl-12": 7,
+      "vl-13": 0,
+      "vl-14": 14,
+      "vl-15": 0,
+      "vl-16": 10,
+      "vl-17": 8,
+      "vl-18": 10,
+      "vl-19": 12,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 11,
+      "vl-23": 5,
+      "vl-24": 2,
+      "vl-25": 0,
+      "vl-26": 5,
+      "vl-27": 4,
+      "vl-28": 1,
+      "vl-29": 1,
+      "vl-30": 2,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "a3073a6284b20b4d9155c3c14349b2b5",
+    "share_url": "https://zlag.vertical-life.info/gyms/volksbank-kletterhalle-marburg",
+    "latitude": 50.8164,
+    "longitude": 8.77902,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-02-07 08:00:00 +0000",
+    "created_at": "2019-01-07 09:14:38 +0000",
+    "boulder_count": 0,
+    "route_count": 119,
+    "categories": 24,
+    "logo": "d306bb3a831cbbd641c82071b0175a2a",
+    "sponsor_logo": "d4736917566e4d73b4af799884a4e62d",
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/volksbank-kletterhalle-marburg/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "volksbank-kletterhalle-marburg"
+  },
+  "gym_id": 106,
+  "share_url": "https://zlag.vertical-life.info/gyms/volksbank-kletterhalle-marburg/zlaggables/bouldering/159782/ascents",
+  "route_card_label": "9.",
+  "parent_name": "Bouldern Rechts, Sektor 5",
+  "virtual": false,
+  "topo": "5a6e98c5ca101d269036bfdf369c960f",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Gelb"
+    ],
+    [
+      "vl-8",
+      "Rot"
+    ],
+    [
+      "vl-9",
+      "Grün"
+    ],
+    [
+      "vl-16",
+      "Blau"
+    ],
+    [
+      "vl-20",
+      "Orange"
+    ],
+    [
+      "vl-21",
+      "Schwarz"
+    ],
+    [
+      "vl-26",
+      "Weiß"
+    ]
+  ]
+}

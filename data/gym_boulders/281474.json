@@ -1,0 +1,258 @@
+{
+  "id": 281474,
+  "name": "Vertikalt-ish",
+  "notes": null,
+  "difficulty": "5",
+  "grade": "vl-12",
+  "grading_system": "font",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-09-30 13:43:34 +0000",
+  "set_at": "2021-09-30 13:42:04 +0000",
+  "expiration_date": "2022-01-28 14:42:04 +0000",
+  "path": [
+    [
+      598,
+      92
+    ],
+    [
+      680,
+      84
+    ],
+    [
+      844,
+      88
+    ],
+    [
+      947,
+      576
+    ],
+    [
+      946,
+      614
+    ],
+    [
+      445,
+      608
+    ],
+    [
+      425,
+      479
+    ],
+    [
+      426,
+      433
+    ],
+    [
+      516,
+      302
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "53396.2.",
+  "color_1": "#ffff00",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 422,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1706,
+  "gym_wall_name": "Bulderhula",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 11,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 1,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 10,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 140,
+    "name": "Tromsø Klatresenter",
+    "town": "Tromso",
+    "country": "Norway",
+    "difficulties": {
+      "vl-1": 1,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 3,
+      "vl-7": 4,
+      "vl-8": 5,
+      "vl-9": 10,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 13,
+      "vl-13": 0,
+      "vl-14": 13,
+      "vl-15": 0,
+      "vl-16": 19,
+      "vl-17": 16,
+      "vl-18": 13,
+      "vl-19": 12,
+      "vl-20": 0,
+      "vl-21": 10,
+      "vl-22": 9,
+      "vl-23": 6,
+      "vl-24": 4,
+      "vl-25": 5,
+      "vl-26": 3,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 2,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 12,
+      "vl-9": 12,
+      "vl-10": 28,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 24,
+      "vl-17": 20,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 18,
+      "vl-21": 13,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 10,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "bbfc78640a647ed8e973e7c23cd669c8",
+    "share_url": "https://zlag.vertical-life.info/gyms/tromso-klatresenter",
+    "latitude": 69.6776,
+    "longitude": 18.9612,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-08-14 11:00:00 +0000",
+    "created_at": "2019-06-13 14:52:44 +0000",
+    "boulder_count": 137,
+    "route_count": 148,
+    "categories": 24,
+    "logo": "c75aa5b995528d9ab8bcafd367fb2965",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "tromso-klatresenter"
+  },
+  "gym_id": 140,
+  "share_url": "https://zlag.vertical-life.info/gyms/tromso-klatresenter/zlaggables/bouldering/281474/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Bouldering, Bulderhula",
+  "virtual": false,
+  "topo": "e45fe859c5e258a9387686a5181da890",
+  "route_setter": "Joel Frans",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "intro"
+    ],
+    [
+      "vl-9",
+      "1"
+    ],
+    [
+      "vl-10",
+      "2"
+    ],
+    [
+      "vl-16",
+      "3"
+    ],
+    [
+      "vl-17",
+      "4"
+    ],
+    [
+      "vl-20",
+      "5"
+    ],
+    [
+      "vl-21",
+      "6"
+    ],
+    [
+      "vl-25",
+      "7"
+    ]
+  ]
+}

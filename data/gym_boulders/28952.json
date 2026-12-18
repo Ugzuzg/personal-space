@@ -1,0 +1,235 @@
+{
+  "id": 28952,
+  "name": "Red",
+  "notes": "",
+  "difficulty": "Purple",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": "st",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-08-16 07:36:16 +0000",
+  "set_at": "2018-08-16 00:00:00 +0000",
+  "expiration_date": "2018-10-02 00:00:00 +0000",
+  "path": [
+    [
+      135,
+      166
+    ],
+    [
+      114,
+      202
+    ],
+    [
+      120,
+      314
+    ],
+    [
+      38,
+      611
+    ],
+    [
+      443,
+      637
+    ],
+    [
+      492,
+      331
+    ],
+    [
+      408,
+      197
+    ],
+    [
+      410,
+      134
+    ],
+    [
+      134,
+      164
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "41602.1.",
+  "color_1": "#ff0000",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 189,
+  "archived": true,
+  "hold_manufacturer": "Aix",
+  "gym_wall_id": 690,
+  "gym_wall_name": "sector 11 & sector 12",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 4,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 4,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 4,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 4,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 4
+  },
+  "gym": {
+    "id": 53,
+    "name": "BlocHaus Canberra",
+    "town": "Canberra",
+    "country": "Australia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "fe7ac63159aa3c22e8f98b80b728a088",
+    "share_url": "https://zlag.vertical-life.info/gyms/blochaus-canberra",
+    "latitude": -35.3229,
+    "longitude": 149.165,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-06-19 08:00:00 +0000",
+    "created_at": "2018-05-02 12:20:41 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "a7cfc230a709b8be8911a02e420609fb",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "blochaus-canberra"
+  },
+  "gym_id": 53,
+  "share_url": "https://zlag.vertical-life.info/gyms/blochaus-canberra/zlaggables/bouldering/28952/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldering, sector 11 & sector 12",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Blue"
+    ],
+    [
+      "vl-8",
+      "Red"
+    ],
+    [
+      "vl-9",
+      "Purple"
+    ],
+    [
+      "vl-16",
+      "Black"
+    ],
+    [
+      "vl-20",
+      "Yellow"
+    ],
+    [
+      "vl-25",
+      "White"
+    ]
+  ]
+}

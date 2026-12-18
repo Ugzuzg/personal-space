@@ -1,0 +1,168 @@
+{
+  "id": 512945,
+  "name": "Myggegg",
+  "notes": null,
+  "difficulty": "Level 3",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-04-22 14:53:31 +0000",
+  "set_at": "2024-04-22 14:54:02 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      718,
+      217
+    ],
+    [
+      812,
+      225
+    ],
+    [
+      722,
+      637
+    ],
+    [
+      724,
+      661
+    ],
+    [
+      670,
+      671
+    ],
+    [
+      668,
+      645
+    ],
+    [
+      718,
+      215
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 14,
+  "topo_num": "31770.14.",
+  "color_1": "#ff0000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich UG",
+  "sector_id": 108,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 319,
+  "gym_wall_name": "Turm",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 11,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 9,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 29,
+    "name": "Griffwerk",
+    "town": "Ludwigsburg",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "f239dec3afaa6d2b7f72c1d23db8ac3e",
+    "share_url": "https://zlag.vertical-life.info/gyms/griffwerk",
+    "latitude": 48.8924,
+    "longitude": 9.21689,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-10-11 11:41:10 +0000",
+    "created_at": "2017-10-05 13:47:12 +0000",
+    "boulder_count": 113,
+    "route_count": 236,
+    "categories": 1048,
+    "logo": "bd21044b318545be57e4a745d464d75e",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "griffwerk"
+  },
+  "gym_id": 29,
+  "share_url": "https://zlag.vertical-life.info/gyms/griffwerk/zlaggables/bouldering/512945/ascents",
+  "route_card_label": "14.",
+  "parent_name": "Boulderbereich UG, Turm",
+  "virtual": false,
+  "topo": "83625480716aef605f33256f2cf7f0f2",
+  "route_setter": "Konstantin Kriegelstein",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Level 1"
+    ],
+    [
+      "vl-9",
+      "Level 2"
+    ],
+    [
+      "vl-16",
+      "Level 3"
+    ],
+    [
+      "vl-20",
+      "Level 4"
+    ],
+    [
+      "vl-25",
+      "Level 5"
+    ],
+    [
+      "vl-30",
+      "Level 6"
+    ]
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "id": 231574,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "V7",
+  "grade": "vl-24",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": "ef",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-03-05 15:24:12 +0000",
+  "set_at": "2021-03-05 15:23:48 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      279,
+      122
+    ],
+    [
+      329,
+      124
+    ],
+    [
+      389,
+      125
+    ],
+    [
+      427,
+      118
+    ],
+    [
+      468,
+      113
+    ],
+    [
+      496,
+      157
+    ],
+    [
+      509,
+      191
+    ],
+    [
+      522,
+      237
+    ],
+    [
+      526,
+      279
+    ],
+    [
+      524,
+      324
+    ],
+    [
+      516,
+      379
+    ],
+    [
+      503,
+      426
+    ],
+    [
+      495,
+      450
+    ],
+    [
+      488,
+      494
+    ],
+    [
+      479,
+      551
+    ],
+    [
+      426,
+      551
+    ],
+    [
+      372,
+      558
+    ],
+    [
+      299,
+      568
+    ],
+    [
+      264,
+      578
+    ],
+    [
+      230,
+      579
+    ],
+    [
+      182,
+      579
+    ],
+    [
+      179,
+      518
+    ],
+    [
+      180,
+      455
+    ],
+    [
+      183,
+      390
+    ],
+    [
+      185,
+      338
+    ],
+    [
+      192,
+      267
+    ],
+    [
+      198,
+      177
+    ],
+    [
+      209,
+      108
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "53216.1.",
+  "color_1": "#ff00b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering 1st Floor",
+  "sector_id": 252,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1661,
+  "gym_wall_name": "Bulge/Prow/Corner",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 2,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 3,
+    "b": 0,
+    "e": 3,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 80,
+    "name": "Movement LIC",
+    "town": "Long Island City",
+    "country": "New York, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "51b65cdd44ed40a91cf62e7bad581815",
+    "share_url": "https://zlag.vertical-life.info/gyms/movement-lic",
+    "latitude": 40.7487,
+    "longitude": -73.9488,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-09-27 12:00:00 +0000",
+    "created_at": "2018-08-21 13:18:59 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "3dae95431ab3f58bd95fe0bbbd3af90b",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "movement-lic"
+  },
+  "gym_id": 80,
+  "share_url": "https://zlag.vertical-life.info/gyms/movement-lic/zlaggables/bouldering/231574/ascents",
+  "route_card_label": "B.",
+  "parent_name": "Bouldering 1st Floor, Bulge/Prow/Corner",
+  "virtual": false,
+  "topo": "5fc9a9fde17218ae57dc7bab13bac921",
+  "route_setter": "Paul Jung",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

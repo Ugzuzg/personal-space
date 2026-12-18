@@ -1,0 +1,271 @@
+{
+  "id": 110986,
+  "name": "Frozen",
+  "notes": null,
+  "difficulty": "7B >",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": "afs",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-10-28 14:33:53 +0000",
+  "set_at": "2019-10-28 14:32:51 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      718,
+      219
+    ],
+    [
+      783,
+      214
+    ],
+    [
+      872,
+      192
+    ],
+    [
+      882,
+      283
+    ],
+    [
+      902,
+      425
+    ],
+    [
+      930,
+      565
+    ],
+    [
+      837,
+      547
+    ],
+    [
+      684,
+      542
+    ],
+    [
+      702,
+      392
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "48603.3.",
+  "color_1": "#0ed2eb",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering 2nd Floor",
+  "sector_id": 332,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1350,
+  "gym_wall_name": "Bouldering",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 2,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 1,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 2,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 2
+  },
+  "gym": {
+    "id": 114,
+    "name": "Mountain Network Dordrecht",
+    "town": "Dordrecht",
+    "country": "Netherlands",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "2197046567407c906e3efb48972d99ac",
+    "share_url": "https://zlag.vertical-life.info/gyms/mountain-network-dordrecht",
+    "latitude": 51.7989,
+    "longitude": 4.67882,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-02-20 08:00:00 +0000",
+    "created_at": "2019-01-21 15:21:33 +0000",
+    "boulder_count": 65,
+    "route_count": 91,
+    "categories": 1048,
+    "logo": "20518c6e35df9ae0d4078993eb354544",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": true,
+      "current_occupancy": 0,
+      "updated_at": "2021-05-18 09:15:00 +0000",
+      "max_occupancy": 46
+    },
+    "published": true,
+    "slug": "mountain-network-dordrecht"
+  },
+  "gym_id": 114,
+  "share_url": "https://zlag.vertical-life.info/gyms/mountain-network-dordrecht/zlaggables/bouldering/110986/ascents",
+  "route_card_label": "3.1.",
+  "parent_name": "Bouldering 2nd Floor, Bouldering",
+  "virtual": false,
+  "topo": "c7dbc76da819af6a8d77564f0db5aeb9",
+  "route_setter": "Jasper Rijken",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": 388020,
+  "name": "Hoppers Poppers",
+  "notes": null,
+  "difficulty": "Blå tejp",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 15,
+  "style": "at",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-11-14 15:33:09 +0000",
+  "set_at": "2022-11-14 15:32:30 +0000",
+  "expiration_date": "2022-12-14 15:32:30 +0000",
+  "path": [
+    [
+      42,
+      215
+    ],
+    [
+      41,
+      426
+    ],
+    [
+      66,
+      427
+    ],
+    [
+      119,
+      401
+    ],
+    [
+      246,
+      399
+    ],
+    [
+      293,
+      403
+    ],
+    [
+      311,
+      263
+    ],
+    [
+      294,
+      220
+    ],
+    [
+      298,
+      206
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "65372.1.",
+  "color_1": "#ff0000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Lower Floor",
+  "sector_id": 459,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1849,
+  "gym_wall_name": "Basement Comp",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 3,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 3,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 388020,
+    "name": "Hoppers Poppers"
+  },
+  "gym_id": 161,
+  "share_url": "https://zlag.vertical-life.info/gyms/klatterverket-gasverket/zlaggables/bouldering/388020/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Lower Floor, Basement Comp",
+  "virtual": false,
+  "topo": "3118780df299cd640b6b920934932cef",
+  "route_setter": "Joshua Donovan",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Grön tejp"
+    ],
+    [
+      "vl-9",
+      "Blå tejp"
+    ],
+    [
+      "vl-16",
+      "Röd tejp"
+    ],
+    [
+      "vl-20",
+      "Svart tejp"
+    ],
+    [
+      "vl-25",
+      "Vit tejp"
+    ],
+    [
+      "vl-30",
+      "Silver tejp"
+    ]
+  ]
+}

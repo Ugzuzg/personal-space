@@ -1,0 +1,236 @@
+{
+  "id": 288098,
+  "name": "Purple",
+  "notes": null,
+  "difficulty": "V7",
+  "grade": "vl-24",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-10-22 19:48:15 +0000",
+  "set_at": "2021-10-22 19:48:05 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      84,
+      55
+    ],
+    [
+      190,
+      24
+    ],
+    [
+      415,
+      11
+    ],
+    [
+      416,
+      230
+    ],
+    [
+      433,
+      370
+    ],
+    [
+      486,
+      545
+    ],
+    [
+      530,
+      588
+    ],
+    [
+      520,
+      622
+    ],
+    [
+      520,
+      671
+    ],
+    [
+      416,
+      660
+    ],
+    [
+      331,
+      648
+    ],
+    [
+      331,
+      569
+    ],
+    [
+      254,
+      520
+    ],
+    [
+      198,
+      465
+    ],
+    [
+      138,
+      373
+    ],
+    [
+      97,
+      247
+    ],
+    [
+      79,
+      114
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "72132.1.4",
+  "color_1": "#9400d3",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "The Bean",
+  "sector_id": 640,
+  "archived": false,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2521,
+  "gym_wall_name": "B East",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 1,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 288098,
+    "name": "Purple"
+  },
+  "gym_id": 1861,
+  "share_url": "https://zlag.vertical-life.info/gyms/first-ascent-block-37/zlaggables/bouldering/288098/ascents",
+  "route_card_label": "1.4",
+  "parent_name": "The Bean, B East",
+  "virtual": false,
+  "topo": "105206757330e8402ad9b3358e5654fc",
+  "route_setter": "Altana Elings-Haynie",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

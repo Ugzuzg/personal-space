@@ -1,0 +1,338 @@
+{
+  "id": 338702,
+  "name": "Azul",
+  "notes": null,
+  "difficulty": "Negro",
+  "grade": "vl-30",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-04-25 14:27:44 +0000",
+  "set_at": "2022-04-21 12:00:00 +0000",
+  "expiration_date": "2022-05-09 12:00:00 +0000",
+  "path": [
+    [
+      905,
+      215
+    ],
+    [
+      778,
+      561
+    ],
+    [
+      780,
+      595
+    ],
+    [
+      750,
+      609
+    ],
+    [
+      623,
+      618
+    ],
+    [
+      622,
+      578
+    ],
+    [
+      617,
+      540
+    ],
+    [
+      617,
+      536
+    ],
+    [
+      498,
+      411
+    ],
+    [
+      454,
+      448
+    ],
+    [
+      411,
+      448
+    ],
+    [
+      332,
+      406
+    ],
+    [
+      326,
+      405
+    ],
+    [
+      328,
+      394
+    ],
+    [
+      329,
+      398
+    ],
+    [
+      331,
+      398
+    ],
+    [
+      325,
+      395
+    ],
+    [
+      321,
+      389
+    ],
+    [
+      311,
+      373
+    ],
+    [
+      297,
+      352
+    ],
+    [
+      213,
+      251
+    ],
+    [
+      162,
+      207
+    ],
+    [
+      335,
+      230
+    ],
+    [
+      340,
+      228
+    ],
+    [
+      322,
+      202
+    ],
+    [
+      793,
+      140
+    ],
+    [
+      904,
+      214
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "37222.1.",
+  "color_1": "#0000ff",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Zonas de boulder",
+  "sector_id": 140,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 417,
+  "gym_wall_name": "Sector 1",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 39,
+    "name": "Sputnik Climbing Alcobendas",
+    "town": "Madrid",
+    "country": "Spain",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 10,
+      "vl-9": 3,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 6,
+      "vl-15": 0,
+      "vl-16": 7,
+      "vl-17": 7,
+      "vl-18": 7,
+      "vl-19": 9,
+      "vl-20": 0,
+      "vl-21": 6,
+      "vl-22": 4,
+      "vl-23": 9,
+      "vl-24": 3,
+      "vl-25": 3,
+      "vl-26": 4,
+      "vl-27": 1,
+      "vl-28": 0,
+      "vl-29": 1,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "f5dacdafbc9d2d497a32ac96b61d5ad5",
+    "share_url": "https://zlag.vertical-life.info/gyms/sputnik-climbing-center",
+    "latitude": 40.5361,
+    "longitude": -3.65677,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-04-20 08:00:00 +0000",
+    "created_at": "2018-02-15 10:06:16 +0000",
+    "boulder_count": 0,
+    "route_count": 80,
+    "categories": 24,
+    "logo": "3e3302761914bb9e26911e648d51bbf1",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/sputnik-climbing-center/checkins",
+      "temporarily_closed": false,
+      "current_occupancy": 6,
+      "updated_at": "2020-11-27 14:17:28 +0000",
+      "max_occupancy": 50
+    },
+    "published": true,
+    "slug": "sputnik-climbing-center"
+  },
+  "gym_id": 39,
+  "share_url": "https://zlag.vertical-life.info/gyms/sputnik-climbing-center/zlaggables/bouldering/338702/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Zonas de boulder, Sector 1",
+  "virtual": false,
+  "topo": "a435187dd0f088e04f0ffebff06602c4",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "Zona niños"
+    ],
+    [
+      "vl-7",
+      "Muro densidad desplomado"
+    ],
+    [
+      "vl-8",
+      "Blanco"
+    ],
+    [
+      "vl-9",
+      "Verde"
+    ],
+    [
+      "vl-16",
+      "Amarillo"
+    ],
+    [
+      "vl-20",
+      "Azul"
+    ],
+    [
+      "vl-21",
+      "Morado"
+    ],
+    [
+      "vl-25",
+      "Rojo"
+    ],
+    [
+      "vl-30",
+      "Negro"
+    ]
+  ]
+}

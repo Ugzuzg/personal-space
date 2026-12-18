@@ -1,0 +1,232 @@
+{
+  "id": 439107,
+  "name": "White",
+  "notes": null,
+  "difficulty": "V2",
+  "grade": "vl-16",
+  "grading_system": "hueco",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-06-08 20:56:39 +0000",
+  "set_at": "2023-06-08 20:56:35 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      765,
+      583
+    ],
+    [
+      751,
+      638
+    ],
+    [
+      484,
+      687
+    ],
+    [
+      423,
+      664
+    ],
+    [
+      404,
+      233
+    ],
+    [
+      690,
+      13
+    ],
+    [
+      822,
+      41
+    ],
+    [
+      823,
+      91
+    ],
+    [
+      765,
+      583
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "45325.2.",
+  "color_1": "#FFFFFF",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 257,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 944,
+  "gym_wall_name": "Ice Pond",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 13,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 7,
+    "onsight": 0,
+    "flash": 6,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 1,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 79,
+    "name": "Movement Valhalla",
+    "town": "Valhalla",
+    "country": "New York, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "d0a12b5f4d1b2f2529dc8b3746b880fe",
+    "share_url": "https://zlag.vertical-life.info/gyms/movement-valhalla",
+    "latitude": 41.088,
+    "longitude": -73.7875,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-09-27 12:00:00 +0000",
+    "created_at": "2018-08-21 13:16:58 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "3dae95431ab3f58bd95fe0bbbd3af90b",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "movement-valhalla"
+  },
+  "gym_id": 79,
+  "share_url": "https://zlag.vertical-life.info/gyms/movement-valhalla/zlaggables/bouldering/439107/ascents",
+  "route_card_label": "IP2.",
+  "parent_name": "Bouldering, Ice Pond",
+  "virtual": false,
+  "topo": "d6c6a7c4cac20666460be0ec621ddb45",
+  "route_setter": "sunny iwasaki",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

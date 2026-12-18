@@ -1,0 +1,223 @@
+{
+  "id": 81306,
+  "name": "Pink Circuit - Green Holds",
+  "notes": null,
+  "difficulty": "V6-V8",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-06-17 16:26:26 +0000",
+  "set_at": "2019-06-17 16:25:28 +0000",
+  "expiration_date": "2019-08-26 16:25:28 +0000",
+  "path": [
+    [
+      379,
+      239
+    ],
+    [
+      679,
+      233
+    ],
+    [
+      660,
+      434
+    ],
+    [
+      436,
+      434
+    ],
+    [
+      424,
+      323
+    ],
+    [
+      376,
+      237
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 3,
+  "topo_num": "47731.3.",
+  "color_1": "#FF69B4",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 297,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1184,
+  "gym_wall_name": "40-60-70-50",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 1,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 102,
+    "name": "Tufas Boulder Lounge",
+    "town": "Philadelphia",
+    "country": "Pennsylvania, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "a3721151ae70514c4a232f9dbd598dbc",
+    "share_url": "https://zlag.vertical-life.info/gyms/tufas-boulder-lounge",
+    "latitude": 39.9757,
+    "longitude": -75.1439,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-02-13 08:00:00 +0000",
+    "created_at": "2018-11-27 14:47:49 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "44146dcf8ef651e0ea2778226ebe5ae4",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "tufas-boulder-lounge"
+  },
+  "gym_id": 102,
+  "share_url": "https://zlag.vertical-life.info/gyms/tufas-boulder-lounge/zlaggables/bouldering/81306/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Bouldering, 40-60-70-50",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "VB-V0"
+    ],
+    [
+      "vl-8",
+      "V0-V2"
+    ],
+    [
+      "vl-9",
+      "V2-V4"
+    ],
+    [
+      "vl-10",
+      "V4-V6"
+    ],
+    [
+      "vl-16",
+      "V6-V8"
+    ],
+    [
+      "vl-20",
+      "V8-V10"
+    ]
+  ]
+}

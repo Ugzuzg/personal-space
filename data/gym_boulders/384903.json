@@ -1,0 +1,338 @@
+{
+  "id": 384903,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "Pink",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-11-01 13:55:41 +0000",
+  "set_at": "2022-11-01 13:55:31 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      478,
+      190
+    ],
+    [
+      466,
+      249
+    ],
+    [
+      448,
+      483
+    ],
+    [
+      512,
+      496
+    ],
+    [
+      815,
+      502
+    ],
+    [
+      824,
+      371
+    ],
+    [
+      768,
+      222
+    ],
+    [
+      687,
+      218
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "85367.3.",
+  "color_1": "#ff69b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "2nd Floor",
+  "sector_id": 3892,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6345,
+  "gym_wall_name": "Back straight",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 1,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2108,
+    "name": "Kiipeilyareena Ristikko",
+    "town": "Helsinki",
+    "country": "Finland",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 4,
+      "vl-7": 13,
+      "vl-8": 11,
+      "vl-9": 17,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 20,
+      "vl-13": 0,
+      "vl-14": 19,
+      "vl-15": 0,
+      "vl-16": 18,
+      "vl-17": 20,
+      "vl-18": 26,
+      "vl-19": 18,
+      "vl-20": 0,
+      "vl-21": 25,
+      "vl-22": 12,
+      "vl-23": 22,
+      "vl-24": 9,
+      "vl-25": 16,
+      "vl-26": 1,
+      "vl-27": 4,
+      "vl-28": 1,
+      "vl-29": 5,
+      "vl-30": 1,
+      "vl-31": 1,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 9,
+      "vl-8": 14,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 19,
+      "vl-13": 0,
+      "vl-14": 8,
+      "vl-15": 0,
+      "vl-16": 20,
+      "vl-17": 19,
+      "vl-18": 25,
+      "vl-19": 16,
+      "vl-20": 0,
+      "vl-21": 17,
+      "vl-22": 14,
+      "vl-23": 15,
+      "vl-24": 13,
+      "vl-25": 12,
+      "vl-26": 6,
+      "vl-27": 8,
+      "vl-28": 6,
+      "vl-29": 2,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "b3c5539b0c7ad605efd2ab8d1b416f09",
+    "share_url": "https://zlag.vertical-life.info/gyms/kiipeilyareena-ristikko",
+    "latitude": 60.2397,
+    "longitude": 24.8494,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:17 +0000",
+    "published_at": "2021-12-07 07:41:17 +0000",
+    "created_at": "2021-11-10 07:10:39 +0000",
+    "boulder_count": 223,
+    "route_count": 263,
+    "categories": 24,
+    "logo": "c79aab538a642da749d0c4f8aa0b370d",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "kiipeilyareena-ristikko"
+  },
+  "gym_id": 2108,
+  "share_url": "https://zlag.vertical-life.info/gyms/kiipeilyareena-ristikko/zlaggables/bouldering/384903/ascents",
+  "route_card_label": "3.",
+  "parent_name": "2nd Floor, Back straight",
+  "virtual": false,
+  "topo": "eeeeb89d3d7335e58473e8bcd11caac4",
+  "route_setter": "Anssi Venho",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

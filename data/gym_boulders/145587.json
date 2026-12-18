@@ -1,0 +1,236 @@
+{
+  "id": 145587,
+  "name": "Purple",
+  "notes": null,
+  "difficulty": "V0",
+  "grade": "vl-7",
+  "grading_system": "hueco",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-02-24 07:23:23 +0000",
+  "set_at": "2020-02-24 07:23:03 +0000",
+  "expiration_date": "2020-03-25 00:00:00 +0000",
+  "path": [
+    [
+      367,
+      490
+    ],
+    [
+      671,
+      476
+    ],
+    [
+      673,
+      464
+    ],
+    [
+      663,
+      384
+    ],
+    [
+      655,
+      326
+    ],
+    [
+      668,
+      233
+    ],
+    [
+      583,
+      226
+    ],
+    [
+      535,
+      304
+    ],
+    [
+      433,
+      388
+    ],
+    [
+      363,
+      448
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "67296.2.",
+  "color_1": "#9400d3",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Portside Boulders O'Connor",
+  "sector_id": 567,
+  "archived": true,
+  "hold_manufacturer": "Core",
+  "gym_wall_id": 2235,
+  "gym_wall_name": "The Comp Wall",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 5,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 1,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 4,
+    "toprope": 0,
+    "go": 1,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 195,
+    "name": "Portside Boulders O'Connor",
+    "town": "O'Connor, Western Australia",
+    "country": "Australia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "775fc641ceae29d622e0dac641e12f4d",
+    "share_url": "https://zlag.vertical-life.info/gyms/portside-oconnor",
+    "latitude": -32.0568,
+    "longitude": 115.785,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-01-20 15:38:00 +0000",
+    "created_at": "2020-01-14 14:00:08 +0000",
+    "boulder_count": 59,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "7764f2a677c7f34d1822d2440c7f9068",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "portside-oconnor"
+  },
+  "gym_id": 195,
+  "share_url": "https://zlag.vertical-life.info/gyms/portside-oconnor/zlaggables/bouldering/145587/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Portside Boulders O'Connor, The Comp Wall",
+  "virtual": false,
+  "topo": "ac7fe8448f62563370f0b112fff19a21",
+  "route_setter": "Hamish Macpherson",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

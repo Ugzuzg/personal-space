@@ -1,0 +1,180 @@
+{
+  "id": 303987,
+  "name": "Whalerider",
+  "notes": null,
+  "difficulty": "Blau",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-12-15 13:29:34 +0000",
+  "set_at": "2021-12-15 13:28:50 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      331,
+      218
+    ],
+    [
+      345,
+      302
+    ],
+    [
+      385,
+      360
+    ],
+    [
+      367,
+      372
+    ],
+    [
+      498,
+      535
+    ],
+    [
+      831,
+      543
+    ],
+    [
+      853,
+      417
+    ],
+    [
+      864,
+      206
+    ],
+    [
+      492,
+      211
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "72593.2.",
+  "color_1": "#9b11cd",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Indoor",
+  "sector_id": 662,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2666,
+  "gym_wall_name": "Vogelstang",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 307,
+    "name": "Boulder Island Mannheim",
+    "town": "Mannheim",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "065c6b7a0468257580a7c86e0f986de3",
+    "share_url": "https://zlag.vertical-life.info/gyms/boulder-island-mannheim",
+    "latitude": 49.513,
+    "longitude": 8.46987,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-29 23:00:00 +0000",
+    "published_at": "2020-04-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "a1ae4a81aea4b72a63d02658506a789b",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "boulder-island-mannheim"
+  },
+  "gym_id": 307,
+  "share_url": "https://zlag.vertical-life.info/gyms/boulder-island-mannheim/zlaggables/bouldering/303987/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Indoor, Vogelstang",
+  "virtual": false,
+  "topo": "87a5b2f854765933b36dce8037297b08",
+  "route_setter": "Palina Chuiko",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Rot"
+    ],
+    [
+      "vl-9",
+      "Weiß"
+    ],
+    [
+      "vl-10",
+      "Grün "
+    ],
+    [
+      "vl-16",
+      "Gelb"
+    ],
+    [
+      "vl-20",
+      "Orange"
+    ],
+    [
+      "vl-25",
+      "Blau"
+    ],
+    [
+      "vl-30",
+      "Schwarz "
+    ]
+  ]
+}

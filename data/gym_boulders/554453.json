@@ -1,0 +1,278 @@
+{
+  "id": 554453,
+  "name": "Lila",
+  "notes": "",
+  "difficulty": "6",
+  "grade": "vl-20",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-10-24 14:36:46 +0000",
+  "set_at": "2024-10-23 22:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      482,
+      532
+    ],
+    [
+      585,
+      531
+    ],
+    [
+      590,
+      476
+    ],
+    [
+      625,
+      465
+    ],
+    [
+      628,
+      344
+    ],
+    [
+      641,
+      297
+    ],
+    [
+      572,
+      254
+    ],
+    [
+      542,
+      255
+    ],
+    [
+      414,
+      258
+    ],
+    [
+      525,
+      354
+    ],
+    [
+      500,
+      412
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 28,
+  "topo_num": "19527.28.",
+  "color_1": "#9400d3",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Bouldern",
+  "sector_id": 2,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 39,
+  "gym_wall_name": "Überhang",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 1,
+    "name": "Vertikale - Kletterzentrum Brixen",
+    "town": "Brixen",
+    "country": "Italy",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 3,
+      "vl-5": 0,
+      "vl-6": 3,
+      "vl-7": 8,
+      "vl-8": 9,
+      "vl-9": 10,
+      "vl-10": 6,
+      "vl-11": 0,
+      "vl-12": 6,
+      "vl-13": 10,
+      "vl-14": 11,
+      "vl-15": 6,
+      "vl-16": 20,
+      "vl-17": 9,
+      "vl-18": 15,
+      "vl-19": 14,
+      "vl-20": 0,
+      "vl-21": 14,
+      "vl-22": 10,
+      "vl-23": 11,
+      "vl-24": 8,
+      "vl-25": 6,
+      "vl-26": 3,
+      "vl-27": 4,
+      "vl-28": 4,
+      "vl-29": 2,
+      "vl-30": 1,
+      "vl-31": 1,
+      "vl-32": 0,
+      "vl-33": 1,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 11,
+      "vl-8": 12,
+      "vl-9": 17,
+      "vl-10": 20,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 27,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 27,
+      "vl-21": 23,
+      "vl-22": 11,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 3,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "153773d449b6c8de94df65972318315f",
+    "share_url": "https://zlag.vertical-life.info/gyms/vertikale",
+    "latitude": 46.7205,
+    "longitude": 11.657,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2016-09-01 12:00:00 +0000",
+    "created_at": "2016-04-11 06:32:12 +0000",
+    "boulder_count": 151,
+    "route_count": 195,
+    "categories": 24,
+    "logo": "15dca5ab16db274e4392953ced104cb4",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/vertikale/checkins",
+      "temporarily_closed": false,
+      "current_occupancy": 18,
+      "updated_at": "2021-12-01 14:03:40 +0000",
+      "max_occupancy": 150
+    },
+    "published": true,
+    "slug": "vertikale"
+  },
+  "gym_id": 1,
+  "share_url": "https://zlag.vertical-life.info/gyms/vertikale/zlaggables/bouldering/554453/ascents",
+  "route_card_label": "28.",
+  "parent_name": "Bouldern, Überhang",
+  "virtual": false,
+  "topo": "92a1756d2726e2779e63f0ed68b08696",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "1"
+    ],
+    [
+      "vl-8",
+      "2"
+    ],
+    [
+      "vl-9",
+      "3"
+    ],
+    [
+      "vl-10",
+      "4"
+    ],
+    [
+      "vl-17",
+      "5"
+    ],
+    [
+      "vl-20",
+      "6"
+    ],
+    [
+      "vl-21",
+      "7"
+    ],
+    [
+      "vl-22",
+      "8"
+    ],
+    [
+      "vl-29",
+      "9"
+    ],
+    [
+      "vl-30",
+      "Comp"
+    ]
+  ]
+}

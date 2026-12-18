@@ -1,0 +1,164 @@
+{
+  "id": 221468,
+  "name": "Black",
+  "notes": null,
+  "difficulty": "▼▼▼",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-12-28 21:17:50 +0000",
+  "set_at": "2020-12-28 21:17:49 +0000",
+  "expiration_date": "2021-03-28 20:17:49 +0000",
+  "path": [
+    [
+      81,
+      554
+    ],
+    [
+      546,
+      518
+    ],
+    [
+      636,
+      525
+    ],
+    [
+      878,
+      578
+    ],
+    [
+      880,
+      547
+    ],
+    [
+      912,
+      509
+    ],
+    [
+      940,
+      111
+    ],
+    [
+      743,
+      98
+    ],
+    [
+      529,
+      109
+    ],
+    [
+      388,
+      131
+    ],
+    [
+      120,
+      123
+    ],
+    [
+      74,
+      120
+    ],
+    [
+      81,
+      552
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 9,
+  "topo_num": "46749.9.7",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 280,
+  "archived": false,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1106,
+  "gym_wall_name": "South East Corner",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 20,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 1,
+    "redpoint": 9,
+    "onsight": 0,
+    "flash": 10,
+    "toprope": 0,
+    "go": 1,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 221468,
+    "name": "Black"
+  },
+  "gym_id": 93,
+  "share_url": "https://zlag.vertical-life.info/gyms/vertical-ventures-st-pete/zlaggables/bouldering/221468/ascents",
+  "route_card_label": "9.7",
+  "parent_name": "Bouldering, South East Corner",
+  "virtual": false,
+  "topo": "04141a62ff070acd749942127b31c3c8",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "▼"
+    ],
+    [
+      "vl-9",
+      "▼▼"
+    ],
+    [
+      "vl-16",
+      "▼▼▼"
+    ],
+    [
+      "vl-20",
+      "▼▼▼▼"
+    ],
+    [
+      "vl-25",
+      "▼▼▼▼▼"
+    ],
+    [
+      "vl-30",
+      "▼▼▼▼▼▼"
+    ]
+  ]
+}

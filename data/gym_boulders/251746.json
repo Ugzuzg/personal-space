@@ -1,0 +1,155 @@
+{
+  "id": 251746,
+  "name": "Julio Dominguez",
+  "notes": null,
+  "difficulty": "Gelb",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-06-10 08:16:24 +0000",
+  "set_at": "2021-06-10 08:16:00 +0000",
+  "expiration_date": "2021-08-19 08:16:00 +0000",
+  "path": [
+    [
+      751,
+      119
+    ],
+    [
+      703,
+      547
+    ],
+    [
+      382,
+      549
+    ],
+    [
+      443,
+      125
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "51646.2.",
+  "color_1": "#fffb00",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldern",
+  "sector_id": 384,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1560,
+  "gym_wall_name": "1 Apollo/ 2 Ares/ 3 Zeus",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 7,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 1,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 7,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 132,
+    "name": "UP Kletterzentrum Oldenburg",
+    "town": "Wardenburg",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "eaaf862a87c8a3a9140a20e5a05c60ef",
+    "share_url": "https://zlag.vertical-life.info/gyms/up-kletterzentrum-ol",
+    "latitude": 53.1072,
+    "longitude": 8.16684,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-05-09 08:00:00 +0000",
+    "created_at": "2019-04-26 13:01:03 +0000",
+    "boulder_count": 65,
+    "route_count": 118,
+    "categories": 1048,
+    "logo": "b00d593e320d131bc2b27d82060bbd50",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false,
+      "current_occupancy": 0,
+      "updated_at": "2020-10-15 18:01:10 +0000",
+      "max_occupancy": 150
+    },
+    "published": true,
+    "slug": "up-kletterzentrum-ol"
+  },
+  "gym_id": 132,
+  "share_url": "https://zlag.vertical-life.info/gyms/up-kletterzentrum-ol/zlaggables/bouldering/251746/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Bouldern, 1 Apollo/ 2 Ares/ 3 Zeus",
+  "virtual": false,
+  "topo": "2c9457e4b3b7ebdd993b15d233ed5cff",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "weiß"
+    ],
+    [
+      "vl-9",
+      "Gelb"
+    ],
+    [
+      "vl-10",
+      "Grün"
+    ],
+    [
+      "vl-17",
+      "Blau"
+    ],
+    [
+      "vl-21",
+      "Rot"
+    ]
+  ]
+}

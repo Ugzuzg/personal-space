@@ -1,0 +1,358 @@
+{
+  "id": 37902,
+  "name": "Orange 180cm -",
+  "notes": "",
+  "difficulty": "6B",
+  "grade": "vl-18",
+  "grading_system": "font",
+  "steepness": 7,
+  "style": "a",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-10-18 13:32:42 +0000",
+  "set_at": "2018-10-18 00:00:00 +0000",
+  "expiration_date": "2018-12-17 00:00:00 +0000",
+  "path": [
+    [
+      600,
+      520
+    ],
+    [
+      920,
+      522
+    ],
+    [
+      920,
+      445
+    ],
+    [
+      910,
+      442
+    ],
+    [
+      851,
+      174
+    ],
+    [
+      752,
+      173
+    ],
+    [
+      749,
+      182
+    ],
+    [
+      747,
+      186
+    ],
+    [
+      715,
+      190
+    ],
+    [
+      709,
+      174
+    ],
+    [
+      505,
+      176
+    ],
+    [
+      600,
+      473
+    ],
+    [
+      601,
+      520
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "41035.2.",
+  "color_1": "#ff771e",
+  "color_2": "",
+  "two_start_holds": true,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 201,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 657,
+  "gym_wall_name": "A Sektionen",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 10,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 10,
+    "redpoint": 6,
+    "onsight": 0,
+    "flash": 4,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 58,
+    "name": "Klättercentret Malmö",
+    "town": "Malmö",
+    "country": "Sweden",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 6,
+      "vl-5": 6,
+      "vl-6": 0,
+      "vl-7": 7,
+      "vl-8": 8,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 11,
+      "vl-13": 0,
+      "vl-14": 8,
+      "vl-15": 0,
+      "vl-16": 14,
+      "vl-17": 15,
+      "vl-18": 15,
+      "vl-19": 12,
+      "vl-20": 0,
+      "vl-21": 11,
+      "vl-22": 11,
+      "vl-23": 11,
+      "vl-24": 7,
+      "vl-25": 10,
+      "vl-26": 2,
+      "vl-27": 6,
+      "vl-28": 1,
+      "vl-29": 2,
+      "vl-30": 1,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "ea190a9de23561b76503c28c40022c3a",
+    "share_url": "https://zlag.vertical-life.info/gyms/klattercentret-malmo",
+    "latitude": 55.5874,
+    "longitude": 13.0252,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-08-17 10:20:00 +0000",
+    "created_at": "2018-05-31 07:28:07 +0000",
+    "boulder_count": 164,
+    "route_count": 0,
+    "categories": 16,
+    "logo": "ce68d672c98919d65f4311f9c9d9bb47",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "klattercentret-malmo"
+  },
+  "gym_id": 58,
+  "share_url": "https://zlag.vertical-life.info/gyms/klattercentret-malmo/zlaggables/bouldering/37902/ascents",
+  "route_card_label": "A2.",
+  "parent_name": "Bouldering, A Sektionen",
+  "virtual": false,
+  "topo": "b56ce7f3ee62e56dfad6454b16f7f6c1",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

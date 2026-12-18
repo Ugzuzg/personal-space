@@ -1,0 +1,196 @@
+{
+  "id": 507812,
+  "name": "Yellow",
+  "notes": null,
+  "difficulty": "V0-V2",
+  "grade": "vl-8",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-03-28 12:06:53 +0000",
+  "set_at": "2024-03-28 12:07:36 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      259,
+      171
+    ],
+    [
+      467,
+      167
+    ],
+    [
+      460,
+      251
+    ],
+    [
+      479,
+      370
+    ],
+    [
+      488,
+      402
+    ],
+    [
+      485,
+      566
+    ],
+    [
+      286,
+      581
+    ],
+    [
+      289,
+      553
+    ],
+    [
+      260,
+      417
+    ],
+    [
+      248,
+      352
+    ],
+    [
+      228,
+      284
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "79701.2.",
+  "color_1": "#ffd700",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderfield",
+  "sector_id": 3856,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6180,
+  "gym_wall_name": "Parthian Boulder",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2088,
+    "name": "Parthian Climbing Southampton",
+    "town": "Southampton",
+    "country": "UK",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "5e0c5337a3e036e88d451fc76a263afd",
+    "share_url": "https://zlag.vertical-life.info/gyms/parthian-southampton",
+    "latitude": 50.9401,
+    "longitude": -1.47005,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:17 +0000",
+    "published_at": null,
+    "created_at": "2021-03-03 14:26:42 +0000",
+    "boulder_count": 113,
+    "route_count": 127,
+    "categories": 1024,
+    "logo": "de6b14fbb9fa5c0056edb472f802accc",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "parthian-southampton"
+  },
+  "gym_id": 2088,
+  "share_url": "https://zlag.vertical-life.info/gyms/parthian-southampton/zlaggables/bouldering/507812/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Boulderfield, Parthian Boulder",
+  "virtual": false,
+  "topo": "7646ee7be51c90f50737a9df95f9ac5d",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "VB"
+    ],
+    [
+      "vl-7",
+      "V0-V1"
+    ],
+    [
+      "vl-8",
+      "V1-V2"
+    ],
+    [
+      "vl-9",
+      "V2-V3"
+    ],
+    [
+      "vl-10",
+      "V3-V4"
+    ],
+    [
+      "vl-16",
+      "V4-V5"
+    ],
+    [
+      "vl-17",
+      "V5-V6"
+    ],
+    [
+      "vl-20",
+      "V6-V7"
+    ],
+    [
+      "vl-26",
+      "V8+"
+    ]
+  ]
+}

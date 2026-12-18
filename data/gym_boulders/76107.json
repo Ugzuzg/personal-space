@@ -1,0 +1,247 @@
+{
+  "id": 76107,
+  "name": "Gelb",
+  "notes": null,
+  "difficulty": "Blau",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": "t",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-05-27 13:42:42 +0000",
+  "set_at": "2019-05-27 13:42:06 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      342,
+      523
+    ],
+    [
+      442,
+      522
+    ],
+    [
+      461,
+      291
+    ],
+    [
+      451,
+      147
+    ],
+    [
+      346,
+      148
+    ],
+    [
+      339,
+      524
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 5,
+  "topo_num": "47788.5.",
+  "color_1": "#FFFF00",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulder Sektor",
+  "sector_id": 247,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 857,
+  "gym_wall_name": "C",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 3,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 3,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 70,
+    "name": "Kletterwelt Sauerland",
+    "town": "Altena",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 10,
+      "vl-6": 7,
+      "vl-7": 8,
+      "vl-8": 4,
+      "vl-9": 9,
+      "vl-10": 14,
+      "vl-11": 0,
+      "vl-12": 16,
+      "vl-13": 0,
+      "vl-14": 20,
+      "vl-15": 0,
+      "vl-16": 11,
+      "vl-17": 11,
+      "vl-18": 12,
+      "vl-19": 8,
+      "vl-20": 0,
+      "vl-21": 3,
+      "vl-22": 5,
+      "vl-23": 3,
+      "vl-24": 4,
+      "vl-25": 0,
+      "vl-26": 2,
+      "vl-27": 1,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 1,
+      "vl-31": 1,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "f69a336c7525becd0518fa71c1cdf9c8",
+    "share_url": "https://zlag.vertical-life.info/gyms/kletterwelt-sauerland",
+    "latitude": 51.2479,
+    "longitude": 7.68967,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2019-02-25 11:48:00 +0000",
+    "created_at": "2018-07-03 14:42:44 +0000",
+    "boulder_count": 0,
+    "route_count": 150,
+    "categories": 24,
+    "logo": "9b3987f856eda4b187855bac9caf99ce",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/kletterwelt-sauerland/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "kletterwelt-sauerland"
+  },
+  "gym_id": 70,
+  "share_url": "https://zlag.vertical-life.info/gyms/kletterwelt-sauerland/zlaggables/bouldering/76107/ascents",
+  "route_card_label": "5.",
+  "parent_name": "Boulder Sektor, C",
+  "virtual": false,
+  "topo": "19e123c0809b07daec75714ae38a0cfc",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "1"
+    ],
+    [
+      "vl-7",
+      "2"
+    ],
+    [
+      "vl-8",
+      "3"
+    ],
+    [
+      "vl-9",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-20",
+      "6"
+    ],
+    [
+      "vl-25",
+      "7"
+    ],
+    [
+      "vl-30",
+      "8"
+    ]
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": 191474,
+  "name": "Purple",
+  "notes": null,
+  "difficulty": "3 Bar",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-10-05 08:44:19 +0000",
+  "set_at": "2020-10-05 08:44:09 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      400,
+      242
+    ],
+    [
+      415,
+      453
+    ],
+    [
+      417,
+      477
+    ],
+    [
+      692,
+      478
+    ],
+    [
+      690,
+      455
+    ],
+    [
+      692,
+      244
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "68055.2.",
+  "color_1": "#9400d3",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 589,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2299,
+  "gym_wall_name": "Left side",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 206,
+    "name": "Project Rock IKEA Batu Kawan",
+    "town": "Penang",
+    "country": "Malaysia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "369f98b482ad30f6dfd177b80ea07d9f",
+    "share_url": "https://zlag.vertical-life.info/gyms/project-rock-batu-kawan",
+    "latitude": 5.23326,
+    "longitude": 100.44,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-03-05 08:09:00 +0000",
+    "created_at": "2020-02-19 13:50:10 +0000",
+    "boulder_count": 81,
+    "route_count": 48,
+    "categories": 1048,
+    "logo": "e8753c01f0d89ea36dfb0291a7cdd2bf",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "project-rock-batu-kawan"
+  },
+  "gym_id": 206,
+  "share_url": "https://zlag.vertical-life.info/gyms/project-rock-batu-kawan/zlaggables/bouldering/191474/ascents",
+  "route_card_label": "L2.",
+  "parent_name": "Bouldering, Left side",
+  "virtual": false,
+  "topo": "d16349eaebc1211cbc091c0b658d6413",
+  "route_setter": "Brandon Teoh",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "0 Bar"
+    ],
+    [
+      "vl-9",
+      "1 Bar"
+    ],
+    [
+      "vl-10",
+      "2 Bar"
+    ],
+    [
+      "vl-16",
+      "3 Bar"
+    ],
+    [
+      "vl-17",
+      "4 Bar"
+    ],
+    [
+      "vl-22",
+      "5 Bar"
+    ],
+    [
+      "vl-23",
+      "6 Bar"
+    ]
+  ]
+}

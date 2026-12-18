@@ -1,0 +1,302 @@
+{
+  "id": 158513,
+  "name": "Rosso",
+  "notes": null,
+  "difficulty": "C",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 0,
+  "style": "ac",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-06-05 13:33:01 +0000",
+  "set_at": "2020-06-05 13:32:33 +0000",
+  "expiration_date": "2020-08-04 13:32:33 +0000",
+  "path": [
+    [
+      190,
+      134
+    ],
+    [
+      300,
+      11
+    ],
+    [
+      679,
+      62
+    ],
+    [
+      703,
+      65
+    ],
+    [
+      774,
+      133
+    ],
+    [
+      751,
+      340
+    ],
+    [
+      662,
+      606
+    ],
+    [
+      662,
+      641
+    ],
+    [
+      612,
+      685
+    ],
+    [
+      421,
+      692
+    ],
+    [
+      339,
+      642
+    ],
+    [
+      342,
+      607
+    ],
+    [
+      310,
+      383
+    ],
+    [
+      190,
+      134
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "45436.1.",
+  "color_1": "#ff0000",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 258,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 959,
+  "gym_wall_name": "Finferlo",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 7,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 1,
+    "redpoint": 4,
+    "onsight": 0,
+    "flash": 3,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 7,
+    "s": 0
+  },
+  "gym": {
+    "id": 85,
+    "name": "Infinity Boulder",
+    "town": "Trento",
+    "country": "Italia",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 20,
+      "vl-7": 15,
+      "vl-8": 0,
+      "vl-9": 24,
+      "vl-10": 30,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 35,
+      "vl-17": 31,
+      "vl-18": 29,
+      "vl-19": 28,
+      "vl-20": 10,
+      "vl-21": 4,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 2,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 2,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "c0521ef3c75e48a4d573548866cb79b6",
+    "share_url": "https://zlag.vertical-life.info/gyms/infinity-boulder",
+    "latitude": 45.9987,
+    "longitude": 11.1236,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-10-23 00:08:00 +0000",
+    "created_at": "2018-08-31 12:11:21 +0000",
+    "boulder_count": 230,
+    "route_count": 0,
+    "categories": 16,
+    "logo": "6707725f94aeef6a963f63a84739e1ad",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": true
+    },
+    "published": true,
+    "slug": "infinity-boulder"
+  },
+  "gym_id": 85,
+  "share_url": "https://zlag.vertical-life.info/gyms/infinity-boulder/zlaggables/bouldering/158513/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldering, Finferlo",
+  "virtual": false,
+  "topo": "6705173afa87f93ca0807b5b007d3cb3",
+  "route_setter": "Vale Ballardini",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "A"
+    ],
+    [
+      "vl-7",
+      "A+"
+    ],
+    [
+      "vl-8",
+      "A+/B"
+    ],
+    [
+      "vl-9",
+      "B"
+    ],
+    [
+      "vl-10",
+      "B+"
+    ],
+    [
+      "vl-11",
+      "B+/C"
+    ],
+    [
+      "vl-16",
+      "C"
+    ],
+    [
+      "vl-17",
+      "C+"
+    ],
+    [
+      "vl-18",
+      "D"
+    ],
+    [
+      "vl-19",
+      "D+"
+    ],
+    [
+      "vl-20",
+      "E"
+    ],
+    [
+      "vl-21",
+      "E+"
+    ],
+    [
+      "vl-25",
+      "F"
+    ],
+    [
+      "vl-30",
+      "F+"
+    ]
+  ]
+}

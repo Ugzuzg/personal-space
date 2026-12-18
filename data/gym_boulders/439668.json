@@ -1,0 +1,330 @@
+{
+  "id": 439668,
+  "name": "Black",
+  "notes": null,
+  "difficulty": "6B+",
+  "grade": "vl-19",
+  "grading_system": "font",
+  "steepness": 2,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-06-12 15:39:46 +0000",
+  "set_at": "2023-06-12 15:39:00 +0000",
+  "expiration_date": "2023-08-11 15:39:00 +0000",
+  "path": [
+    [
+      532,
+      87
+    ],
+    [
+      716,
+      97
+    ],
+    [
+      769,
+      104
+    ],
+    [
+      735,
+      602
+    ],
+    [
+      564,
+      581
+    ],
+    [
+      448,
+      579
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "67279.3.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ebene II",
+  "sector_id": 564,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2218,
+  "gym_wall_name": "Platte",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 186,
+    "name": "ES-Vertikal DAV Kletterzentrum Deggendorf",
+    "town": "Deggendorf",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 5,
+      "vl-6": 5,
+      "vl-7": 1,
+      "vl-8": 9,
+      "vl-9": 12,
+      "vl-10": 14,
+      "vl-11": 0,
+      "vl-12": 12,
+      "vl-13": 0,
+      "vl-14": 16,
+      "vl-15": 0,
+      "vl-16": 22,
+      "vl-17": 27,
+      "vl-18": 20,
+      "vl-19": 15,
+      "vl-20": 0,
+      "vl-21": 18,
+      "vl-22": 9,
+      "vl-23": 13,
+      "vl-24": 6,
+      "vl-25": 5,
+      "vl-26": 5,
+      "vl-27": 2,
+      "vl-28": 3,
+      "vl-29": 1,
+      "vl-30": 3,
+      "vl-31": 1,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 10,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 8,
+      "vl-8": 1,
+      "vl-9": 3,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 6,
+      "vl-13": 0,
+      "vl-14": 5,
+      "vl-15": 0,
+      "vl-16": 9,
+      "vl-17": 5,
+      "vl-18": 3,
+      "vl-19": 2,
+      "vl-20": 0,
+      "vl-21": 4,
+      "vl-22": 3,
+      "vl-23": 2,
+      "vl-24": 5,
+      "vl-25": 3,
+      "vl-26": 2,
+      "vl-27": 5,
+      "vl-28": 2,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "7531805563412276dc8587e44dfa9be0",
+    "share_url": "https://zlag.vertical-life.info/gyms/es-vertikal-deggendorf",
+    "latitude": 48.8216,
+    "longitude": 12.9123,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-29 23:00:00 +0000",
+    "published_at": "2020-01-20 16:45:00 +0000",
+    "created_at": "2019-11-26 12:45:15 +0000",
+    "boulder_count": 78,
+    "route_count": 224,
+    "categories": 24,
+    "logo": "f0c57f7341b48d7315d6caa31eea7738",
+    "sponsor_logo": "b0757ff14b824d5c9e839aba5622edff",
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "es-vertikal-deggendorf"
+  },
+  "gym_id": 186,
+  "share_url": "https://zlag.vertical-life.info/gyms/es-vertikal-deggendorf/zlaggables/bouldering/439668/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Ebene II, Platte",
+  "virtual": false,
+  "topo": "b4c20938b35dd18c15aa8292dd4b3218",
+  "route_setter": "Christian Wallner",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

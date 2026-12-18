@@ -1,0 +1,322 @@
+{
+  "id": 50905,
+  "name": ".",
+  "notes": "",
+  "difficulty": "6B+",
+  "grade": "vl-19",
+  "grading_system": "font",
+  "steepness": 15,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-01-11 13:56:49 +0000",
+  "set_at": "2019-01-11 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      80,
+      510
+    ],
+    [
+      104,
+      516
+    ],
+    [
+      280,
+      512
+    ],
+    [
+      374,
+      518
+    ],
+    [
+      510,
+      542
+    ],
+    [
+      509,
+      491
+    ],
+    [
+      491,
+      338
+    ],
+    [
+      492,
+      148
+    ],
+    [
+      493,
+      144
+    ],
+    [
+      341,
+      169
+    ],
+    [
+      272,
+      169
+    ],
+    [
+      88,
+      171
+    ],
+    [
+      18,
+      184
+    ],
+    [
+      4,
+      219
+    ],
+    [
+      80,
+      466
+    ],
+    [
+      80,
+      510
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 4,
+  "topo_num": "22592.4.",
+  "color_1": "#9400d3",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Bouldering 3rd Floor",
+  "sector_id": 64,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 207,
+  "gym_wall_name": "Buldresoppen",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 34,
+    "comment_count": 0,
+    "rating": 3.3,
+    "ratings_count": 34,
+    "redpoint": 9,
+    "onsight": 0,
+    "flash": 25,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 16,
+    "name": "Oslo Klatresenter",
+    "town": "Oslo",
+    "country": "Norway",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 3,
+      "vl-5": 0,
+      "vl-6": 6,
+      "vl-7": 8,
+      "vl-8": 13,
+      "vl-9": 20,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 18,
+      "vl-13": 0,
+      "vl-14": 26,
+      "vl-15": 0,
+      "vl-16": 28,
+      "vl-17": 23,
+      "vl-18": 22,
+      "vl-19": 27,
+      "vl-20": 0,
+      "vl-21": 18,
+      "vl-22": 12,
+      "vl-23": 10,
+      "vl-24": 12,
+      "vl-25": 6,
+      "vl-26": 5,
+      "vl-27": 8,
+      "vl-28": 3,
+      "vl-29": 4,
+      "vl-30": 0,
+      "vl-31": 2,
+      "vl-32": 1,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 9,
+      "vl-8": 16,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 19,
+      "vl-15": 0,
+      "vl-16": 24,
+      "vl-17": 0,
+      "vl-18": 26,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 20,
+      "vl-22": 0,
+      "vl-23": 14,
+      "vl-24": 0,
+      "vl-25": 11,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 5,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "4e060e0c7d382ff9674e868c348f540c",
+    "share_url": "https://zlag.vertical-life.info/gyms/oslo-klatresenter",
+    "latitude": 59.8677,
+    "longitude": 10.8413,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-06-01 10:24:02 +0000",
+    "created_at": "2017-04-11 10:41:35 +0000",
+    "boulder_count": 144,
+    "route_count": 275,
+    "categories": 24,
+    "logo": "fd5fe9ffb86fe070f0bbc114a273482e",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "oslo-klatresenter"
+  },
+  "gym_id": 16,
+  "share_url": "https://zlag.vertical-life.info/gyms/oslo-klatresenter/zlaggables/bouldering/50905/ascents",
+  "route_card_label": "4.",
+  "parent_name": "Bouldering 3rd Floor, Buldresoppen",
+  "virtual": false,
+  "topo": "4f5da5139c628f8cbfbe1ef4d6fe2954",
+  "route_setter": "Petter Leegaard",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "White Arrows"
+    ],
+    [
+      "vl-8",
+      "Mint Arrows"
+    ],
+    [
+      "vl-9",
+      "."
+    ],
+    [
+      "vl-10",
+      ".."
+    ],
+    [
+      "vl-11",
+      "..."
+    ],
+    [
+      "vl-12",
+      "...."
+    ],
+    [
+      "vl-13",
+      "....."
+    ],
+    [
+      "vl-14",
+      "Green Arrows"
+    ],
+    [
+      "vl-16",
+      "Blue Arrows"
+    ],
+    [
+      "vl-17",
+      "......"
+    ],
+    [
+      "vl-18",
+      "Yellow Arrows"
+    ],
+    [
+      "vl-20",
+      "......."
+    ],
+    [
+      "vl-21",
+      "Red Arrows"
+    ],
+    [
+      "vl-22",
+      "........"
+    ],
+    [
+      "vl-23",
+      "Black  Arrows"
+    ],
+    [
+      "vl-25",
+      "Purple Arrows"
+    ],
+    [
+      "vl-30",
+      "Pink Arrows"
+    ]
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": 159738,
+  "name": "Red",
+  "notes": null,
+  "difficulty": "Red",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": "cst",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-06-09 03:53:06 +0000",
+  "set_at": "2020-06-09 03:52:33 +0000",
+  "expiration_date": "2020-07-21 03:52:33 +0000",
+  "path": [
+    [
+      136,
+      287
+    ],
+    [
+      145,
+      519
+    ],
+    [
+      317,
+      518
+    ],
+    [
+      314,
+      414
+    ],
+    [
+      296,
+      226
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "51327.1.",
+  "color_1": "#ff0000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 379,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1541,
+  "gym_wall_name": "Slab City & The Back Wall",
+  "stats": {
+    "video_count": 2,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 1,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 3,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 3,
+    "s": 3
+  },
+  "gym": {
+    "id": 130,
+    "name": "Rock It Climbing Centre",
+    "town": "Hobart, Tasmania",
+    "country": "Australia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "bebe2b91da4fa1c912a18a48024f7244",
+    "share_url": "https://zlag.vertical-life.info/gyms/rockitclimbing",
+    "latitude": -42.8784,
+    "longitude": 147.329,
+    "sportclimbing_grading_system": "ewbank",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-08-20 08:00:00 +0000",
+    "created_at": "2019-04-16 08:13:08 +0000",
+    "boulder_count": 56,
+    "route_count": 89,
+    "categories": 1048,
+    "logo": "a329fea5af62ca965c7cd1bbe715af22",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "rockitclimbing"
+  },
+  "gym_id": 130,
+  "share_url": "https://zlag.vertical-life.info/gyms/rockitclimbing/zlaggables/bouldering/159738/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldering, Slab City & The Back Wall",
+  "virtual": false,
+  "topo": "2d8ba95bd21291fd48c3078cd5990edf",
+  "route_setter": "Roxy Perry",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Wild Card"
+    ],
+    [
+      "vl-8",
+      "Green"
+    ],
+    [
+      "vl-9",
+      "Blue"
+    ],
+    [
+      "vl-10",
+      "Yellow"
+    ],
+    [
+      "vl-16",
+      "Red"
+    ],
+    [
+      "vl-20",
+      "Purple"
+    ],
+    [
+      "vl-25",
+      "Black"
+    ],
+    [
+      "vl-30",
+      "Pink"
+    ]
+  ]
+}

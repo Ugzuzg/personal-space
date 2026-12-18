@@ -1,0 +1,339 @@
+{
+  "id": 59519,
+  "name": "blau",
+  "notes": "",
+  "difficulty": "6B",
+  "grade": "vl-18",
+  "grading_system": "font",
+  "steepness": 1,
+  "style": "st",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-02-26 14:30:28 +0000",
+  "set_at": "2019-02-26 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      467,
+      165
+    ],
+    [
+      479,
+      379
+    ],
+    [
+      389,
+      498
+    ],
+    [
+      416,
+      575
+    ],
+    [
+      416,
+      589
+    ],
+    [
+      415,
+      612
+    ],
+    [
+      92,
+      608
+    ],
+    [
+      96,
+      576
+    ],
+    [
+      132,
+      462
+    ],
+    [
+      155,
+      394
+    ],
+    [
+      232,
+      42
+    ],
+    [
+      380,
+      132
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "48001.1.",
+  "color_1": "#0000ff",
+  "color_2": "#9400d3",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 312,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1245,
+  "gym_wall_name": "Prinstnerdach",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 3.5,
+    "ratings_count": 2,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 2,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 2
+  },
+  "gym": {
+    "id": 108,
+    "name": "B34",
+    "town": "Beilngries",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "699f53db89cb888e13a5ac07266fae68",
+    "share_url": "https://zlag.vertical-life.info/gyms/b34",
+    "latitude": 49.0363,
+    "longitude": 11.4639,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-01-11 08:00:00 +0000",
+    "created_at": "2019-01-07 10:07:33 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "586d55ce6aac5ac93e6e98ee22b8ee27",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "b34"
+  },
+  "gym_id": 108,
+  "share_url": "https://zlag.vertical-life.info/gyms/b34/zlaggables/bouldering/59519/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldering, Prinstnerdach",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

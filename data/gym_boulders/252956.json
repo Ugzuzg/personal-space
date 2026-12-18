@@ -1,0 +1,184 @@
+{
+  "id": 252956,
+  "name": "Red",
+  "notes": null,
+  "difficulty": "8",
+  "grade": "vl-21",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-06-16 05:35:07 +0000",
+  "set_at": "2021-06-10 12:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      37,
+      171
+    ],
+    [
+      36,
+      660
+    ],
+    [
+      167,
+      677
+    ],
+    [
+      434,
+      565
+    ],
+    [
+      430,
+      346
+    ],
+    [
+      409,
+      93
+    ],
+    [
+      163,
+      190
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "68656.1.",
+  "color_1": "#ff0000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground Floor",
+  "sector_id": 611,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2395,
+  "gym_wall_name": "Bouldering",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 213,
+    "name": "Climb Fit Kirrawee",
+    "town": "Kirrawee",
+    "country": "New South Wales, Australia",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "3324cacbacf6eeb0be6850bc6cae7a78",
+    "share_url": "https://zlag.vertical-life.info/gyms/climbfit-kirrawee",
+    "latitude": -34.0278,
+    "longitude": 151.079,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2020-05-21 07:59:32 +0000",
+    "created_at": "2020-03-09 15:06:09 +0000",
+    "boulder_count": 66,
+    "route_count": 125,
+    "categories": 1048,
+    "logo": "9fbfeb5c7b5ba4f21b8407fe04cda828",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "climbfit-kirrawee"
+  },
+  "gym_id": 213,
+  "share_url": "https://zlag.vertical-life.info/gyms/climbfit-kirrawee/zlaggables/bouldering/252956/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Ground Floor, Bouldering",
+  "virtual": false,
+  "topo": "53f5df0d47fda3f934ee9c5983cec02b",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "1"
+    ],
+    [
+      "vl-8",
+      "2"
+    ],
+    [
+      "vl-9",
+      "3"
+    ],
+    [
+      "vl-10",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-17",
+      "6"
+    ],
+    [
+      "vl-20",
+      "7"
+    ],
+    [
+      "vl-21",
+      "8"
+    ],
+    [
+      "vl-25",
+      "9"
+    ],
+    [
+      "vl-26",
+      "10"
+    ]
+  ]
+}

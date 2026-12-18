@@ -1,0 +1,184 @@
+{
+  "id": 81501,
+  "name": "Weiß",
+  "notes": null,
+  "difficulty": "Joker 2",
+  "grade": "vl-11",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-06-18 12:22:36 +0000",
+  "set_at": "2019-06-18 12:22:20 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      52,
+      77
+    ],
+    [
+      475,
+      77
+    ],
+    [
+      448,
+      315
+    ],
+    [
+      497,
+      563
+    ],
+    [
+      498,
+      597
+    ],
+    [
+      85,
+      602
+    ],
+    [
+      86,
+      569
+    ],
+    [
+      86,
+      569
+    ],
+    [
+      86,
+      569
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 2,
+  "topo_num": "22356.2.",
+  "color_1": "#FFF9F9",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Stuntwerk Köln",
+  "sector_id": 39,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 127,
+  "gym_wall_name": "Wettkampfwand rechts",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 6,
+    "redpoint": 6,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 12,
+    "name": "Stuntwerk Köln",
+    "town": "Cologne",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "36c909acaaea8376b652cfb66bfaa3e9",
+    "share_url": "https://zlag.vertical-life.info/gyms/stuntwerk-koln",
+    "latitude": 50.966,
+    "longitude": 7.01307,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-05-05 15:21:50 +0000",
+    "created_at": "2017-01-27 13:25:59 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "0f1844cad0604c729896f928c6137bfe",
+    "sponsor_logo": "b1f815488f5a916dc22eba2b5757c22f",
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "stuntwerk-koln"
+  },
+  "gym_id": 12,
+  "share_url": "https://zlag.vertical-life.info/gyms/stuntwerk-koln/zlaggables/bouldering/81501/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Stuntwerk Köln, Wettkampfwand rechts",
+  "virtual": false,
+  "topo": "50cf60cc9788957c8af032c72b10afe8",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "1"
+    ],
+    [
+      "vl-7",
+      "2"
+    ],
+    [
+      "vl-8",
+      "3"
+    ],
+    [
+      "vl-9",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-20",
+      "6"
+    ],
+    [
+      "vl-25",
+      "7"
+    ],
+    [
+      "vl-30",
+      "8"
+    ]
+  ]
+}

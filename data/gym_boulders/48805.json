@@ -1,0 +1,208 @@
+{
+  "id": 48805,
+  "name": "Unicorno",
+  "notes": "",
+  "difficulty": "6C+",
+  "grade": "vl-22",
+  "grading_system": "font",
+  "steepness": 6,
+  "style": "et",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-12-28 11:57:56 +0000",
+  "set_at": "2018-12-28 00:00:00 +0000",
+  "expiration_date": "2019-03-28 00:00:00 +0000",
+  "path": [
+    [
+      21,
+      540
+    ],
+    [
+      23,
+      514
+    ],
+    [
+      11,
+      208
+    ],
+    [
+      98,
+      208
+    ],
+    [
+      116,
+      211
+    ],
+    [
+      119,
+      223
+    ],
+    [
+      155,
+      238
+    ],
+    [
+      249,
+      238
+    ],
+    [
+      348,
+      231
+    ],
+    [
+      309,
+      490
+    ],
+    [
+      305,
+      511
+    ],
+    [
+      233,
+      517
+    ],
+    [
+      158,
+      508
+    ],
+    [
+      132,
+      508
+    ],
+    [
+      98,
+      520
+    ],
+    [
+      87,
+      532
+    ],
+    [
+      21,
+      538
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 24,
+  "topo_num": "31764.24.",
+  "color_1": "#ffffff",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Boulderbereich OG",
+  "sector_id": 107,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 320,
+  "gym_wall_name": "Platte",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 5,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 5,
+    "redpoint": 3,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 1,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 5,
+    "f": 0,
+    "b": 0,
+    "e": 5,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 29,
+    "name": "Griffwerk",
+    "town": "Ludwigsburg",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "f239dec3afaa6d2b7f72c1d23db8ac3e",
+    "share_url": "https://zlag.vertical-life.info/gyms/griffwerk",
+    "latitude": 48.8924,
+    "longitude": 9.21689,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-10-11 11:41:10 +0000",
+    "created_at": "2017-10-05 13:47:12 +0000",
+    "boulder_count": 113,
+    "route_count": 236,
+    "categories": 1048,
+    "logo": "bd21044b318545be57e4a745d464d75e",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "griffwerk"
+  },
+  "gym_id": 29,
+  "share_url": "https://zlag.vertical-life.info/gyms/griffwerk/zlaggables/bouldering/48805/ascents",
+  "route_card_label": "24.",
+  "parent_name": "Boulderbereich OG, Platte",
+  "virtual": false,
+  "topo": "7b22a412b401a4ab36fdf0ec3094cb02",
+  "route_setter": "User Anonymized",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Level 1"
+    ],
+    [
+      "vl-9",
+      "Level 2"
+    ],
+    [
+      "vl-16",
+      "Level 3"
+    ],
+    [
+      "vl-20",
+      "Level 4"
+    ],
+    [
+      "vl-25",
+      "Level 5"
+    ],
+    [
+      "vl-30",
+      "Level 6"
+    ]
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": 89526,
+  "name": "weiß 10",
+  "notes": null,
+  "difficulty": "rot",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-07-29 15:28:03 +0000",
+  "set_at": "2019-02-28 23:00:00 +0000",
+  "expiration_date": "2019-10-27 16:27:43 +0000",
+  "path": [
+    [
+      804,
+      196
+    ],
+    [
+      820,
+      556
+    ],
+    [
+      925,
+      552
+    ],
+    [
+      969,
+      569
+    ],
+    [
+      970,
+      182
+    ],
+    [
+      941,
+      190
+    ],
+    [
+      841,
+      198
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 3,
+  "topo_num": "23294.3.",
+  "color_1": "#ffffff",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich",
+  "sector_id": 78,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 238,
+  "gym_wall_name": "Überhang",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 10,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 10,
+    "redpoint": 8,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 22,
+    "name": "DAV Kletterzentrum Regensburg",
+    "town": "Lappersdorf",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 2,
+      "vl-2": 0,
+      "vl-3": 6,
+      "vl-4": 0,
+      "vl-5": 10,
+      "vl-6": 11,
+      "vl-7": 9,
+      "vl-8": 12,
+      "vl-9": 17,
+      "vl-10": 13,
+      "vl-11": 0,
+      "vl-12": 13,
+      "vl-13": 0,
+      "vl-14": 30,
+      "vl-15": 0,
+      "vl-16": 16,
+      "vl-17": 24,
+      "vl-18": 21,
+      "vl-19": 15,
+      "vl-20": 0,
+      "vl-21": 13,
+      "vl-22": 10,
+      "vl-23": 11,
+      "vl-24": 4,
+      "vl-25": 6,
+      "vl-26": 6,
+      "vl-27": 6,
+      "vl-28": 3,
+      "vl-29": 1,
+      "vl-30": 0,
+      "vl-31": 2,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 14,
+      "vl-8": 0,
+      "vl-9": 16,
+      "vl-10": 0,
+      "vl-11": 22,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 16,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 11,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 6,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "7bd2997a7b6bb2d5f95f282b326169c1",
+    "share_url": "https://zlag.vertical-life.info/gyms/dav-kletterzentrum-regensburg",
+    "latitude": 49.0427,
+    "longitude": 12.0861,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-08-04 15:27:13 +0000",
+    "created_at": "2017-05-23 08:22:55 +0000",
+    "boulder_count": 85,
+    "route_count": 261,
+    "categories": 24,
+    "logo": "10c4aca4510b3c4213d3c865a579bbfc",
+    "sponsor_logo": "d4f8e32501565d2c085e7dd7fbc53b54",
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "dav-kletterzentrum-regensburg"
+  },
+  "gym_id": 22,
+  "share_url": "https://zlag.vertical-life.info/gyms/dav-kletterzentrum-regensburg/zlaggables/bouldering/89526/ascents",
+  "route_card_label": "10.",
+  "parent_name": "Boulderbereich, Überhang",
+  "virtual": false,
+  "topo": "a6ea424f79923058cece85037f0374f3",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "blau"
+    ],
+    [
+      "vl-9",
+      "grün"
+    ],
+    [
+      "vl-11",
+      "rot"
+    ],
+    [
+      "vl-20",
+      "gelb"
+    ],
+    [
+      "vl-25",
+      "schwarz"
+    ],
+    [
+      "vl-30",
+      "weiß"
+    ]
+  ]
+}

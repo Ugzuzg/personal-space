@@ -1,0 +1,254 @@
+{
+  "id": 38039,
+  "name": "black",
+  "notes": "",
+  "difficulty": "red",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": "ct",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-10-19 09:46:04 +0000",
+  "set_at": "2018-10-19 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      738,
+      543
+    ],
+    [
+      722,
+      450
+    ],
+    [
+      834,
+      201
+    ],
+    [
+      673,
+      199
+    ],
+    [
+      573,
+      200
+    ],
+    [
+      571,
+      302
+    ],
+    [
+      633,
+      364
+    ],
+    [
+      688,
+      543
+    ],
+    [
+      688,
+      543
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "20743.1.",
+  "color_1": "#000000",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 6,
+  "archived": true,
+  "hold_manufacturer": "Flatholds",
+  "gym_wall_id": 24,
+  "gym_wall_name": "3 (DO NOT USE)",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 1,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 1,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 1,
+    "s": 0
+  },
+  "gym": {
+    "id": 3,
+    "name": "Sharma Climbing Barcelona",
+    "town": "Barcelona",
+    "country": "Spain",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 1,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 1,
+      "vl-13": 0,
+      "vl-14": 3,
+      "vl-15": 1,
+      "vl-16": 2,
+      "vl-17": 2,
+      "vl-18": 5,
+      "vl-19": 2,
+      "vl-20": 0,
+      "vl-21": 2,
+      "vl-22": 4,
+      "vl-23": 5,
+      "vl-24": 1,
+      "vl-25": 2,
+      "vl-26": 1,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 7,
+      "vl-8": 12,
+      "vl-9": 18,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 30,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 28,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 29,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 10,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "17fe7f856491881d5fb779a96758872c",
+    "share_url": "https://zlag.vertical-life.info/gyms/sharma-climbing-bcn",
+    "latitude": 41.4157,
+    "longitude": 2.21046,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-06-22 16:04:08 +0000",
+    "created_at": "2016-08-23 13:21:11 +0000",
+    "boulder_count": 134,
+    "route_count": 32,
+    "categories": 24,
+    "logo": "7a24417a5652a5a62c9028894b9f7991",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "sharma-climbing-bcn"
+  },
+  "gym_id": 3,
+  "share_url": "https://zlag.vertical-life.info/gyms/sharma-climbing-bcn/zlaggables/bouldering/38039/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldering, 3 (DO NOT USE)",
+  "virtual": false,
+  "topo": "6e4e587d5d908bfd89986c1c0179824c",
+  "route_setter": "Luis Muñoz",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "blanco"
+    ],
+    [
+      "vl-8",
+      "azul 3º-V+"
+    ],
+    [
+      "vl-9",
+      "green 6A-6B"
+    ],
+    [
+      "vl-16",
+      "Amarillo 6A+ - 6B+"
+    ],
+    [
+      "vl-20",
+      "Red 6B - 6C+"
+    ],
+    [
+      "vl-25",
+      "purple 6C - 7A+"
+    ],
+    [
+      "vl-30",
+      "Black >7B"
+    ]
+  ]
+}

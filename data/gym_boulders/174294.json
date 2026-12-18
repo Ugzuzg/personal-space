@@ -1,0 +1,326 @@
+{
+  "id": 174294,
+  "name": "Purple",
+  "notes": null,
+  "difficulty": "3",
+  "grade": "vl-8",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-08-06 08:06:02 +0000",
+  "set_at": "2020-08-06 08:05:51 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      468,
+      126
+    ],
+    [
+      425,
+      276
+    ],
+    [
+      503,
+      374
+    ],
+    [
+      477,
+      523
+    ],
+    [
+      481,
+      551
+    ],
+    [
+      612,
+      578
+    ],
+    [
+      687,
+      603
+    ],
+    [
+      828,
+      633
+    ],
+    [
+      953,
+      623
+    ],
+    [
+      955,
+      250
+    ],
+    [
+      848,
+      245
+    ],
+    [
+      769,
+      54
+    ],
+    [
+      742,
+      55
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "73089.2.",
+  "color_1": "#9400d3",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "2. Stock",
+  "sector_id": 685,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2711,
+  "gym_wall_name": "Magic Wood & Katzenloch",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 1963,
+    "name": "sparkassendome DAV Kletterwelt Neu-Ulm",
+    "town": "Neu-Ulm",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 6,
+      "vl-6": 7,
+      "vl-7": 2,
+      "vl-8": 14,
+      "vl-9": 14,
+      "vl-10": 14,
+      "vl-11": 0,
+      "vl-12": 15,
+      "vl-13": 0,
+      "vl-14": 12,
+      "vl-15": 0,
+      "vl-16": 19,
+      "vl-17": 29,
+      "vl-18": 9,
+      "vl-19": 14,
+      "vl-20": 0,
+      "vl-21": 9,
+      "vl-22": 11,
+      "vl-23": 9,
+      "vl-24": 6,
+      "vl-25": 2,
+      "vl-26": 6,
+      "vl-27": 0,
+      "vl-28": 7,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 4,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 10,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 13,
+      "vl-17": 17,
+      "vl-18": 0,
+      "vl-19": 13,
+      "vl-20": 0,
+      "vl-21": 8,
+      "vl-22": 0,
+      "vl-23": 4,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "46175858910984ae0b6769bf62a79295",
+    "share_url": "https://zlag.vertical-life.info/gyms/sparkassendome-dav-kletterwelt-neu-ulm",
+    "latitude": 48.3894,
+    "longitude": 10.0155,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:16 +0000",
+    "published_at": "2020-05-06 10:08:18 +0000",
+    "created_at": "2020-05-06 10:08:18 +0000",
+    "boulder_count": 65,
+    "route_count": 209,
+    "categories": 24,
+    "logo": "a3240b10912c90aa840336ef7755a676",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/sparkassendome-dav-kletterwelt-neu-ulm/checkins",
+      "temporarily_closed": false,
+      "current_occupancy": 0,
+      "updated_at": "2021-11-08 15:52:05 +0000",
+      "max_occupancy": 90
+    },
+    "published": true,
+    "slug": "sparkassendome-dav-kletterwelt-neu-ulm"
+  },
+  "gym_id": 1963,
+  "share_url": "https://zlag.vertical-life.info/gyms/sparkassendome-dav-kletterwelt-neu-ulm/zlaggables/bouldering/174294/ascents",
+  "route_card_label": "2.",
+  "parent_name": "2. Stock, Magic Wood & Katzenloch",
+  "virtual": false,
+  "topo": "575f8ab92d7ab020cadbca66d5c81138",
+  "route_setter": "Laurin  Holz ",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

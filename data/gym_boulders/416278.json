@@ -1,0 +1,242 @@
+{
+  "id": 416278,
+  "name": "Orange",
+  "notes": null,
+  "difficulty": "Hvit - Nybegynner Buldring ",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-03-06 15:12:08 +0000",
+  "set_at": "2023-03-06 15:11:51 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      923,
+      239
+    ],
+    [
+      922,
+      530
+    ],
+    [
+      540,
+      521
+    ],
+    [
+      542,
+      242
+    ],
+    [
+      630,
+      247
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "88008.2.",
+  "color_1": "#ffa500",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Buldring 1",
+  "sector_id": 3926,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6479,
+  "gym_wall_name": "Left side",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 1,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 1,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2118,
+    "name": "Klatreverket Løkka",
+    "town": "Oslo",
+    "country": "Norway",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 0,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 0,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 0,
+      "vl-9": 7,
+      "vl-10": 18,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 16,
+      "vl-17": 20,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 16,
+      "vl-21": 15,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 1,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "f18a1fc225db9f0fc327970042bf51ec",
+    "share_url": "https://zlag.vertical-life.info/gyms/klatreverket-lokka",
+    "latitude": 59.9295,
+    "longitude": 10.7579,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:17 +0000",
+    "published_at": null,
+    "created_at": "2022-06-20 12:29:12 +0000",
+    "boulder_count": 93,
+    "route_count": 0,
+    "categories": 16,
+    "logo": "bcf1e6b282deb6263123ceacdc91a3f8",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "klatreverket-lokka"
+  },
+  "gym_id": 2118,
+  "share_url": "https://zlag.vertical-life.info/gyms/klatreverket-lokka/zlaggables/bouldering/416278/ascents",
+  "route_card_label": "B.",
+  "parent_name": "Buldring 1, Left side",
+  "virtual": false,
+  "topo": "aedb3513af340109c85ae2052cb71216",
+  "route_setter": "Markus Bülow-Berntzen",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Orange - Opplev Buldring"
+    ],
+    [
+      "vl-9",
+      "Hvit - Nybegynner Buldring "
+    ],
+    [
+      "vl-10",
+      "Grønn - Greit "
+    ],
+    [
+      "vl-16",
+      "Blå - Vrient "
+    ],
+    [
+      "vl-17",
+      "Gul - Veldig Vrient "
+    ],
+    [
+      "vl-20",
+      "Rød - Hardt "
+    ],
+    [
+      "vl-21",
+      "Sort - Ekstremt Hardt  "
+    ],
+    [
+      "vl-25",
+      "Sølv - Next Level"
+    ]
+  ]
+}

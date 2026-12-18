@@ -1,0 +1,259 @@
+{
+  "id": 468589,
+  "name": "Highheel",
+  "notes": null,
+  "difficulty": "schwer",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": "af",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-10-16 13:48:46 +0000",
+  "set_at": "2023-10-16 13:47:51 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      517,
+      139
+    ],
+    [
+      704,
+      145
+    ],
+    [
+      734,
+      274
+    ],
+    [
+      722,
+      279
+    ],
+    [
+      642,
+      280
+    ],
+    [
+      376,
+      441
+    ],
+    [
+      382,
+      544
+    ],
+    [
+      130,
+      544
+    ],
+    [
+      155,
+      443
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 4,
+  "topo_num": "65806.4.",
+  "color_1": "#fffb0a",
+  "color_2": null,
+  "two_start_holds": true,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground Floor",
+  "sector_id": 511,
+  "archived": true,
+  "hold_manufacturer": "EP Climbing (Entre-Prises)",
+  "gym_wall_id": 2024,
+  "gym_wall_name": "Joshua Tree (EG)",
+  "stats": {
+    "video_count": 1,
+    "zlag_count": 4,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 2,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 1,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 4,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 176,
+    "name": "RoXx Kletterzentrum",
+    "town": "Göttingen",
+    "country": "Germany",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 2,
+      "vl-6": 3,
+      "vl-7": 3,
+      "vl-8": 4,
+      "vl-9": 8,
+      "vl-10": 8,
+      "vl-11": 0,
+      "vl-12": 9,
+      "vl-13": 0,
+      "vl-14": 12,
+      "vl-15": 0,
+      "vl-16": 13,
+      "vl-17": 13,
+      "vl-18": 11,
+      "vl-19": 10,
+      "vl-20": 0,
+      "vl-21": 0,
+      "vl-22": 9,
+      "vl-23": 8,
+      "vl-24": 8,
+      "vl-25": 0,
+      "vl-26": 6,
+      "vl-27": 5,
+      "vl-28": 4,
+      "vl-29": 0,
+      "vl-30": 1,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 9,
+      "vl-8": 0,
+      "vl-9": 14,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 0,
+      "vl-17": 17,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 19,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 19,
+      "vl-26": 19,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 11,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "4cd5695a20911f6c542a4c557b793233",
+    "share_url": "https://zlag.vertical-life.info/gyms/roxx-kletterzentrum",
+    "latitude": 51.5505,
+    "longitude": 9.95398,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-11-12 11:14:00 +0000",
+    "created_at": "2019-10-11 09:48:13 +0000",
+    "boulder_count": 108,
+    "route_count": 137,
+    "categories": 24,
+    "logo": "59e5a03b99e79ad0b27a34190dd9ae30",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/roxx-kletterzentrum/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "roxx-kletterzentrum"
+  },
+  "gym_id": 176,
+  "share_url": "https://zlag.vertical-life.info/gyms/roxx-kletterzentrum/zlaggables/bouldering/468589/ascents",
+  "route_card_label": "4.",
+  "parent_name": "Ground Floor, Joshua Tree (EG)",
+  "virtual": false,
+  "topo": "83799adf37aefc3a7eabd67ebcb18330",
+  "route_setter": "The Sang Nguyen",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Level 1"
+    ],
+    [
+      "vl-8",
+      "Bloxx Masters"
+    ],
+    [
+      "vl-9",
+      "Level 2"
+    ],
+    [
+      "vl-17",
+      "Level 3"
+    ],
+    [
+      "vl-20",
+      "Level 4"
+    ],
+    [
+      "vl-25",
+      "Level 5"
+    ],
+    [
+      "vl-26",
+      "Level 6"
+    ],
+    [
+      "vl-30",
+      "Level 7"
+    ]
+  ]
+}

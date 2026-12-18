@@ -1,0 +1,173 @@
+{
+  "id": 182205,
+  "name": "Yellow",
+  "notes": null,
+  "difficulty": "Leicht",
+  "grade": "vl-8",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 6,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-09-04 11:27:56 +0000",
+  "set_at": "2020-09-04 11:27:39 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      264,
+      217
+    ],
+    [
+      326,
+      204
+    ],
+    [
+      438,
+      189
+    ],
+    [
+      466,
+      365
+    ],
+    [
+      420,
+      443
+    ],
+    [
+      419,
+      464
+    ],
+    [
+      295,
+      479
+    ],
+    [
+      293,
+      459
+    ],
+    [
+      259,
+      302
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "72801.3.",
+  "color_1": "#fff200",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldern",
+  "sector_id": 661,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2674,
+  "gym_wall_name": "L-Wand",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 12,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 5,
+    "onsight": 0,
+    "flash": 7,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2053,
+    "name": "Bahnhof Blo",
+    "town": "Wuppertal",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "ee56ea6168747690159312a15a58a1c8",
+    "share_url": "https://zlag.vertical-life.info/gyms/bahnhof-blo",
+    "latitude": 51.2662,
+    "longitude": 7.13815,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-29 23:00:00 +0000",
+    "published_at": "2020-05-21 07:36:30 +0000",
+    "created_at": "2020-05-11 15:14:47 +0000",
+    "boulder_count": 160,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "7cd120d5f873b13dfdd085bf376a520b",
+    "sponsor_logo": "b1f815488f5a916dc22eba2b5757c22f",
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": true,
+      "checkins_url": "https://gyms.vertical-life.info/en/bahnhof-blo/checkins",
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "bahnhof-blo"
+  },
+  "gym_id": 2053,
+  "share_url": "https://zlag.vertical-life.info/gyms/bahnhof-blo/zlaggables/bouldering/182205/ascents",
+  "route_card_label": "3.",
+  "parent_name": "Bouldern, L-Wand",
+  "virtual": false,
+  "topo": "b44cc7a778ae91977eb0c04cd1d863c1",
+  "route_setter": "Niklas Nauber",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Leicht/Kinderboulder"
+    ],
+    [
+      "vl-8",
+      "Leicht"
+    ],
+    [
+      "vl-9",
+      "Leicht - Moderat"
+    ],
+    [
+      "vl-10",
+      "Moderat"
+    ],
+    [
+      "vl-16",
+      "Moderat - Very Hard"
+    ]
+  ]
+}

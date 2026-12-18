@@ -1,0 +1,276 @@
+{
+  "id": 121870,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "6B+",
+  "grade": "vl-19",
+  "grading_system": "font",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-12-03 14:18:28 +0000",
+  "set_at": "2019-12-03 14:18:23 +0000",
+  "expiration_date": "2020-06-03 00:00:00 +0000",
+  "path": [
+    [
+      426,
+      140
+    ],
+    [
+      670,
+      545
+    ],
+    [
+      657,
+      548
+    ],
+    [
+      663,
+      579
+    ],
+    [
+      770,
+      588
+    ],
+    [
+      930,
+      523
+    ],
+    [
+      930,
+      502
+    ],
+    [
+      945,
+      381
+    ],
+    [
+      945,
+      151
+    ],
+    [
+      662,
+      134
+    ],
+    [
+      662,
+      134
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 2,
+  "topo_num": "28810.2.",
+  "color_1": "#ff69b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich EG",
+  "sector_id": 98,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 298,
+  "gym_wall_name": "Totenköpfl",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 18,
+    "comment_count": 0,
+    "rating": 4.2,
+    "ratings_count": 5,
+    "redpoint": 13,
+    "onsight": 0,
+    "flash": 5,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 26,
+    "name": "boulderbar Wienerberg",
+    "town": "Wien",
+    "country": "Österreich",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "05580d97ce42257be5e2ec99dbd9abc8",
+    "share_url": "https://zlag.vertical-life.info/gyms/boulderbar-wienerberg",
+    "latitude": 48.1629,
+    "longitude": 16.3358,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-10-02 15:43:13 +0000",
+    "created_at": "2017-08-11 13:25:00 +0000",
+    "boulder_count": 194,
+    "route_count": 0,
+    "categories": 1024,
+    "logo": "3f105c9ea943c3d35b4aa593d7d38bc4",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "boulderbar-wienerberg"
+  },
+  "gym_id": 26,
+  "share_url": "https://zlag.vertical-life.info/gyms/boulderbar-wienerberg/zlaggables/bouldering/121870/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Boulderbereich EG, Totenköpfl",
+  "virtual": false,
+  "topo": "1448af35dbd1bc01eb95bc1eb6561e45",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

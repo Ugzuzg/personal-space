@@ -1,0 +1,172 @@
+{
+  "id": 81166,
+  "name": "Blau",
+  "notes": null,
+  "difficulty": "HARD (White Circles)",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-06-17 13:23:04 +0000",
+  "set_at": "2019-06-17 13:22:41 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      182,
+      116
+    ],
+    [
+      213,
+      519
+    ],
+    [
+      265,
+      522
+    ],
+    [
+      380,
+      555
+    ],
+    [
+      560,
+      575
+    ],
+    [
+      580,
+      356
+    ],
+    [
+      564,
+      91
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 10,
+  "topo_num": "48584.10.",
+  "color_1": "#0000FF",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldern Erdgeschoß",
+  "sector_id": 324,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1311,
+  "gym_wall_name": "Rocklands",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 3.7,
+    "ratings_count": 3,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 112,
+    "name": "eXXpozed climbing",
+    "town": "Dietmannsried",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "0672b1a296b029dbd8adf4bb749b17fa",
+    "share_url": "https://zlag.vertical-life.info/gyms/exxpozed-climbing",
+    "latitude": 47.8145,
+    "longitude": 10.2999,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-02-14 08:00:00 +0000",
+    "created_at": "2019-01-16 13:44:52 +0000",
+    "boulder_count": 120,
+    "route_count": 120,
+    "categories": 1024,
+    "logo": "92c2d85efe8d934aea997b4246da0295",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "exxpozed-climbing"
+  },
+  "gym_id": 112,
+  "share_url": "https://zlag.vertical-life.info/gyms/exxpozed-climbing/zlaggables/bouldering/81166/ascents",
+  "route_card_label": "10.",
+  "parent_name": "Bouldern Erdgeschoß, Rocklands",
+  "virtual": false,
+  "topo": "fe502dbd70baeca8a495ac3bf816a1b4",
+  "route_setter": "Christian Bindhammer",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Level 1"
+    ],
+    [
+      "vl-9",
+      "Level 2"
+    ],
+    [
+      "vl-10",
+      "Level 3"
+    ],
+    [
+      "vl-16",
+      "Level 4"
+    ],
+    [
+      "vl-20",
+      "Level 5"
+    ],
+    [
+      "vl-25",
+      "Level 6"
+    ],
+    [
+      "vl-30",
+      "Level 7"
+    ]
+  ]
+}

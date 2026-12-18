@@ -1,0 +1,240 @@
+{
+  "id": 487480,
+  "name": "Black",
+  "notes": null,
+  "difficulty": "V2",
+  "grade": "vl-16",
+  "grading_system": "hueco",
+  "steepness": null,
+  "style": "c",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-01-04 22:09:23 +0000",
+  "set_at": "2024-01-02 12:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      945,
+      178
+    ],
+    [
+      904,
+      182
+    ],
+    [
+      802,
+      177
+    ],
+    [
+      679,
+      176
+    ],
+    [
+      599,
+      174
+    ],
+    [
+      652,
+      220
+    ],
+    [
+      664,
+      269
+    ],
+    [
+      658,
+      348
+    ],
+    [
+      690,
+      450
+    ],
+    [
+      824,
+      453
+    ],
+    [
+      942,
+      456
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 3,
+  "topo_num": "81060.3.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "First Floor",
+  "sector_id": 3863,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6218,
+  "gym_wall_name": "Barrel",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 11,
+    "comment_count": 0,
+    "rating": 4.5,
+    "ratings_count": 2,
+    "redpoint": 4,
+    "onsight": 0,
+    "flash": 7,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 11,
+    "s": 0
+  },
+  "gym": {
+    "id": 2096,
+    "name": "Movement Gowanus",
+    "town": "Brooklyn, New York",
+    "country": "United States",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "fecd404c57dd6534bfbdb7347efd5bb8",
+    "share_url": "https://zlag.vertical-life.info/gyms/movement-gowanus",
+    "latitude": 40.6815,
+    "longitude": -73.9854,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:17 +0000",
+    "published_at": null,
+    "created_at": "2021-05-10 11:34:28 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "3dae95431ab3f58bd95fe0bbbd3af90b",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "movement-gowanus"
+  },
+  "gym_id": 2096,
+  "share_url": "https://zlag.vertical-life.info/gyms/movement-gowanus/zlaggables/bouldering/487480/ascents",
+  "route_card_label": "B3.",
+  "parent_name": "First Floor, Barrel",
+  "virtual": false,
+  "topo": "93f0a9cb7423e101c4e5880305a263f6",
+  "route_setter": "Chris Feghali",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

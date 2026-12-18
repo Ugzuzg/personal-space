@@ -1,0 +1,208 @@
+{
+  "id": 128759,
+  "name": "Raudona",
+  "notes": null,
+  "difficulty": "6B",
+  "grade": "vl-18",
+  "grading_system": "font",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-12-27 13:58:22 +0000",
+  "set_at": "2019-12-27 13:58:09 +0000",
+  "expiration_date": "2020-02-10 00:00:00 +0000",
+  "path": [
+    [
+      125,
+      44
+    ],
+    [
+      485,
+      44
+    ],
+    [
+      461,
+      659
+    ],
+    [
+      75,
+      668
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 1,
+  "topo_num": "64362.1.",
+  "color_1": "#ff0000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulder",
+  "sector_id": 456,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1842,
+  "gym_wall_name": "Slabas",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 16,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 8,
+    "redpoint": 8,
+    "onsight": 0,
+    "flash": 7,
+    "toprope": 0,
+    "go": 1,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 141,
+    "name": "Bonobo Climbing",
+    "town": "Vilnius",
+    "country": "Lithuania",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "c757bd89160a49423b01463d1732d32f",
+    "share_url": "https://zlag.vertical-life.info/gyms/bonobo-lt",
+    "latitude": 54.6698,
+    "longitude": 25.269,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-08-26 13:30:00 +0000",
+    "created_at": "2019-06-25 07:43:17 +0000",
+    "boulder_count": 68,
+    "route_count": 46,
+    "categories": 1024,
+    "logo": "606d42d755db021ba2fa61de1d0c046b",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "bonobo-lt"
+  },
+  "gym_id": 141,
+  "share_url": "https://zlag.vertical-life.info/gyms/bonobo-lt/zlaggables/bouldering/128759/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Boulder, Slabas",
+  "virtual": false,
+  "topo": "0e5b67e18868df06afb10797d06bdc0a",
+  "route_setter": "Vytis Černiauskas",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5a"
+    ],
+    [
+      "vl-10",
+      "5a+"
+    ],
+    [
+      "vl-11",
+      "5b"
+    ],
+    [
+      "vl-12",
+      "5b+"
+    ],
+    [
+      "vl-13",
+      "5c"
+    ],
+    [
+      "vl-14",
+      "5c+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-20",
+      "6C"
+    ],
+    [
+      "vl-21",
+      "6C+"
+    ],
+    [
+      "vl-22",
+      "7A"
+    ],
+    [
+      "vl-23",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ]
+  ]
+}

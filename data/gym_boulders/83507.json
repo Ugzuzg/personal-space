@@ -1,0 +1,300 @@
+{
+  "id": 83507,
+  "name": "Bright yellow",
+  "notes": null,
+  "difficulty": "V4",
+  "grade": "vl-19",
+  "grading_system": "hueco",
+  "steepness": 4,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-06-26 21:18:46 +0000",
+  "set_at": "2019-06-26 21:18:32 +0000",
+  "expiration_date": "2019-07-26 21:18:32 +0000",
+  "path": [
+    [
+      20,
+      460
+    ],
+    [
+      19,
+      433
+    ],
+    [
+      24,
+      408
+    ],
+    [
+      63,
+      368
+    ],
+    [
+      174,
+      320
+    ],
+    [
+      237,
+      308
+    ],
+    [
+      282,
+      283
+    ],
+    [
+      335,
+      235
+    ],
+    [
+      378,
+      158
+    ],
+    [
+      470,
+      172
+    ],
+    [
+      560,
+      180
+    ],
+    [
+      580,
+      181
+    ],
+    [
+      578,
+      308
+    ],
+    [
+      586,
+      428
+    ],
+    [
+      585,
+      458
+    ],
+    [
+      509,
+      450
+    ],
+    [
+      510,
+      424
+    ],
+    [
+      467,
+      364
+    ],
+    [
+      449,
+      326
+    ],
+    [
+      350,
+      305
+    ],
+    [
+      294,
+      316
+    ],
+    [
+      191,
+      360
+    ],
+    [
+      164,
+      396
+    ],
+    [
+      159,
+      417
+    ],
+    [
+      159,
+      443
+    ],
+    [
+      19,
+      460
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "45597.1.",
+  "color_1": "#FFFF00",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "South Room",
+  "sector_id": 265,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1000,
+  "gym_wall_name": "The East Arch & The Wave Wall",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 3,
+    "ratings_count": 6,
+    "redpoint": 5,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 83,
+    "name": "Stone Age Climbing Gym",
+    "town": "Albuquerque",
+    "country": "New Mexico, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "30ec68c125dc6915dfb67fb526d28eac",
+    "share_url": "https://zlag.vertical-life.info/gyms/stoneageclimbinggym",
+    "latitude": 35.1022,
+    "longitude": -106.6,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-09-28 16:00:00 +0000",
+    "created_at": "2018-08-29 22:12:28 +0000",
+    "boulder_count": 102,
+    "route_count": 143,
+    "categories": 1048,
+    "logo": "c3e12a51df6099285575b805b2280172",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "stoneageclimbinggym"
+  },
+  "gym_id": 83,
+  "share_url": "https://zlag.vertical-life.info/gyms/stoneageclimbinggym/zlaggables/bouldering/83507/ascents",
+  "route_card_label": "1.",
+  "parent_name": "South Room, The East Arch & The Wave Wall",
+  "virtual": false,
+  "topo": "584d59a41806eeed991f0c7e544356e8",
+  "route_setter": "Kenton Puckett",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

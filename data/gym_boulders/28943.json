@@ -1,0 +1,180 @@
+{
+  "id": 28943,
+  "name": "Grün",
+  "notes": "",
+  "difficulty": "Rot 5a-6a",
+  "grade": "vl-10",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": "t",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-08-15 17:15:41 +0000",
+  "set_at": "2018-08-15 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      339,
+      287
+    ],
+    [
+      563,
+      289
+    ],
+    [
+      568,
+      375
+    ],
+    [
+      512,
+      456
+    ],
+    [
+      522,
+      580
+    ],
+    [
+      250,
+      598
+    ],
+    [
+      256,
+      458
+    ],
+    [
+      283,
+      436
+    ],
+    [
+      340,
+      284
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 32,
+  "topo_num": "22575.32.",
+  "color_1": "#008000",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Boulderbereich",
+  "sector_id": 59,
+  "archived": true,
+  "hold_manufacturer": "Teknik",
+  "gym_wall_id": 193,
+  "gym_wall_name": "Backyard",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 4,
+    "comment_count": 0,
+    "rating": 4,
+    "ratings_count": 4,
+    "redpoint": 3,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 4,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 17,
+    "name": "Sportpark Kelkheim",
+    "town": "Kelkheim",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "7036085b97f58c1a0b66303886b9032d",
+    "share_url": "https://zlag.vertical-life.info/gyms/sportpark-kelkheim",
+    "latitude": 50.1382,
+    "longitude": 8.45879,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-05-09 15:18:29 +0000",
+    "created_at": "2017-04-13 09:26:56 +0000",
+    "boulder_count": 30,
+    "route_count": 97,
+    "categories": 1048,
+    "logo": "165f80c6d5ca6c9e89fc3a687e93c67b",
+    "sponsor_logo": "b1f815488f5a916dc22eba2b5757c22f",
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "sportpark-kelkheim"
+  },
+  "gym_id": 17,
+  "share_url": "https://zlag.vertical-life.info/gyms/sportpark-kelkheim/zlaggables/bouldering/28943/ascents",
+  "route_card_label": "32.",
+  "parent_name": "Boulderbereich, Backyard",
+  "virtual": false,
+  "topo": "33fc550e9c9cfe26e657adeb6f8c64f9",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "Level 1"
+    ],
+    [
+      "vl-9",
+      "Level 2"
+    ],
+    [
+      "vl-10",
+      "Level 3"
+    ],
+    [
+      "vl-16",
+      "Level 4"
+    ],
+    [
+      "vl-17",
+      "Level 5"
+    ],
+    [
+      "vl-20",
+      "Level 6"
+    ],
+    [
+      "vl-25",
+      "Level 7"
+    ]
+  ]
+}

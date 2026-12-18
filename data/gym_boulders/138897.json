@@ -1,0 +1,326 @@
+{
+  "id": 138897,
+  "name": "Grau",
+  "notes": null,
+  "difficulty": "1",
+  "grade": "vl-8",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 12,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-02-03 11:11:43 +0000",
+  "set_at": "2020-01-29 12:00:00 +0000",
+  "expiration_date": "2020-02-28 00:00:00 +0000",
+  "path": [
+    [
+      323,
+      487
+    ],
+    [
+      673,
+      488
+    ],
+    [
+      675,
+      219
+    ],
+    [
+      311,
+      219
+    ],
+    [
+      324,
+      485
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 25,
+  "topo_num": "37116.25.",
+  "color_1": "#808080",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich EG",
+  "sector_id": 139,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 404,
+  "gym_wall_name": "B3",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 13,
+    "comment_count": 0,
+    "rating": 2.8,
+    "ratings_count": 4,
+    "redpoint": 2,
+    "onsight": 0,
+    "flash": 11,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 37,
+    "name": "Kletterhalle Linz Auwiesen",
+    "town": "Linz",
+    "country": "Austria",
+    "difficulties": {
+      "vl-1": 1,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 7,
+      "vl-5": 0,
+      "vl-6": 15,
+      "vl-7": 27,
+      "vl-8": 40,
+      "vl-9": 42,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 58,
+      "vl-13": 0,
+      "vl-14": 54,
+      "vl-15": 0,
+      "vl-16": 36,
+      "vl-17": 24,
+      "vl-18": 31,
+      "vl-19": 14,
+      "vl-20": 0,
+      "vl-21": 12,
+      "vl-22": 8,
+      "vl-23": 6,
+      "vl-24": 10,
+      "vl-25": 5,
+      "vl-26": 4,
+      "vl-27": 2,
+      "vl-28": 1,
+      "vl-29": 1,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 0,
+      "vl-8": 10,
+      "vl-9": 12,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 6,
+      "vl-13": 0,
+      "vl-14": 2,
+      "vl-15": 0,
+      "vl-16": 27,
+      "vl-17": 5,
+      "vl-18": 0,
+      "vl-19": 2,
+      "vl-20": 8,
+      "vl-21": 2,
+      "vl-22": 2,
+      "vl-23": 1,
+      "vl-24": 0,
+      "vl-25": 3,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "da7156c65766d024f44cdc4a092d30d8",
+    "share_url": "https://zlag.vertical-life.info/gyms/kletterhalle-linz",
+    "latitude": 48.2446,
+    "longitude": 14.3014,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-12-02 11:21:32 +0000",
+    "published_at": "2018-02-28 08:00:00 +0000",
+    "created_at": "2018-01-31 07:39:19 +0000",
+    "boulder_count": 80,
+    "route_count": 398,
+    "categories": 24,
+    "logo": null,
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "kletterhalle-linz"
+  },
+  "gym_id": 37,
+  "share_url": "https://zlag.vertical-life.info/gyms/kletterhalle-linz/zlaggables/bouldering/138897/ascents",
+  "route_card_label": "25.",
+  "parent_name": "Boulderbereich EG, B3",
+  "virtual": false,
+  "topo": "7d9531bd229e27e2809d401a29422fa6",
+  "route_setter": "Martin Klinger",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

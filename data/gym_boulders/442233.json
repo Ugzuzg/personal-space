@@ -1,0 +1,248 @@
+{
+  "id": 442233,
+  "name": "Fwoom",
+  "notes": null,
+  "difficulty": "Green",
+  "grade": "vl-7",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 6,
+  "style": "ft",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2023-06-22 18:35:47 +0000",
+  "set_at": "2023-06-19 12:00:00 +0000",
+  "expiration_date": "2023-07-17 12:00:00 +0000",
+  "path": [
+    [
+      24,
+      526
+    ],
+    [
+      135,
+      521
+    ],
+    [
+      177,
+      531
+    ],
+    [
+      226,
+      536
+    ],
+    [
+      277,
+      533
+    ],
+    [
+      281,
+      408
+    ],
+    [
+      271,
+      358
+    ],
+    [
+      233,
+      242
+    ],
+    [
+      227,
+      234
+    ],
+    [
+      122,
+      236
+    ],
+    [
+      121,
+      310
+    ],
+    [
+      108,
+      384
+    ],
+    [
+      68,
+      466
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "53362.1.",
+  "color_1": "#FFFFFF",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 414,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1686,
+  "gym_wall_name": "Jagged Wall",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 1,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 1,
+    "f": 1,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 139,
+    "name": "Stronghold Climbing Gym",
+    "town": "Los Angeles",
+    "country": "California, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "6fe939ad94e3be46ae1a50c264d0c143",
+    "share_url": "https://zlag.vertical-life.info/gyms/stronghold",
+    "latitude": 34.0638,
+    "longitude": -118.217,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "hueco",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-08-22 18:00:00 +0000",
+    "created_at": "2019-06-12 13:23:28 +0000",
+    "boulder_count": 65,
+    "route_count": 101,
+    "categories": 1024,
+    "logo": "63a17a8a4acbf13a8b1b654e0fe27253",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "stronghold"
+  },
+  "gym_id": 139,
+  "share_url": "https://zlag.vertical-life.info/gyms/stronghold/zlaggables/bouldering/442233/ascents",
+  "route_card_label": "J1.",
+  "parent_name": "Bouldering, Jagged Wall",
+  "virtual": false,
+  "topo": "e071a5694308ccad24c60e04292013a3",
+  "route_setter": "Troy Koehn",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "VB"
+    ],
+    [
+      "vl-6",
+      "V0-"
+    ],
+    [
+      "vl-7",
+      "V0"
+    ],
+    [
+      "vl-8",
+      "V0+"
+    ],
+    [
+      "vl-9",
+      "V1"
+    ],
+    [
+      "vl-16",
+      "V2"
+    ],
+    [
+      "vl-17",
+      "V3"
+    ],
+    [
+      "vl-19",
+      "V4"
+    ],
+    [
+      "vl-21",
+      "V5"
+    ],
+    [
+      "vl-23",
+      "V6"
+    ],
+    [
+      "vl-24",
+      "V7"
+    ],
+    [
+      "vl-25",
+      "V8"
+    ],
+    [
+      "vl-27",
+      "V9"
+    ],
+    [
+      "vl-28",
+      "V10"
+    ],
+    [
+      "vl-29",
+      "V11"
+    ],
+    [
+      "vl-30",
+      "V12"
+    ],
+    [
+      "vl-31",
+      "V13"
+    ],
+    [
+      "vl-32",
+      "V14"
+    ],
+    [
+      "vl-33",
+      "V15"
+    ],
+    [
+      "vl-34",
+      "V16"
+    ]
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": 377349,
+  "name": "Pink",
+  "notes": null,
+  "difficulty": "Moderat - Very Hard",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 9,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-10-02 20:24:52 +0000",
+  "set_at": "2022-09-29 12:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      213,
+      221
+    ],
+    [
+      293,
+      222
+    ],
+    [
+      410,
+      222
+    ],
+    [
+      410,
+      427
+    ],
+    [
+      224,
+      435
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "72813.2.6",
+  "color_1": "#ff69b4",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldern",
+  "sector_id": 661,
+  "archived": false,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2685,
+  "gym_wall_name": "Stirnwand & Dach",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 377349,
+    "name": "Pink"
+  },
+  "gym_id": 2053,
+  "share_url": "https://zlag.vertical-life.info/gyms/bahnhof-blo/zlaggables/bouldering/377349/ascents",
+  "route_card_label": "2.6",
+  "parent_name": "Bouldern, Stirnwand & Dach",
+  "virtual": false,
+  "topo": "ba9dc15f6cf481c6a8f7d571549eb327",
+  "route_setter": "Daniel Frewer",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Leicht/Kinderboulder"
+    ],
+    [
+      "vl-8",
+      "Leicht"
+    ],
+    [
+      "vl-9",
+      "Leicht - Moderat"
+    ],
+    [
+      "vl-10",
+      "Moderat"
+    ],
+    [
+      "vl-16",
+      "Moderat - Very Hard"
+    ]
+  ]
+}

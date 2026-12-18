@@ -1,0 +1,248 @@
+{
+  "id": 178003,
+  "name": "The Womb",
+  "notes": "Circuit etichete mov\nPurple labels circuit",
+  "difficulty": "6B+",
+  "grade": "vl-19",
+  "grading_system": "font",
+  "steepness": null,
+  "style": "ef",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-08-20 13:42:58 +0000",
+  "set_at": "2020-08-20 13:42:06 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      700,
+      223
+    ],
+    [
+      877,
+      223
+    ],
+    [
+      768,
+      399
+    ],
+    [
+      615,
+      408
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 6,
+  "topo_num": "72371.6.",
+  "color_1": "#ffff00",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Ground Floor",
+  "sector_id": 656,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2597,
+  "gym_wall_name": "All Sectors",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 1,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 1,
+    "b": 0,
+    "e": 1,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 990,
+    "name": "Vertical Spirit",
+    "town": "Bucharest",
+    "country": "Romania",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "f2e51420fe0dd097aa79d74eb4340800",
+    "share_url": "https://zlag.vertical-life.info/gyms/vertical-spirit",
+    "latitude": 44.4491,
+    "longitude": 26.149,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:10 +0000",
+    "published_at": "2020-07-07 11:32:01 +0000",
+    "created_at": "2020-04-07 11:32:01 +0000",
+    "boulder_count": 62,
+    "route_count": 68,
+    "categories": 1048,
+    "logo": "707e6e4f7c6342a81171ff0bb76f544d",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "vertical-spirit"
+  },
+  "gym_id": 990,
+  "share_url": "https://zlag.vertical-life.info/gyms/vertical-spirit/zlaggables/bouldering/178003/ascents",
+  "route_card_label": "6.",
+  "parent_name": "Ground Floor, All Sectors",
+  "virtual": false,
+  "topo": "467af7c1925e3dc8c1ff10cfe788d513",
+  "route_setter": "Florin Palade",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

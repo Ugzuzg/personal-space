@@ -1,0 +1,168 @@
+{
+  "id": 491280,
+  "name": "Schwarz",
+  "notes": null,
+  "difficulty": "1",
+  "grade": "vl-7",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 2,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-01-18 15:06:23 +0000",
+  "set_at": "2024-01-18 15:05:58 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      23,
+      288
+    ],
+    [
+      182,
+      265
+    ],
+    [
+      243,
+      350
+    ],
+    [
+      226,
+      458
+    ],
+    [
+      24,
+      462
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "95716.1.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Erdgeschoss",
+  "sector_id": 4007,
+  "archived": true,
+  "hold_manufacturer": "T-Wall",
+  "gym_wall_id": 6760,
+  "gym_wall_name": "Drei Zinnen & Frankenjura",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 3.5,
+    "ratings_count": 2,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 5,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 1,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2138,
+    "name": "Freiraum Basecamp",
+    "town": "Andernach",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "d460c6b96efa956718f11e2268279380",
+    "share_url": "https://zlag.vertical-life.info/gyms/freiraum-basecamp",
+    "latitude": 50.427,
+    "longitude": 7.42292,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:17 +0000",
+    "published_at": null,
+    "created_at": "2023-11-20 09:52:39 +0000",
+    "boulder_count": 151,
+    "route_count": 89,
+    "categories": 1024,
+    "logo": "f46f3fca2672c5bbb25860b019863b97",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "freiraum-basecamp"
+  },
+  "gym_id": 2138,
+  "share_url": "https://zlag.vertical-life.info/gyms/freiraum-basecamp/zlaggables/bouldering/491280/ascents",
+  "route_card_label": "6.",
+  "parent_name": "Erdgeschoss, Drei Zinnen & Frankenjura",
+  "virtual": false,
+  "topo": "69363a53edac8527f0c676c085f14c82",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "Kids"
+    ],
+    [
+      "vl-7",
+      "1"
+    ],
+    [
+      "vl-8",
+      "2"
+    ],
+    [
+      "vl-9",
+      "3"
+    ],
+    [
+      "vl-10",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-20",
+      "6"
+    ],
+    [
+      "vl-25",
+      "7"
+    ]
+  ]
+}

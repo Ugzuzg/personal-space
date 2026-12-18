@@ -1,0 +1,192 @@
+{
+  "id": 503318,
+  "name": "Purple",
+  "notes": null,
+  "difficulty": "V0-V2",
+  "grade": "vl-8",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-03-10 16:29:56 +0000",
+  "set_at": "2024-03-10 16:29:31 +0000",
+  "expiration_date": "2024-04-14 16:29:31 +0000",
+  "path": [
+    [
+      321,
+      210
+    ],
+    [
+      281,
+      372
+    ],
+    [
+      190,
+      405
+    ],
+    [
+      156,
+      459
+    ],
+    [
+      185,
+      475
+    ],
+    [
+      182,
+      544
+    ],
+    [
+      561,
+      542
+    ],
+    [
+      600,
+      373
+    ],
+    [
+      568,
+      219
+    ],
+    [
+      477,
+      212
+    ],
+    [
+      463,
+      211
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "93552.1.",
+  "color_1": "#ffff00",
+  "color_2": "#9400d3",
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 3991,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6696,
+  "gym_wall_name": "Nupa Uka",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 2,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 5,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2130,
+    "name": "HiClimb",
+    "town": "Honolulu, Hawaii",
+    "country": "USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "cd6c55d179474e6c8dd5efddb1c6618d",
+    "share_url": "https://zlag.vertical-life.info/gyms/hiclimb-hawaii",
+    "latitude": 21.2986,
+    "longitude": -157.856,
+    "sportclimbing_grading_system": "yds_plus_minus",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:17 +0000",
+    "published_at": null,
+    "created_at": "2023-06-06 07:34:05 +0000",
+    "boulder_count": 76,
+    "route_count": 59,
+    "categories": 1024,
+    "logo": "59a9a5164e95e4213f339883cf7cfa3d",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "hiclimb-hawaii"
+  },
+  "gym_id": 2130,
+  "share_url": "https://zlag.vertical-life.info/gyms/hiclimb-hawaii/zlaggables/bouldering/503318/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Bouldering, Nupa Uka",
+  "virtual": false,
+  "topo": "c32183c512a950754450c25dfa8fe3fe",
+  "route_setter": "Semaj Thomas",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "V0-V2"
+    ],
+    [
+      "vl-9",
+      "V1-V3"
+    ],
+    [
+      "vl-10",
+      "V2-V4"
+    ],
+    [
+      "vl-16",
+      "V3-V5"
+    ],
+    [
+      "vl-17",
+      "V4-V6"
+    ],
+    [
+      "vl-20",
+      "V5-V7"
+    ],
+    [
+      "vl-25",
+      "V6-V8"
+    ],
+    [
+      "vl-30",
+      "V7-V9+"
+    ]
+  ]
+}

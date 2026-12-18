@@ -1,0 +1,324 @@
+{
+  "id": 389929,
+  "name": "Blue",
+  "notes": null,
+  "difficulty": "6B",
+  "grade": "vl-18",
+  "grading_system": "font",
+  "steepness": 11,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-11-21 16:01:53 +0000",
+  "set_at": "2022-11-21 16:01:47 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      369,
+      574
+    ],
+    [
+      427,
+      574
+    ],
+    [
+      449,
+      570
+    ],
+    [
+      448,
+      551
+    ],
+    [
+      531,
+      407
+    ],
+    [
+      623,
+      401
+    ],
+    [
+      681,
+      555
+    ],
+    [
+      681,
+      575
+    ],
+    [
+      691,
+      582
+    ],
+    [
+      792,
+      587
+    ],
+    [
+      872,
+      587
+    ],
+    [
+      893,
+      582
+    ],
+    [
+      895,
+      558
+    ],
+    [
+      943,
+      441
+    ],
+    [
+      943,
+      270
+    ],
+    [
+      912,
+      242
+    ],
+    [
+      812,
+      227
+    ],
+    [
+      680,
+      245
+    ],
+    [
+      455,
+      239
+    ],
+    [
+      391,
+      270
+    ],
+    [
+      369,
+      310
+    ],
+    [
+      361,
+      387
+    ],
+    [
+      361,
+      387
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "22380.2.",
+  "color_1": "#0000ff",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Halle 1 „Die Oide“",
+  "sector_id": 40,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 146,
+  "gym_wall_name": "Barwand & Magic Mushroom",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 11,
+    "comment_count": 0,
+    "rating": 4.3,
+    "ratings_count": 4,
+    "redpoint": 1,
+    "onsight": 0,
+    "flash": 10,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 13,
+    "name": "boulderbar Hannovergasse",
+    "town": "Vienna",
+    "country": "Austria",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "7398089770ed461ba5a1dc8aed5f2a48",
+    "share_url": "https://zlag.vertical-life.info/gyms/boulderbar",
+    "latitude": 48.2315,
+    "longitude": 16.368,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-03-06 11:13:59 +0000",
+    "created_at": "2017-01-30 15:13:49 +0000",
+    "boulder_count": 213,
+    "route_count": 0,
+    "categories": 1024,
+    "logo": "3f105c9ea943c3d35b4aa593d7d38bc4",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "boulderbar"
+  },
+  "gym_id": 13,
+  "share_url": "https://zlag.vertical-life.info/gyms/boulderbar/zlaggables/bouldering/389929/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Halle 1 „Die Oide“, Barwand & Magic Mushroom",
+  "virtual": false,
+  "topo": "68128ea66062ad425688aec692887311",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

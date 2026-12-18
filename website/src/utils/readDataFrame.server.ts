@@ -60,6 +60,16 @@ export async function readDataFrameOfUser(userId: string) {
     // remove colored grades
     .filter(pl.col('difficulty').str.contains('tejp').not());
 
+  const removalDates: Record<string, string | null> = JSON.parse(
+    await fs.readFile('../data/solna-removal-dates.json', 'utf-8'),
+  );
+  const removalRecords = Object.entries(removalDates)
+    .filter((entry): entry is [string, string] => typeof entry[1] === 'string')
+    .map(([id, archivedAt]) => ({
+      nid: Number(id),
+      removal_archived_at: archivedAt,
+    }));
+
   let boulders = pl
     .readJSON('../data/gym_boulders.jsonl', {
       inferSchemaLength: null,
@@ -68,24 +78,63 @@ export async function readDataFrameOfUser(userId: string) {
     .withColumns(
       pl.col('route_card_label').str.slice(0, 3),
       pl.col('set_at').str.strptime(pl.Datetime, '%Y-%m-%d %H:%M:%S %z').cast(pl.Datetime('ms')),
-      pl.col('id').alias('nid'),
+      pl.col('id').cast(pl.Int64).alias('nid'),
       pl
         .col('created_at')
         .str.strptime(pl.Datetime, '%Y-%m-%d %H:%M:%S %z')
         .cast(pl.Datetime('ms'))
         .alias('boulder_created_at'),
-      /**
-       * Boulder's archived datetime can be computed from the updated_at datetime,
-       * as it's the last time it was updated before becoming archived.
-       */
       pl
-        .when(pl.col('archived'))
-        .then(pl.col('updated_at'))
-        .otherwise(pl.lit(null))
+        .col('updated_at')
         .str.strptime(pl.Datetime, '%Y-%m-%d %H:%M:%S %z')
         .cast(pl.Datetime('ms'))
-        .alias('boulder_archived_at'),
+        .alias('boulder_updated_at'),
+      pl
+        .col('expiration_date')
+        .str.strptime(pl.Datetime, '%Y-%m-%d %H:%M:%S %z')
+        .cast(pl.Datetime('ms'))
+        .alias('boulder_expiration_at'),
     );
+
+  if (removalRecords.length > 0) {
+    const removalDf = pl
+      .DataFrame(removalRecords)
+      .withColumns(
+        pl.col('nid').cast(pl.Int64),
+        pl.col('removal_archived_at').str.strptime(pl.Datetime, '%Y-%m-%dT%H:%M:%SZ').cast(pl.Datetime('ms')),
+      );
+    boulders = boulders.join(removalDf, { how: 'left', on: 'nid' });
+  } else {
+    boulders = boulders.withColumns(pl.lit(null).cast(pl.Datetime('ms')).alias('removal_archived_at'));
+  }
+
+  boulders = boulders.withColumns(
+    pl
+      .when(pl.col('archived'))
+      .then(
+        (() => {
+          /**
+           * Boulder's archived datetime can be computed from the updated_at datetime,  
+           * as it's the last time it was updated before becoming archived.  
+           */
+          const fallbackArchivedAt = pl
+            .when(
+              pl
+                .col('boulder_expiration_at')
+                .isNotNull()
+                .and(pl.col('boulder_expiration_at').lt(pl.col('boulder_updated_at'))),
+            )
+            .then(pl.col('boulder_expiration_at'))
+            .otherwise(pl.col('boulder_updated_at'));
+          return pl
+            .when(pl.col('removal_archived_at').isNotNull())
+            .then(pl.col('removal_archived_at'))
+            .otherwise(fallbackArchivedAt);
+        })(),
+      )
+      .otherwise(pl.lit(null))
+      .alias('boulder_archived_at'),
+  );
 
   let detailedAscents = ascents
     .join(boulders, {
@@ -138,12 +187,14 @@ export async function readDataFrameOfUser(userId: string) {
     )
     .toRecords();
 
-  const start = new Date(2025, 2, 1);
   const completionHistory = solnaBoulders.filter(pl.col('gym_id').eq(pl.lit(69))).join(ascents, {
     how: 'left',
     leftOn: 'nid',
     rightOn: 'ascendable_id',
   });
+
+  const firstSentMs = completionHistory.getColumn('sent_at').min() as number | null;
+  const start = firstSentMs != null ? new Date(firstSentMs) : new Date(2018, 5, 21);
 
   const now = new Date(Date.now() + 24 * 60 * 60 * 1000);
   const completionHistoryRecords = [];

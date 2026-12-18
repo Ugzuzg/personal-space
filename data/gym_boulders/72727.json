@@ -1,0 +1,196 @@
+{
+  "id": 72727,
+  "name": "Red and White Spotty",
+  "notes": null,
+  "difficulty": "V4",
+  "grade": "vl-19",
+  "grading_system": "hueco",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-05-09 15:29:37 +0000",
+  "set_at": "2019-05-09 15:29:17 +0000",
+  "expiration_date": "2019-07-04 15:29:17 +0000",
+  "path": [
+    [
+      244,
+      492
+    ],
+    [
+      242,
+      404
+    ],
+    [
+      239,
+      192
+    ],
+    [
+      188,
+      197
+    ],
+    [
+      184,
+      202
+    ],
+    [
+      166,
+      205
+    ],
+    [
+      171,
+      265
+    ],
+    [
+      177,
+      285
+    ],
+    [
+      188,
+      491
+    ]
+  ],
+  "reference_width": 972,
+  "line_number": 15,
+  "topo_num": "46219.15.",
+  "color_1": "#FF0000",
+  "color_2": "#ffffff",
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Downstairs",
+  "sector_id": 273,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1081,
+  "gym_wall_name": "Mundaka",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 92,
+    "name": "The Climbing Hangar Liverpool",
+    "town": "Liverpool",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "4763f545aab6faad8e9fc26443625213",
+    "share_url": "https://zlag.vertical-life.info/gyms/the-climbing-hangar-liverpool",
+    "latitude": 53.4318,
+    "longitude": -2.99109,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-11-03 00:00:00 +0000",
+    "created_at": "2018-10-04 12:36:39 +0000",
+    "boulder_count": 214,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "ec78d1468f4446b8b9e8ff0e47a0d8ed",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "the-climbing-hangar-liverpool"
+  },
+  "gym_id": 92,
+  "share_url": "https://zlag.vertical-life.info/gyms/the-climbing-hangar-liverpool/zlaggables/bouldering/72727/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Downstairs, Mundaka",
+  "virtual": false,
+  "topo": "8b68221f6b0f94a81938be86c5eaa78b",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Grey"
+    ],
+    [
+      "vl-8",
+      "Green"
+    ],
+    [
+      "vl-9",
+      "Orange"
+    ],
+    [
+      "vl-16",
+      "Blue"
+    ],
+    [
+      "vl-17",
+      "Purple"
+    ],
+    [
+      "vl-20",
+      "Red"
+    ],
+    [
+      "vl-21",
+      "White "
+    ],
+    [
+      "vl-22",
+      "Black"
+    ],
+    [
+      "vl-25",
+      "Pink"
+    ],
+    [
+      "vl-26",
+      "Yellow"
+    ],
+    [
+      "vl-27",
+      "Wood "
+    ]
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": 47607,
+  "name": "Yellow",
+  "notes": "",
+  "difficulty": "6C",
+  "grade": "vl-21",
+  "grading_system": "font",
+  "steepness": 2,
+  "style": "acft",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2018-12-19 10:30:19 +0000",
+  "set_at": "2018-12-19 00:00:00 +0000",
+  "expiration_date": "2019-02-17 00:00:00 +0000",
+  "path": [
+    [
+      176,
+      535
+    ],
+    [
+      113,
+      127
+    ],
+    [
+      123,
+      127
+    ],
+    [
+      183,
+      117
+    ],
+    [
+      332,
+      128
+    ],
+    [
+      405,
+      126
+    ],
+    [
+      421,
+      548
+    ],
+    [
+      176,
+      534
+    ],
+    [
+      176,
+      534
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "46207.1.",
+  "color_1": "#eded1f",
+  "color_2": "",
+  "two_start_holds": true,
+  "sit_down_start": true,
+  "traverse": true,
+  "sector_name": "Lower Floor - Bouldering",
+  "sector_id": 270,
+  "archived": true,
+  "hold_manufacturer": "AXIS",
+  "gym_wall_id": 1068,
+  "gym_wall_name": "Royal Arch",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 20,
+    "comment_count": 0,
+    "rating": 3.7,
+    "ratings_count": 20,
+    "redpoint": 10,
+    "onsight": 0,
+    "flash": 10,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 20,
+    "f": 20,
+    "b": 0,
+    "e": 0,
+    "c": 20,
+    "s": 0
+  },
+  "gym": {
+    "id": 86,
+    "name": "TCA Bristol - The Mothership",
+    "town": "Bristol",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "86679739427374d9bf812939c8cfff23",
+    "share_url": "https://zlag.vertical-life.info/gyms/the-climbing-academy-mothership",
+    "latitude": 51.4555,
+    "longitude": -2.56899,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-11-13 08:00:00 +0000",
+    "created_at": "2018-09-12 12:48:15 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "9170df2fa8d4726e93c430a756c5d671",
+    "sponsor_logo": "cf51548dbc271eefc8006746e5354dec",
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "the-climbing-academy-mothership"
+  },
+  "gym_id": 86,
+  "share_url": "https://zlag.vertical-life.info/gyms/the-climbing-academy-mothership/zlaggables/bouldering/47607/ascents",
+  "route_card_label": "LH.",
+  "parent_name": "Lower Floor - Bouldering, Royal Arch",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

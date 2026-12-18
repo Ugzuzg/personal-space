@@ -1,0 +1,184 @@
+{
+  "id": 187061,
+  "name": "Green",
+  "notes": null,
+  "difficulty": "GREEN",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2020-09-21 13:40:22 +0000",
+  "set_at": "2020-09-21 13:40:08 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      370,
+      235
+    ],
+    [
+      480,
+      410
+    ],
+    [
+      481,
+      451
+    ],
+    [
+      594,
+      458
+    ],
+    [
+      594,
+      441
+    ],
+    [
+      579,
+      397
+    ],
+    [
+      612,
+      271
+    ],
+    [
+      605,
+      263
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 4,
+  "topo_num": "72450.4.",
+  "color_1": "#32cd32",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 448,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 1820,
+  "gym_wall_name": "Room 1",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 4,
+    "comment_count": 0,
+    "rating": 5,
+    "ratings_count": 2,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 4,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 151,
+    "name": "Awesome Walls Sheffield",
+    "town": "Sheffield ",
+    "country": "United Kingdom",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "3f242929551f3e407c3d388297bfbd02",
+    "share_url": "https://zlag.vertical-life.info/gyms/awesome-walls-sheffield",
+    "latitude": 53.4,
+    "longitude": -1.44647,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-10-01 08:00:00 +0000",
+    "created_at": "2019-07-31 14:52:38 +0000",
+    "boulder_count": 102,
+    "route_count": 255,
+    "categories": 1048,
+    "logo": "0381d5461c768c6d2989a09bb4cc8cf3",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "awesome-walls-sheffield"
+  },
+  "gym_id": 151,
+  "share_url": "https://zlag.vertical-life.info/gyms/awesome-walls-sheffield/zlaggables/bouldering/187061/ascents",
+  "route_card_label": "4.",
+  "parent_name": "Bouldering, Room 1",
+  "virtual": false,
+  "topo": "9adaf6aa12a16ac175a9f54eff16e71a",
+  "route_setter": "Neil Manley",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "RED"
+    ],
+    [
+      "vl-8",
+      "BLUE"
+    ],
+    [
+      "vl-9",
+      "GREEN"
+    ],
+    [
+      "vl-10",
+      "ORANGE"
+    ],
+    [
+      "vl-11",
+      "Mint Conditions"
+    ],
+    [
+      "vl-16",
+      "Black"
+    ],
+    [
+      "vl-17",
+      "Pink"
+    ],
+    [
+      "vl-20",
+      "Yellow"
+    ],
+    [
+      "vl-25",
+      "Purple"
+    ]
+  ]
+}

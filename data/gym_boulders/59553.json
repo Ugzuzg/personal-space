@@ -1,0 +1,255 @@
+{
+  "id": 59553,
+  "name": "Economies of Scale",
+  "notes": null,
+  "difficulty": "V3-V4",
+  "grade": "vl-16",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-02-26 16:45:33 +0000",
+  "set_at": "2019-02-26 16:45:07 +0000",
+  "expiration_date": "2019-03-28 15:45:07 +0000",
+  "path": [
+    [
+      536,
+      404
+    ],
+    [
+      726,
+      229
+    ],
+    [
+      791,
+      221
+    ],
+    [
+      838,
+      354
+    ],
+    [
+      833,
+      424
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 13,
+  "topo_num": "42799.13.",
+  "color_1": "#ff0000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 235,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 793,
+  "gym_wall_name": "The Bouldering Corral",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 71,
+    "name": "Crux Climbing Center",
+    "town": "Austin",
+    "country": "Texas, USA",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "d6bdf2f1c6c3d6c147658f4c4e5b932c",
+    "share_url": "https://zlag.vertical-life.info/gyms/crux-climbing-center",
+    "latitude": 30.2274,
+    "longitude": -97.7627,
+    "sportclimbing_grading_system": "yds",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-07-27 08:00:00 +0000",
+    "created_at": "2018-07-13 10:29:35 +0000",
+    "boulder_count": 0,
+    "route_count": 0,
+    "categories": 1048,
+    "logo": "bc167e401575187f0840937b5c3c366b",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "crux-climbing-center"
+  },
+  "gym_id": 71,
+  "share_url": "https://zlag.vertical-life.info/gyms/crux-climbing-center/zlaggables/bouldering/59553/ascents",
+  "route_card_label": "13.",
+  "parent_name": "Bouldering, The Bouldering Corral",
+  "virtual": true,
+  "item_type": "gym_boulder",
+  "color_suggestions": [
+    {
+      "key": "red",
+      "color": "#FF000",
+      "name": "Red"
+    },
+    {
+      "key": "yellow",
+      "color": "#FFFF00",
+      "name": "Yellow"
+    },
+    {
+      "key": "green",
+      "color": "#008000",
+      "name": "Green"
+    },
+    {
+      "key": "blue",
+      "color": "#0000FF",
+      "name": "Blue"
+    },
+    {
+      "key": "orange",
+      "color": "#FF8C00",
+      "name": "Orange"
+    },
+    {
+      "key": "brown",
+      "color": "#A52A2A",
+      "name": "Brown"
+    },
+    {
+      "key": "purple",
+      "color": "#800080",
+      "name": "Purple"
+    },
+    {
+      "key": "pink",
+      "color": "#FF69B4",
+      "name": "Pink"
+    },
+    {
+      "key": "black",
+      "color": "#000000",
+      "name": "Black"
+    },
+    {
+      "key": "white",
+      "color": "#FFFFFF",
+      "name": "White"
+    },
+    {
+      "key": "grey",
+      "color": "#808080",
+      "name": "Grey"
+    },
+    {
+      "key": "other",
+      "color": "#FFFFFF",
+      "name": "Other"
+    }
+  ],
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-5",
+      "V0"
+    ],
+    [
+      "vl-6",
+      "VB"
+    ],
+    [
+      "vl-7",
+      "5.8-5.9"
+    ],
+    [
+      "vl-8",
+      "5.6-5.7"
+    ],
+    [
+      "vl-9",
+      "V1-V2"
+    ],
+    [
+      "vl-10",
+      "5.10"
+    ],
+    [
+      "vl-16",
+      "V3-V4"
+    ],
+    [
+      "vl-17",
+      "5.11"
+    ],
+    [
+      "vl-20",
+      "V5-V6"
+    ],
+    [
+      "vl-21",
+      "5.12"
+    ],
+    [
+      "vl-25",
+      "V7-V8"
+    ],
+    [
+      "vl-26",
+      "5.13"
+    ],
+    [
+      "vl-30",
+      "V9-10"
+    ],
+    [
+      "vl-31",
+      "V11+"
+    ],
+    [
+      "vl-32",
+      "5.14"
+    ]
+  ]
+}

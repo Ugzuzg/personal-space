@@ -1,0 +1,256 @@
+{
+  "id": 49824,
+  "name": "Gelb",
+  "notes": "",
+  "difficulty": "4-",
+  "grade": "vl-6",
+  "grading_system": "font",
+  "steepness": 2,
+  "style": "a",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-01-07 16:28:25 +0000",
+  "set_at": "2019-01-07 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      59,
+      644
+    ],
+    [
+      445,
+      626
+    ],
+    [
+      446,
+      161
+    ],
+    [
+      435,
+      71
+    ],
+    [
+      141,
+      86
+    ],
+    [
+      60,
+      244
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "39443.1.",
+  "color_1": "#fd3562",
+  "color_2": "",
+  "two_start_holds": true,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Halle 2",
+  "sector_id": 179,
+  "archived": true,
+  "hold_manufacturer": "Flatholds",
+  "gym_wall_id": 537,
+  "gym_wall_name": "Toprope",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 14,
+    "comment_count": 0,
+    "rating": 3.3,
+    "ratings_count": 14,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 14,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 52,
+    "name": "Berta Block Boulderhalle",
+    "town": "Berlin",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "90a8f7cb25ebb128293546076c6118ec",
+    "share_url": "https://zlag.vertical-life.info/gyms/berta-block-berlin",
+    "latitude": 52.5634,
+    "longitude": 13.4092,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "font",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-05-18 08:00:00 +0000",
+    "created_at": "2018-04-17 13:48:25 +0000",
+    "boulder_count": 309,
+    "route_count": 0,
+    "categories": 1040,
+    "logo": "0f268d049d10fb4afb2d7aa087aeab51",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "berta-block-berlin"
+  },
+  "gym_id": 52,
+  "share_url": "https://zlag.vertical-life.info/gyms/berta-block-berlin/zlaggables/bouldering/49824/ascents",
+  "route_card_label": "1.",
+  "parent_name": "Halle 2, Toprope",
+  "virtual": false,
+  "topo": "30d11b3d1a43bc4f60f579ca82ce93dc",
+  "route_setter": "André Hechler",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "2"
+    ],
+    [
+      "vl-2",
+      "2+"
+    ],
+    [
+      "vl-3",
+      "3-"
+    ],
+    [
+      "vl-4",
+      "3"
+    ],
+    [
+      "vl-5",
+      "3+"
+    ],
+    [
+      "vl-6",
+      "4-"
+    ],
+    [
+      "vl-7",
+      "4"
+    ],
+    [
+      "vl-8",
+      "4+"
+    ],
+    [
+      "vl-9",
+      "5-"
+    ],
+    [
+      "vl-12",
+      "5"
+    ],
+    [
+      "vl-14",
+      "5+"
+    ],
+    [
+      "vl-16",
+      "6A"
+    ],
+    [
+      "vl-17",
+      "6A+"
+    ],
+    [
+      "vl-18",
+      "6B"
+    ],
+    [
+      "vl-19",
+      "6B+"
+    ],
+    [
+      "vl-21",
+      "6C"
+    ],
+    [
+      "vl-22",
+      "6C+"
+    ],
+    [
+      "vl-23",
+      "7A"
+    ],
+    [
+      "vl-24",
+      "7A+"
+    ],
+    [
+      "vl-25",
+      "7B"
+    ],
+    [
+      "vl-26",
+      "7B+"
+    ],
+    [
+      "vl-27",
+      "7C"
+    ],
+    [
+      "vl-28",
+      "7C+"
+    ],
+    [
+      "vl-29",
+      "8A"
+    ],
+    [
+      "vl-30",
+      "8A+"
+    ],
+    [
+      "vl-31",
+      "8B"
+    ],
+    [
+      "vl-32",
+      "8B+"
+    ],
+    [
+      "vl-33",
+      "8C"
+    ],
+    [
+      "vl-34",
+      "8C+"
+    ]
+  ]
+}

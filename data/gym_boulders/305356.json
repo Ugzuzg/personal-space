@@ -1,0 +1,258 @@
+{
+  "id": 305356,
+  "name": "Blå Grepp / Blue Holds",
+  "notes": null,
+  "difficulty": "Easy",
+  "grade": "vl-8",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 7,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-12-20 13:13:33 +0000",
+  "set_at": "2021-12-16 12:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      9,
+      210
+    ],
+    [
+      56,
+      208
+    ],
+    [
+      77,
+      223
+    ],
+    [
+      226,
+      221
+    ],
+    [
+      238,
+      219
+    ],
+    [
+      233,
+      344
+    ],
+    [
+      234,
+      431
+    ],
+    [
+      233,
+      446
+    ],
+    [
+      110,
+      428
+    ],
+    [
+      11,
+      440
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 1,
+  "topo_num": "72600.1.",
+  "color_1": "#0fb10f",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 659,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2669,
+  "gym_wall_name": "Right wall",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 2,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 2,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 2064,
+    "name": "Klätterhuset Luleå",
+    "town": "Luleå",
+    "country": "Sweden",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 1,
+      "vl-7": 1,
+      "vl-8": 4,
+      "vl-9": 7,
+      "vl-10": 2,
+      "vl-11": 0,
+      "vl-12": 6,
+      "vl-13": 5,
+      "vl-14": 6,
+      "vl-15": 2,
+      "vl-16": 11,
+      "vl-17": 8,
+      "vl-18": 12,
+      "vl-19": 4,
+      "vl-20": 0,
+      "vl-21": 5,
+      "vl-22": 1,
+      "vl-23": 1,
+      "vl-24": 1,
+      "vl-25": 0,
+      "vl-26": 1,
+      "vl-27": 1,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 0,
+      "vl-7": 5,
+      "vl-8": 7,
+      "vl-9": 8,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 12,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 8,
+      "vl-21": 0,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 7,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 3,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "b1225ac513c140d125c132e0172f6397",
+    "share_url": "https://zlag.vertical-life.info/gyms/klatterhuset-lulea",
+    "latitude": 65.6041,
+    "longitude": 22.1387,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:16 +0000",
+    "published_at": null,
+    "created_at": "2020-06-08 10:21:41 +0000",
+    "boulder_count": 50,
+    "route_count": 79,
+    "categories": 24,
+    "logo": "82503baac1f8b77cd5af39a4b855d272",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": true,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "klatterhuset-lulea"
+  },
+  "gym_id": 2064,
+  "share_url": "https://zlag.vertical-life.info/gyms/klatterhuset-lulea/zlaggables/bouldering/305356/ascents",
+  "route_card_label": "R1.",
+  "parent_name": "Bouldering, Right wall",
+  "virtual": false,
+  "topo": "48ca14ab16c117b63cd321675235fec1",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-7",
+      "Green circle"
+    ],
+    [
+      "vl-8",
+      "Yellow circle"
+    ],
+    [
+      "vl-9",
+      "Blue circle"
+    ],
+    [
+      "vl-16",
+      "Red circle"
+    ],
+    [
+      "vl-20",
+      "Orange circle"
+    ],
+    [
+      "vl-25",
+      "White circle"
+    ],
+    [
+      "vl-30",
+      "Black circle"
+    ]
+  ]
+}

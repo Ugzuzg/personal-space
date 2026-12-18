@@ -1,0 +1,168 @@
+{
+  "id": 49377,
+  "name": "Bricks",
+  "notes": "",
+  "difficulty": "Easy",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 11,
+  "style": "",
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2019-01-03 16:33:16 +0000",
+  "set_at": "2019-01-03 00:00:00 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      333,
+      559
+    ],
+    [
+      334,
+      439
+    ],
+    [
+      331,
+      436
+    ],
+    [
+      297,
+      339
+    ],
+    [
+      73,
+      322
+    ],
+    [
+      39,
+      384
+    ],
+    [
+      14,
+      562
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 8,
+  "topo_num": "38401.8.",
+  "color_1": "#0000ff",
+  "color_2": "",
+  "two_start_holds": false,
+  "sit_down_start": false,
+  "traverse": false,
+  "sector_name": "Boulderbereich - Indoor",
+  "sector_id": 162,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 478,
+  "gym_wall_name": "Boulder unten",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 6,
+    "comment_count": 0,
+    "rating": 3.2,
+    "ratings_count": 6,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 6,
+    "toprope": 0,
+    "go": 0,
+    "safety": 2,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 47,
+    "name": "Rocklands Kletterzentrum St. Wendel",
+    "town": "Sankt Wendel",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "2d3485a37ebcb81ff2054144b4f1cb02",
+    "share_url": "https://zlag.vertical-life.info/gyms/rocklands-kletterzentrum-st-wendel",
+    "latitude": 49.4689,
+    "longitude": 7.15322,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2018-04-30 08:00:00 +0000",
+    "created_at": "2018-03-23 13:17:37 +0000",
+    "boulder_count": 71,
+    "route_count": 123,
+    "categories": 1048,
+    "logo": "89c849335f6d15005ff8fed98c8f4106",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "rocklands-kletterzentrum-st-wendel"
+  },
+  "gym_id": 47,
+  "share_url": "https://zlag.vertical-life.info/gyms/rocklands-kletterzentrum-st-wendel/zlaggables/bouldering/49377/ascents",
+  "route_card_label": "8.",
+  "parent_name": "Boulderbereich - Indoor, Boulder unten",
+  "virtual": false,
+  "topo": "ac6d1f426c61f575f3ac7fb158eabc55",
+  "route_setter": "Pascal Stillenmunkes",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "Very Easy"
+    ],
+    [
+      "vl-9",
+      "Easy"
+    ],
+    [
+      "vl-16",
+      "Not so Easy"
+    ],
+    [
+      "vl-20",
+      "Not so Hard"
+    ],
+    [
+      "vl-25",
+      "Hard"
+    ],
+    [
+      "vl-30",
+      "Suicide"
+    ]
+  ]
+}

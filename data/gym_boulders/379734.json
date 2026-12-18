@@ -1,0 +1,184 @@
+{
+  "id": 379734,
+  "name": "Schwarz",
+  "notes": null,
+  "difficulty": "Level 5",
+  "grade": "vl-17",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": 3,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2022-10-11 11:45:35 +0000",
+  "set_at": "2022-10-11 11:45:29 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      354,
+      173
+    ],
+    [
+      686,
+      172
+    ],
+    [
+      786,
+      172
+    ],
+    [
+      830,
+      260
+    ],
+    [
+      939,
+      362
+    ],
+    [
+      902,
+      475
+    ],
+    [
+      857,
+      549
+    ],
+    [
+      859,
+      574
+    ],
+    [
+      248,
+      574
+    ],
+    [
+      248,
+      548
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "67107.2.",
+  "color_1": "#000000",
+  "color_2": null,
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Boulderbereich",
+  "sector_id": 59,
+  "archived": true,
+  "hold_manufacturer": null,
+  "gym_wall_id": 2202,
+  "gym_wall_name": "Wallstreet",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 0,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 17,
+    "name": "Sportpark Kelkheim",
+    "town": "Kelkheim",
+    "country": "Germany",
+    "difficulties": null,
+    "difficulties_bouldering": null,
+    "item_type": "gym",
+    "cover": "7036085b97f58c1a0b66303886b9032d",
+    "share_url": "https://zlag.vertical-life.info/gyms/sportpark-kelkheim",
+    "latitude": 50.1382,
+    "longitude": 8.45879,
+    "sportclimbing_grading_system": "uiaa",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:04 +0000",
+    "published_at": "2017-05-09 15:18:29 +0000",
+    "created_at": "2017-04-13 09:26:56 +0000",
+    "boulder_count": 30,
+    "route_count": 97,
+    "categories": 1048,
+    "logo": "165f80c6d5ca6c9e89fc3a687e93c67b",
+    "sponsor_logo": "b1f815488f5a916dc22eba2b5757c22f",
+    "elegible_for_boulder_training": false,
+    "virtual": true,
+    "gym_status": {
+      "virtual_active": true,
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "sportpark-kelkheim"
+  },
+  "gym_id": 17,
+  "share_url": "https://zlag.vertical-life.info/gyms/sportpark-kelkheim/zlaggables/bouldering/379734/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Boulderbereich, Wallstreet",
+  "virtual": false,
+  "topo": "06ba4b74f53dd4462ad810b12abf76f7",
+  "route_setter": "N.N.",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-1",
+      "Level 1"
+    ],
+    [
+      "vl-9",
+      "Level 2"
+    ],
+    [
+      "vl-10",
+      "Level 3"
+    ],
+    [
+      "vl-16",
+      "Level 4"
+    ],
+    [
+      "vl-17",
+      "Level 5"
+    ],
+    [
+      "vl-20",
+      "Level 6"
+    ],
+    [
+      "vl-25",
+      "Level 7"
+    ]
+  ]
+}

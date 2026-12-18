@@ -1,0 +1,147 @@
+{
+  "id": 511350,
+  "name": "Red",
+  "notes": null,
+  "difficulty": "V1-V3",
+  "grade": "vl-9",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2024-04-14 18:00:34 +0000",
+  "set_at": "2024-04-12 12:00:00 +0000",
+  "expiration_date": "2024-05-17 12:00:00 +0000",
+  "path": [
+    [
+      860,
+      218
+    ],
+    [
+      915,
+      541
+    ],
+    [
+      484,
+      561
+    ],
+    [
+      483,
+      207
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "93394.2.5",
+  "color_1": "#0000ff",
+  "color_2": "#ff0000",
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldering",
+  "sector_id": 3991,
+  "archived": false,
+  "hold_manufacturer": null,
+  "gym_wall_id": 6687,
+  "gym_wall_name": "Paniolo",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 19,
+    "comment_count": 0,
+    "rating": 4.8,
+    "ratings_count": 4,
+    "redpoint": 9,
+    "onsight": 0,
+    "flash": 10,
+    "toprope": 0,
+    "go": 0,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 511350,
+    "name": "Red"
+  },
+  "gym_id": 2130,
+  "share_url": "https://zlag.vertical-life.info/gyms/hiclimb-hawaii/zlaggables/bouldering/511350/ascents",
+  "route_card_label": "2.5",
+  "parent_name": "Bouldering, Paniolo",
+  "virtual": false,
+  "topo": "fe4e3d535db8644081d9fba4ac4dd5c7",
+  "route_setter": "Andre Hoyos",
+  "display_route_setter": true,
+  "item_type": "gym_boulder",
+  "gallery": [
+    {
+      "id": 12838,
+      "user_id": 352797,
+      "user_name": "Adam L.",
+      "date": "2024-04-15 23:41:58 +0000",
+      "item_type": "ascent",
+      "item_id": 6490575,
+      "item_name": "HiClimb, Bouldering • Red (V1-V3)",
+      "path": "904440398041b8c3011c9fef69c942b5"
+    }
+  ],
+  "grade_proposals": [
+    [
+      "vl-8",
+      "V0-V2"
+    ],
+    [
+      "vl-9",
+      "V1-V3"
+    ],
+    [
+      "vl-10",
+      "V2-V4"
+    ],
+    [
+      "vl-16",
+      "V3-V5"
+    ],
+    [
+      "vl-17",
+      "V4-V6"
+    ],
+    [
+      "vl-20",
+      "V5-V7"
+    ],
+    [
+      "vl-25",
+      "V6-V8"
+    ],
+    [
+      "vl-30",
+      "V7-V9+"
+    ]
+  ]
+}

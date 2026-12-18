@@ -1,0 +1,294 @@
+{
+  "id": 295058,
+  "name": "Change",
+  "notes": "",
+  "difficulty": "B4+",
+  "grade": "vl-25",
+  "grading_system": "vl_gym_bouldering",
+  "steepness": null,
+  "style": null,
+  "updated_at": "2026-04-21 12:05:54 +0000",
+  "created_at": "2021-11-15 17:42:35 +0000",
+  "set_at": "2021-11-16 21:30:38 +0000",
+  "expiration_date": null,
+  "path": [
+    [
+      761,
+      53
+    ],
+    [
+      932,
+      57
+    ],
+    [
+      859,
+      148
+    ],
+    [
+      779,
+      183
+    ],
+    [
+      758,
+      271
+    ],
+    [
+      659,
+      331
+    ],
+    [
+      645,
+      413
+    ],
+    [
+      533,
+      462
+    ],
+    [
+      419,
+      598
+    ],
+    [
+      421,
+      623
+    ],
+    [
+      211,
+      633
+    ],
+    [
+      211,
+      608
+    ],
+    [
+      315,
+      474
+    ],
+    [
+      433,
+      414
+    ],
+    [
+      461,
+      328
+    ],
+    [
+      558,
+      264
+    ],
+    [
+      578,
+      178
+    ],
+    [
+      690,
+      145
+    ]
+  ],
+  "reference_width": 971,
+  "line_number": 2,
+  "topo_num": "65772.2.",
+  "color_1": "#0000ff",
+  "color_2": "",
+  "two_start_holds": null,
+  "sit_down_start": null,
+  "traverse": false,
+  "sector_name": "Bouldern",
+  "sector_id": 502,
+  "archived": true,
+  "hold_manufacturer": "Cheeta",
+  "gym_wall_id": 2012,
+  "gym_wall_name": "Boulder Tribüne",
+  "stats": {
+    "video_count": 0,
+    "zlag_count": 3,
+    "comment_count": 0,
+    "rating": 0,
+    "ratings_count": 0,
+    "redpoint": 0,
+    "onsight": 0,
+    "flash": 0,
+    "toprope": 0,
+    "go": 3,
+    "safety": 0,
+    "slab": 0,
+    "vertical": 0,
+    "overhanging": 0,
+    "roof": 0,
+    "hard_count": 0,
+    "soft_count": 0,
+    "zlaggable_height_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0
+    },
+    "safety_issues_count": {
+      "1": 0,
+      "2": 0,
+      "4": 0,
+      "8": 0,
+      "16": 0,
+      "32": 0,
+      "64": 0
+    },
+    "t": 0,
+    "f": 0,
+    "b": 0,
+    "e": 0,
+    "c": 0,
+    "s": 0
+  },
+  "gym": {
+    "id": 175,
+    "name": "Kletterzentrum Gaswerk Greifensee",
+    "town": "Greifensee",
+    "country": "Switzerland",
+    "difficulties": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 1,
+      "vl-4": 7,
+      "vl-5": 0,
+      "vl-6": 9,
+      "vl-7": 3,
+      "vl-8": 6,
+      "vl-9": 20,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 19,
+      "vl-13": 0,
+      "vl-14": 29,
+      "vl-15": 0,
+      "vl-16": 28,
+      "vl-17": 21,
+      "vl-18": 23,
+      "vl-19": 23,
+      "vl-20": 0,
+      "vl-21": 21,
+      "vl-22": 14,
+      "vl-23": 22,
+      "vl-24": 14,
+      "vl-25": 10,
+      "vl-26": 1,
+      "vl-27": 5,
+      "vl-28": 2,
+      "vl-29": 2,
+      "vl-30": 1,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0,
+      "vl-35": 0,
+      "vl-36": 0,
+      "vl-37": 0,
+      "vl-38": 0,
+      "vl-39": 0
+    },
+    "difficulties_bouldering": {
+      "vl-1": 0,
+      "vl-2": 0,
+      "vl-3": 0,
+      "vl-4": 0,
+      "vl-5": 0,
+      "vl-6": 15,
+      "vl-7": 34,
+      "vl-8": 53,
+      "vl-9": 66,
+      "vl-10": 0,
+      "vl-11": 0,
+      "vl-12": 0,
+      "vl-13": 0,
+      "vl-14": 0,
+      "vl-15": 0,
+      "vl-16": 59,
+      "vl-17": 0,
+      "vl-18": 0,
+      "vl-19": 0,
+      "vl-20": 50,
+      "vl-21": 55,
+      "vl-22": 0,
+      "vl-23": 0,
+      "vl-24": 0,
+      "vl-25": 25,
+      "vl-26": 0,
+      "vl-27": 0,
+      "vl-28": 0,
+      "vl-29": 0,
+      "vl-30": 0,
+      "vl-31": 0,
+      "vl-32": 0,
+      "vl-33": 0,
+      "vl-34": 0
+    },
+    "item_type": "gym",
+    "cover": "3ec058b8ed6146978216eb357d9c9097",
+    "share_url": "https://zlag.vertical-life.info/gyms/gaswerk-greifensee",
+    "latitude": 47.3766,
+    "longitude": 8.67214,
+    "sportclimbing_grading_system": "french",
+    "bouldering_grading_system": "vl_gym_bouldering",
+    "updated_at": "2026-10-20 09:26:05 +0000",
+    "published_at": "2019-10-31 10:01:00 +0000",
+    "created_at": "2019-10-09 13:53:00 +0000",
+    "boulder_count": 357,
+    "route_count": 281,
+    "categories": 24,
+    "logo": "6840766b28f93571855ba55794225ce1",
+    "sponsor_logo": null,
+    "elegible_for_boulder_training": false,
+    "virtual": false,
+    "gym_status": {
+      "checkins_enabled": false,
+      "temporarily_closed": false
+    },
+    "published": true,
+    "slug": "gaswerk-greifensee"
+  },
+  "gym_id": 175,
+  "share_url": "https://zlag.vertical-life.info/gyms/gaswerk-greifensee/zlaggables/bouldering/295058/ascents",
+  "route_card_label": "2.",
+  "parent_name": "Bouldern, Boulder Tribüne",
+  "virtual": false,
+  "topo": "e3c0dcb30e229b31b9c39fd025927658",
+  "route_setter": "N.N.",
+  "display_route_setter": false,
+  "item_type": "gym_boulder",
+  "gallery": [],
+  "grade_proposals": [
+    [
+      "vl-6",
+      "1"
+    ],
+    [
+      "vl-7",
+      "2"
+    ],
+    [
+      "vl-8",
+      "3"
+    ],
+    [
+      "vl-9",
+      "4"
+    ],
+    [
+      "vl-16",
+      "5"
+    ],
+    [
+      "vl-20",
+      "6"
+    ],
+    [
+      "vl-21",
+      "7"
+    ],
+    [
+      "vl-25",
+      "8"
+    ]
+  ]
+}
