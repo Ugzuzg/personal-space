@@ -12,9 +12,16 @@ export const Route = createFileRoute('/$lang/climbing/')({
 });
 
 function ClimbingIndex() {
-  const { cpr, timeline, bar, completion, completionHistory } = Route.useLoaderData();
+  const { cpr, timeline, bar, completion, completionHistory, solnaCompletionHistory } = Route.useLoaderData();
 
   return (
-    <Climbing cpr={cpr} timeline={timeline} bar={bar} completion={completion} completionHistory={completionHistory} />
+    <Climbing
+      cpr={cpr}
+      timeline={timeline}
+      bar={bar}
+      completion={completion}
+      completionHistory={completionHistory}
+      solnaCompletionHistory={solnaCompletionHistory}
+    />
   );
 }

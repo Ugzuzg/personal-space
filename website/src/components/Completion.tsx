@@ -5,7 +5,7 @@ import { useMemo } from 'react';
 
 import PlotFigure from './PlotFigure';
 
-export function Completion({ data }) {
+export function Completion({ data, gym = 'Akalla' }: { data: any; gym?: 'Akalla' | 'Solna' }) {
   const { i18n, t } = useLingui();
   const allSent = data.map((v) => v.sent).reduce((a, b) => a + b, 0);
   const allBoulders = data.map((v) => v.all).reduce((a, b) => a + b, 0);
@@ -30,7 +30,11 @@ export function Completion({ data }) {
   return (
     <article>
       <h2>
-        <Trans>Boulder progress at Klättercentret Solna</Trans>
+        {gym === 'Akalla' ? (
+          <Trans>Boulder progress at Klättercentret Akalla</Trans>
+        ) : (
+          <Trans>Boulder progress at Klättercentret Solna</Trans>
+        )}
       </h2>
       <p>
         <Trans>

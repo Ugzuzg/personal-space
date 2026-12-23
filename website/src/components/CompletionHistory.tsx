@@ -3,12 +3,10 @@ import * as Plot from '@observablehq/plot';
 
 import PlotFigure from './PlotFigure';
 
-export function CompletionHistory({ data }) {
+export function CompletionHistory({ data, gym = 'Akalla' }: { data: any; gym?: 'Akalla' | 'Solna' }) {
   return (
     <article>
-      <h2>
-        <Trans>Solna completion history</Trans>
-      </h2>
+      <h2>{gym === 'Akalla' ? <Trans>Akalla completion history</Trans> : <Trans>Solna completion history</Trans>}</h2>
       <p>
         <PlotFigure
           width={1200}
@@ -24,7 +22,7 @@ export function CompletionHistory({ data }) {
               fontSize: 'var(--size-step--1)',
             },
             marks: [
-              Plot.ruleY([0, 170]),
+              Plot.ruleY(gym === 'Solna' ? [0, 170] : [0]),
               Plot.lineY(data, {
                 x: 'date',
                 y: 'sentToTheDay',

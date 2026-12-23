@@ -30,6 +30,57 @@ const gradeToNumber = boulderScores.reduce((acc, grade) => {
   return acc;
 }, {});
 
+function computeGymCompletion(boulders: pl.DataFrame, ascents: pl.DataFrame, gymId: number) {
+  const gymBoulders = boulders.filter(pl.col('gym_id').eq(pl.lit(gymId)));
+
+  const completion = gymBoulders
+    .filter(pl.col('archived').eq(pl.lit(false)))
+    .join(ascents, {
+      how: 'left',
+      leftOn: 'nid',
+      rightOn: 'ascendable_id',
+    })
+    .groupBy('difficulty')
+    .agg(
+      pl.col('type').count().alias('sent'),
+      pl.col('id').count().alias('all'),
+      pl.col('type').count().cast(pl.Float64).div(pl.col('id').count()).alias('completion'),
+    )
+    .toRecords();
+
+  const completionHistory = gymBoulders.join(ascents, {
+    how: 'left',
+    leftOn: 'nid',
+    rightOn: 'ascendable_id',
+  });
+
+  const firstSentMs = completionHistory.getColumn('sent_at').min() as number | null;
+  const start = firstSentMs != null ? new Date(firstSentMs) : new Date(2018, 5, 21);
+
+  const now = new Date(Date.now() + 24 * 60 * 60 * 1000);
+  const completionHistoryRecords = [];
+  for (let d = new Date(start); d <= now; d.setDate(d.getDate() + 1)) {
+    const activeBoulders = completionHistory.filter(
+      pl
+        .col('boulder_created_at')
+        .ltEq(pl.lit(d))
+        .and(pl.col('boulder_archived_at').gtEq(pl.lit(d)).or(pl.col('boulder_archived_at').isNull())),
+    );
+    const totalOnTheDay = activeBoulders.shape.height;
+    const sentToTheDay = activeBoulders.filter(pl.col('sent_at').ltEq(pl.lit(d))).shape.height;
+    completionHistoryRecords.push({
+      date: new Date(d),
+      totalOnTheDay,
+      sentToTheDay,
+    });
+  }
+
+  return {
+    completion,
+    completionHistory: completionHistoryRecords,
+  };
+}
+
 export async function readDataFrameOfUser(userId: string) {
   const ascentsPath = `../data/ascents_${userId}.jsonl`;
 
@@ -170,55 +221,15 @@ export async function readDataFrameOfUser(userId: string) {
 
   const bar = detailedAscents.select('difficulty', 'year', 'type', 'parent_name', 'route_setter').toRecords();
 
-  const solnaBoulders = boulders.filter(pl.col('gym_id').eq(pl.lit(69)));
-
-  const completion = solnaBoulders
-    .filter(pl.col('archived').eq(pl.lit(false)))
-    .join(ascents, {
-      how: 'left',
-      leftOn: 'nid',
-      rightOn: 'ascendable_id',
-    })
-    .groupBy('difficulty')
-    .agg(
-      pl.col('type').count().alias('sent'),
-      pl.col('id').count().alias('all'),
-      pl.col('type').count().cast(pl.Float64).div(pl.col('id').count()).alias('completion'),
-    )
-    .toRecords();
-
-  const completionHistory = solnaBoulders.filter(pl.col('gym_id').eq(pl.lit(69))).join(ascents, {
-    how: 'left',
-    leftOn: 'nid',
-    rightOn: 'ascendable_id',
-  });
-
-  const firstSentMs = completionHistory.getColumn('sent_at').min() as number | null;
-  const start = firstSentMs != null ? new Date(firstSentMs) : new Date(2018, 5, 21);
-
-  const now = new Date(Date.now() + 24 * 60 * 60 * 1000);
-  const completionHistoryRecords = [];
-  for (let d = new Date(start); d <= now; d.setDate(d.getDate() + 1)) {
-    const activeBoulders = completionHistory.filter(
-      pl
-        .col('boulder_created_at')
-        .ltEq(pl.lit(d))
-        .and(pl.col('boulder_archived_at').gtEq(pl.lit(d)).or(pl.col('boulder_archived_at').isNull())),
-    );
-    const totalOnTheDay = activeBoulders.shape.height;
-    const sentToTheDay = activeBoulders.filter(pl.col('sent_at').ltEq(pl.lit(d))).shape.height;
-    completionHistoryRecords.push({
-      date: new Date(d),
-      totalOnTheDay,
-      sentToTheDay,
-    });
-  }
+  const akalla = computeGymCompletion(boulders, ascents, 59);
+  const solna = computeGymCompletion(boulders, ascents, 69);
 
   return {
     bar,
     cpr,
     timeline,
-    completion,
-    completionHistory: completionHistoryRecords,
+    completion: akalla.completion,
+    completionHistory: akalla.completionHistory,
+    solnaCompletionHistory: solna.completionHistory,
   };
 }
