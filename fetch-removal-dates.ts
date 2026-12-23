@@ -7,8 +7,8 @@ import { promisify } from 'node:util';
 const execFileAsync = promisify(execFile);
 
 const BOULDERS_DIR = './data/gym_boulders';
-const OUTPUT_PATH = './data/solna-removal-dates.json';
-const SOLNA_GYM_ID = 69;
+const OUTPUT_PATH = './data/removal-dates.json';
+const GYM_ID = 59;
 const DELAY_MS = 150;
 const SAVE_EVERY = 25;
 
@@ -67,13 +67,13 @@ async function main() {
   for (const file of files) {
     if (!file.endsWith('.json')) continue;
     const b = JSON.parse(await fs.readFile(path.join(BOULDERS_DIR, file), 'utf-8'));
-    if (b.gym_id === SOLNA_GYM_ID && b.archived && !(String(b.id) in dates)) {
+    if (b.gym_id === GYM_ID && b.archived && !(String(b.id) in dates)) {
       todo.push(b.id);
     }
   }
   todo.sort((a, b) => a - b);
 
-  console.log(`Already cached: ${Object.keys(dates).length}. Remaining archived Solna boulders: ${todo.length}.`);
+  console.log(`Already cached: ${Object.keys(dates).length}. Remaining archived boulders: ${todo.length}.`);
   if (todo.length === 0) return;
 
   for (let i = 0; i < todo.length; i++) {

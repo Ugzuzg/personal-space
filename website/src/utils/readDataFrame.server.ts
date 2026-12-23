@@ -117,7 +117,7 @@ export async function readDataFrameOfUser(userId: string) {
     .filter(pl.col('difficulty').str.contains('tejp').not());
 
   const removalDates: Record<string, string | null> = JSON.parse(
-    await fs.readFile('../data/solna-removal-dates.json', 'utf-8'),
+    await fs.readFile('../data/removal-dates.json', 'utf-8'),
   );
   const removalRecords = Object.entries(removalDates)
     .filter((entry): entry is [string, string] => typeof entry[1] === 'string')
