@@ -55,7 +55,12 @@ function computeGymCompletion(boulders: pl.DataFrame, ascents: pl.DataFrame, gym
   });
 
   const firstSentMs = completionHistory.getColumn('sent_at').min() as number | null;
-  const start = firstSentMs != null ? new Date(firstSentMs) : new Date(2018, 5, 21);
+  const start = (() => {
+    if (gymId === 59) {
+      return new Date('2026-07-01');
+    }
+    return firstSentMs != null ? new Date(firstSentMs) : new Date(2018, 5, 21);
+  })();
 
   const now = new Date(Date.now() + 24 * 60 * 60 * 1000);
   const completionHistoryRecords = [];

@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 
 const akalla = 59;
-const solna = 69;
+// const solna = 69;
 const me = 230474;
 const wilhelm = 56689;
 const rasmus = 340682;
@@ -171,7 +171,6 @@ async function fetchDataForUser(token: string, user: number) {
   const newToken = await getAccessToken();
   await fs.writeFile('token.json', JSON.stringify(newToken, null, 2));
 
-  await fetchDataForGym(newToken.access_token, solna);
   await fetchDataForGym(newToken.access_token, akalla);
   await fetchDataForUser(newToken.access_token, me);
   await fetchDataForUser(newToken.access_token, wilhelm);
