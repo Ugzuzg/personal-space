@@ -95,10 +95,11 @@ export async function readDataFrameOfUser(userId: string) {
     throw notFound();
   }
 
-  let ascents = pl.readJSON(`../data/ascents_${userId}.jsonl`, {
-    inferSchemaLength: null,
-    format: 'lines',
-  });
+  let ascents = pl
+    .scanJson(`../data/ascents_${userId}.jsonl`, {
+      inferSchemaLength: null,
+    })
+    .collectSync();
 
   ascents = ascents
     .withColumns(
@@ -127,10 +128,10 @@ export async function readDataFrameOfUser(userId: string) {
     }));
 
   let boulders = pl
-    .readJSON('../data/gym_boulders.jsonl', {
+    .scanJson('../data/gym_boulders.jsonl', {
       inferSchemaLength: null,
-      format: 'lines',
     })
+    .collectSync()
     .withColumns(
       pl.col('route_card_label').str.slice(0, 3),
       pl.col('set_at').str.strptime(pl.Datetime, '%Y-%m-%d %H:%M:%S %z').cast(pl.Datetime('ms')),
