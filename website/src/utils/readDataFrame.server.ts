@@ -62,9 +62,15 @@ function computeGymCompletion(boulders: pl.DataFrame, ascents: pl.DataFrame, gym
     return firstSentMs != null ? new Date(firstSentMs) : new Date(2018, 5, 21);
   })();
 
-  const now = new Date(Date.now() + 24 * 60 * 60 * 1000);
+  const end = (() => {
+    if (gymId === 69) {
+      return new Date('2026-12-20');
+    }
+    return new Date(Date.now() + 24 * 60 * 60 * 1000);
+  })();
+
   const days: Date[] = [];
-  for (let d = new Date(start); d <= now; d.setDate(d.getDate() + 1)) {
+  for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
     days.push(new Date(d));
   }
 
@@ -118,7 +124,6 @@ function computeGymCompletion(boulders: pl.DataFrame, ascents: pl.DataFrame, gym
       pl.col('sentDelta').cumSum().alias('sentToTheDay'),
     )
     .select('ts', 'totalOnTheDay', 'sentToTheDay');
-  console.log(events.tail());
 
   const daysDf = pl
     .DataFrame({ date: days })
