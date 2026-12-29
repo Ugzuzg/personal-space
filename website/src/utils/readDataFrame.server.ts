@@ -48,13 +48,13 @@ function computeGymCompletion(boulders: pl.DataFrame, ascents: pl.DataFrame, gym
     )
     .toRecords();
 
-  const completionHistory = gymBoulders.join(ascents, {
+  const gymBouldersWithAscents = gymBoulders.join(ascents, {
     how: 'left',
     leftOn: 'nid',
     rightOn: 'ascendable_id',
   });
 
-  const firstSentMs = completionHistory.getColumn('sent_at').min() as number | null;
+  const firstSentMs = gymBouldersWithAscents.getColumn('sent_at').min() as number | null;
   const start = (() => {
     if (gymId === 59) {
       return new Date('2026-07-01');
@@ -63,26 +63,76 @@ function computeGymCompletion(boulders: pl.DataFrame, ascents: pl.DataFrame, gym
   })();
 
   const now = new Date(Date.now() + 24 * 60 * 60 * 1000);
-  const completionHistoryRecords = [];
+  const days: Date[] = [];
   for (let d = new Date(start); d <= now; d.setDate(d.getDate() + 1)) {
-    const activeBoulders = completionHistory.filter(
-      pl
-        .col('boulder_created_at')
-        .ltEq(pl.lit(d))
-        .and(pl.col('boulder_archived_at').gtEq(pl.lit(d)).or(pl.col('boulder_archived_at').isNull())),
-    );
-    const totalOnTheDay = activeBoulders.shape.height;
-    const sentToTheDay = activeBoulders.filter(pl.col('sent_at').ltEq(pl.lit(d))).shape.height;
-    completionHistoryRecords.push({
-      date: new Date(d),
-      totalOnTheDay,
-      sentToTheDay,
-    });
+    days.push(new Date(d));
   }
+
+  const afterCreated = pl
+    .when(pl.col('boulder_created_at').gt(pl.col('sent_at')))
+    .then(pl.col('boulder_created_at'))
+    .otherwise(pl.col('sent_at'));
+
+  const sentStartExpr = pl
+    .when(
+      pl
+        .col('boulder_archived_at')
+        .isNotNull()
+        .and(afterCreated.gt(pl.col('boulder_archived_at'))),
+    )
+    .then(pl.col('boulder_archived_at'))
+    .otherwise(afterCreated);
+
+  const sentBoulders = gymBouldersWithAscents.filter(pl.col('sent_at').isNotNull());
+
+  const events = pl
+    .concat([
+      gymBouldersWithAscents.select(
+        pl.col('boulder_created_at').alias('ts'),
+        pl.lit(1).cast(pl.Int32).alias('totalDelta'),
+        pl.lit(0).cast(pl.Int32).alias('sentDelta'),
+      ),
+      gymBouldersWithAscents
+        .filter(pl.col('boulder_archived_at').isNotNull())
+        .select(
+          pl.col('boulder_archived_at').cast(pl.Int64).add(1).cast(pl.Datetime('ms')).alias('ts'),
+          pl.lit(-1).cast(pl.Int32).alias('totalDelta'),
+          pl.lit(0).cast(pl.Int32).alias('sentDelta'),
+        ),
+      sentBoulders.select(
+        sentStartExpr.alias('ts'),
+        pl.lit(0).cast(pl.Int32).alias('totalDelta'),
+        pl.lit(1).cast(pl.Int32).alias('sentDelta'),
+      ),
+      sentBoulders
+        .filter(pl.col('boulder_archived_at').isNotNull())
+        .select(
+          pl.col('boulder_archived_at').cast(pl.Int64).add(1).cast(pl.Datetime('ms')).alias('ts'),
+          pl.lit(0).cast(pl.Int32).alias('totalDelta'),
+          pl.lit(-1).cast(pl.Int32).alias('sentDelta'),
+        ),
+    ])
+    .sort('ts')
+    .withColumns(
+      pl.col('totalDelta').cumSum().alias('totalOnTheDay'),
+      pl.col('sentDelta').cumSum().alias('sentToTheDay'),
+    )
+    .select('ts', 'totalOnTheDay', 'sentToTheDay');
+  console.log(events.tail());
+
+  const daysDf = pl
+    .DataFrame({ date: days })
+    .withColumns(pl.col('date').cast(pl.Datetime('ms')))
+    .sort('date');
+
+  const completionHistory = daysDf
+    .joinAsof(events, { leftOn: 'date', rightOn: 'ts', strategy: 'backward' })
+    .select(pl.col('date'), pl.col('totalOnTheDay').fillNull(0), pl.col('sentToTheDay').fillNull(0))
+    .toRecords();
 
   return {
     completion,
-    completionHistory: completionHistoryRecords,
+    completionHistory,
   };
 }
 
